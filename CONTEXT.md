@@ -7,7 +7,7 @@ A free, CouchSurfing-style web app connecting Israelis flying in for the **27 Oc
 ### People
 
 **User**:
-An account, established through social login (Facebook / Google / LinkedIn). Holds trust-floor state — whether the person is phone-verified, and their server-side phone number. A User is neither a "host" nor a "guest" as a fixed role; those describe only which side of a Posting they are on at a given moment.
+An account, established through social login (Facebook / Google / LinkedIn). Holds trust-floor state — whether the person is phone-verified, and their server-side phone number — and a `status` (`active` | `banned`, with `bannedAt`); a `banned` User is rejected at sign-in and cannot message (see **Ban**). A User is neither a "host" nor a "guest" as a fixed role; those describe only which side of a Posting they are on at a given moment.
 _Avoid_: Account, member, host (as an account type), guest (as an account type).
 
 **Profile**:
@@ -46,7 +46,7 @@ A Posting's free-text description of *when* — e.g. "can host Oct 26–29, flex
 _Avoid_: Availability window, dates, check-in/check-out.
 
 **Posting status**:
-Where a Posting is in its life: `active` (visible in browse), `paused` (temporarily hidden by its author, restorable), or `closed` (the author is done — host filled the couch, guest found a place). Postings are published directly; there is no draft state.
+Where a Posting is in its life: `active` (visible in browse), `paused` (temporarily hidden by its author, restorable), `closed` (the author is done — host filled the couch, guest found a place), or `removed` (taken down by the operator as a moderation action — distinct from `closed` so operator takedowns are auditably separate from an author finishing up). Postings are published directly; there is no draft state.
 
 ### Contact & safety
 
@@ -58,12 +58,20 @@ _Avoid_: Chat, thread (informally), inbox.
 A single entry in a Conversation — a sender, body text, and timestamp. Sending one requires the sender to be phone-verified.
 
 **Report**:
-A safety flag raised to the operator about a User, carrying an optional **anchor** (the Posting, Message, or Conversation that prompted it), a reason category, and free-text detail. Reviewed by the solo operator.
+A safety flag raised to the operator about a User, carrying an optional **anchor** (the Posting, Message, or Conversation that prompted it), a reason category, and free-text detail. Reviewed by the solo operator. A Report has a `status` (`open` | `closed`); on close the operator records a `resolution` (`actioned` | `dismissed` | `duplicate`) and `resolvedAt`. There is no `reviewing` state — the operator works solo. Filing a Report offers, but does not force, a Block (opt-in, defaulted off).
 _Avoid_: Flag, complaint.
 
 **Block**:
 A user-to-user action, with no operator involved: the blocker and the blocked User can no longer message each other and drop out of each other's browse and threads. Independent of Report.
 _Avoid_: Mute, ban (a ban is an operator action; a block is not).
+
+**Ban**:
+An operator action that removes a User from the platform: sets `User.status = banned` (+ `bannedAt`), rejects future sign-in, blocks messaging, and cascades to set all of that User's Postings to `removed`. Distinct from Block (user-to-user) — a ban is operator-to-user and account-wide.
+_Avoid_: Block, suspend, deactivate.
+
+**ModerationAction**:
+An append-only record of a single operator action (remove Posting, ban User), capturing the actor, action type, target (User or Posting), timestamp, an optional link to the Report that prompted it, and an optional reason. The durable audit trail for moderation: it handles proactive actions with no originating Report and one Report that leads to several actions. Lives only for the event — purged with everything else post-election.
+_Avoid_: Audit log, event (generic).
 
 ### Access
 
