@@ -100,6 +100,18 @@ test('carries the language switcher even with no session', async () => {
   expect(screen.getByRole('button', { name: 'עברית' })).toBeDefined()
 })
 
+// The skip link is only worth anything if it comes *first* — a skip link you
+// have to tab through the header to reach has skipped nothing.
+test('opens the tab order with a skip link onto the main region', async () => {
+  const { container } = await renderLanding('en')
+
+  const skipLink = screen.getByRole('link', { name: 'Skip to content' })
+
+  expect(skipLink.getAttribute('href')).toBe('#main')
+  expect(container.querySelector('a')).toBe(skipLink)
+  expect(container.querySelector('#main')?.tagName).toBe('MAIN')
+})
+
 test('links out to the Terms and the Privacy Notice', async () => {
   await renderLanding('en')
 

@@ -22,6 +22,19 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="flex min-h-screen flex-col">
+      {/*
+        First thing in the tab order, invisible until focused: a keyboard or
+        screen-reader visitor skips the brand and the language pill instead of
+        tabbing past them on every screen. `start-4` rather than `left-4` so it
+        surfaces on the correct side in Hebrew (spec §9).
+      */}
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-50 focus:rounded-md focus:border focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
+      >
+        {t('common.skipToContent')}
+      </a>
+
       <header className="border-b">
         <div className="mx-auto flex w-full max-w-3xl items-center gap-4 px-6 py-4">
           <Link to="/" className="font-semibold" aria-label={t('common.home')}>

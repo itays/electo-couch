@@ -17,6 +17,10 @@ type UserTextProps<TElement extends ElementType> = {
  * a Hebrew thread must still read left-to-right. `text-start` then aligns each
  * string to its own resolved direction rather than the page's (spec §9).
  *
+ * `dir` is written *after* the prop spread, not before: `Omit<…, 'dir'>` only
+ * argues with TypeScript, and the polymorphic `as` gives that argument plenty of
+ * ways to lose. The attribute order is what actually holds.
+ *
  * Nothing renders user content yet — the entities land from ITA-21 on — but the
  * rule is cheaper to establish now than to retrofit across every screen.
  */
@@ -29,7 +33,7 @@ export function UserText<TElement extends ElementType = 'span'>({
   const Component = as ?? 'span'
 
   return (
-    <Component dir="auto" className={cn('text-start', className)} {...props}>
+    <Component className={cn('text-start', className)} {...props} dir="auto">
       {children}
     </Component>
   )
