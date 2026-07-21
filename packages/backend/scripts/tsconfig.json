@@ -1,0 +1,8 @@
+{
+  "extends": "@electo-couch/config/tsconfig/base.json",
+  "comment": "Build-time scripts run under Bun, not in the Convex isolate — hence the separate config from convex/tsconfig.json.",
+  "compilerOptions": {
+    "types": ["bun"]
+  },
+  "include": ["**/*.ts"]
+}

@@ -27,6 +27,22 @@ bun run --filter @electo-couch/backend codegen
 
 `bun run --filter @electo-couch/backend dev` does it continuously.
 
+## Reference data
+
+The City → Neighborhood vocabulary (spec §8) is seeded, not authored in the app.
+`scripts/neighborhood-seed/` harvests it from OpenStreetMap and freezes it into
+`data/neighborhoods/`; `seed:load` imports those frozen files into the
+deployment:
+
+```bash
+bun run --filter @electo-couch/backend seed:build   # only when re-deriving from OSM
+bun run --filter @electo-couch/backend seed:load    # after a fresh deployment
+```
+
+Everything about the pipeline — the curation files, the attribution, why the
+tables key off `slug` rather than the Convex `_id` — is in
+[`data/neighborhoods/README.md`](../../data/neighborhoods/README.md).
+
 ## Secrets
 
 Convex function secrets (Twilio, Resend, auth provider keys) go in the Convex
