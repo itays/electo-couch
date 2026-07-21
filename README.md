@@ -27,15 +27,31 @@ without moving shared code — that is why the shared packages exist this early.
 ```bash
 bun install
 cp apps/web/.dev.vars.example apps/web/.dev.vars   # then fill in CONVEX_URL
-turbo dev                                          # web on :3000, convex watching
+bun run dev                                        # web on :3000, convex watching
 ```
+
+**Bun is the package manager and script runner — never npm** (`npm install` would
+write a `package-lock.json` next to `bun.lock` and choke on the `workspace:*`
+deps).
+
+**But never pass `--bun`.** Bun is also a Node-replacement *runtime*, and that
+part is not usable here. `bun run dev` resolves the `vite` binary and its
+`#!/usr/bin/env node` shebang hands the dev server to Node — which is what you
+want, and happens automatically. Forcing Bun's runtime instead
+(`bun --bun vite dev`, `bun run --bun dev`, or `[run] bun = true` in a
+`bunfig.toml`) makes the dev server **hang silently**: it never binds the port,
+never prints the ready banner, and never errors. The cause is visible in its
+output — `ws.WebSocket 'upgrade' event is not implemented in bun` — Vite and
+`@cloudflare/vite-plugin` need Node APIs that Bun's compat layer lacks.
+
+Bun as the test runner is fine; `bun run test` is the supported path.
 
 ## The two deploy targets
 
 Frontend and backend deploy independently; there is nothing else.
 
 ```bash
-turbo deploy -F web                          # → Cloudflare Workers
+bun run deploy                                 # → Cloudflare Workers (turbo deploy -F web)
 bun run --filter @electo-couch/backend deploy  # → Convex (eu-west-1)
 ```
 
@@ -53,8 +69,8 @@ Nothing secret is ever baked into the SSR build.
 ## Checks
 
 ```bash
-turbo typecheck
-turbo test
+bun run typecheck
+bun run test
 bun run lint      # biome check . — lint + format, one pass over the whole repo
 bun run format    # biome check --write .
 ```
