@@ -1,0 +1,4 @@
+{
+  "extends": "@electo-couch/config/tsconfig/react.json",
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

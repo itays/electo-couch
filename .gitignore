@@ -1,0 +1,27 @@
+node_modules
+.DS_Store
+
+# builds
+dist
+dist-ssr
+.output
+.nitro
+.tanstack
+.turbo
+.vinxi
+__unconfig*
+
+# local env — never commit; runtime secrets live in `wrangler secret put` / the Convex dashboard
+.env
+.env.local
+*.local
+
+# cloudflare
+.wrangler
+
+# convex
+.convex
+.dev.vars
+
+# generated from wrangler.jsonc by `wrangler types` (run as part of typecheck)
+worker-configuration.d.ts

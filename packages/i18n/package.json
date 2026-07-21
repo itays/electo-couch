@@ -1,0 +1,16 @@
+{
+  "name": "@electo-couch/i18n",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@electo-couch/config": "workspace:*",
+    "typescript": "^6.0.2"
+  }
+}

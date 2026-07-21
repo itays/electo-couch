@@ -1,0 +1,5 @@
+{
+  "extends": "@electo-couch/config/tsconfig/base.json",
+  "comment": "The Convex functions have their own config in convex/tsconfig.json; this one covers the package-root tooling files.",
+  "include": ["vitest.config.ts"]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    // No `env` here on purpose: the Convex URL is a runtime Worker var, so no
+    // deployment detail reaches the build and nothing about it should
+    // invalidate the cache. Add an entry only for something genuinely inlined.
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".output/**", ".tanstack/**"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "typecheck": {
+      "dependsOn": ["^build"]
+    },
+    // No `lint` task: Biome lints and formats the whole repo in one pass from
+    // the root (`bun run lint`), so there is nothing per-package to fan out.
+    "test": {
+      "dependsOn": ["^build"]
+    },
+    "deploy": {
+      "dependsOn": ["build"],
+      "cache": false
+    }
+  }
+}

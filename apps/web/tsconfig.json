@@ -1,0 +1,10 @@
+{
+  "extends": "@electo-couch/config/tsconfig/react.json",
+  "include": ["**/*.ts", "**/*.tsx", "vite.config.ts"],
+  "compilerOptions": {
+    "paths": {
+      "#/*": ["./src/*"]
+    },
+    "types": ["vite/client"]
+  }
+}

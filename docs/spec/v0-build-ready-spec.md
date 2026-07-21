@@ -43,7 +43,7 @@ Everything in §3–§12: the three-tier access model, the domain model, the cor
 
 | Layer | Choice | Ticket / doc |
 |---|---|---|
-| Monorepo | **Turborepo** (pnpm workspaces) | map Notes; layout firmed in §7 |
+| Monorepo | **Turborepo** (Bun workspaces) | map Notes; layout firmed in §7 |
 | Web app | **TanStack Start** (SSR) | map Notes |
 | Frontend hosting | **Cloudflare Workers** (Tel Aviv edge PoP, official TanStack partner, real free tier) | [ITA-10](https://linear.app/itaysidis/issue/ITA-10) · [hosting research](../research/2026-07-18-hosting-cloudflare-vs-flyio-and-convex-scaling.md) |
 | Backend + realtime DB | **Convex** — the backend, no separate API/NestJS service. **EU West (Ireland) region, chosen at project creation (immutable later).** | map Notes · [ITA-8](https://linear.app/itaysidis/issue/ITA-8) · [ITA-10](https://linear.app/itaysidis/issue/ITA-10) |
@@ -181,7 +181,7 @@ Above ~880px: top nav replaces the bottom tabs; Browse becomes a two-column grid
 
 ## 7. Monorepo package layout *(fog graduated during assembly)*
 
-Turborepo + pnpm workspaces. Structured so `apps/mobile` (React Native) can be added later without moving shared code.
+Turborepo + Bun workspaces. Structured so `apps/mobile` (React Native) can be added later without moving shared code.
 
 ```
 electo-couch/
@@ -198,17 +198,19 @@ electo-couch/
 │   │                        #   Radix DirectionProvider, logical-property utilities. RTL-clean.
 │   ├── i18n/                # i18next config + en.json / he.json catalogs + RTL/locale helpers.
 │   ├── types/               # shared domain types (User, Profile, Posting, ...) across web+backend+future mobile
-│   └── config/              # shared tsconfig, eslint, tailwind base, prettier
+│   └── config/              # shared tsconfig, tailwind base
+├── biome.json               # Biome: formatter + linter for the whole repo, one root pass
 ├── data/
 │   └── neighborhoods/       # static seed file(s) (JSON/SQL) for the City→Neighborhood vocab (§8)
 ├── turbo.json
-└── package.json             # pnpm workspaces
+└── package.json             # Bun workspaces
 ```
 
 **Notes:**
 - **Convex lives in `packages/backend`**, not a separate service. Frontend hosting (Workers) and backend (Convex) are the only two deploy targets.
 - **Secrets:** Convex deployment URL is a plain Worker var; auth-provider keys, Twilio, and Resend keys are `wrangler secret put` (runtime-only, not baked into the SSR build). Convex function secrets are set in the Convex dashboard.
 - **Cloudflare monorepo deploy:** set the per-Worker root directory to `apps/web`; drive builds with a Turborepo filter (`turbo deploy -F web`).
+- **Toolchain:** Biome owns both formatting and linting — no Prettier, no ESLint. It runs as a single root pass (`bun run lint` / `bun run format`), so there is no per-package `lint` script and no `lint` task in `turbo.json`. A Husky `pre-commit` hook runs Biome over the staged files via lint-staged, then `typecheck` and `test`.
 - This layout is the V0 baseline — a builder may split `packages/ui` or add a `packages/emails` for the templates (§10) if it reads cleaner; the boundaries above are the intended seams.
 
 ---

@@ -1,0 +1,10 @@
+# Local Worker vars, loaded by wrangler / the Cloudflare Vite plugin.
+# Copy to .dev.vars and fill in. Never commit it — as auth, Twilio and Resend
+# land this file holds real secrets. The secrets policy is in the root README.
+#
+# Note: the Cloudflare Vite plugin copies .dev.vars into dist/server/ so `vite
+# preview` can read it. Wrangler does not upload it and `bun run build` deletes
+# it afterwards, but don't publish dist/ as a CI artifact regardless.
+
+# Convex dev deployment (same URL as packages/backend/.env.local).
+CONVEX_URL=
