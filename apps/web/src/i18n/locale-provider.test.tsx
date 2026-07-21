@@ -64,7 +64,9 @@ test('re-renders app copy in the newly chosen language', async () => {
 
   await user.click(screen.getByRole('button', { name: 'עברית' }))
 
-  expect(screen.getByTestId('greeting').textContent).toBe('התחברות לעיון בלוח')
+  expect(screen.getByTestId('greeting').textContent).toBe(
+    'התחברות לעיון במדריך',
+  )
 })
 
 // The cookie is the whole persistence mechanism (spec §9) — without it the next
