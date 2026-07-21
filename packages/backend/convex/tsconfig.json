@@ -1,0 +1,24 @@
+{
+  /* Describes the environment Convex functions run in, and typechecks them.
+   * Convex requires target/lib/module/isolatedModules/noEmit as set below. */
+  "compilerOptions": {
+    "allowJs": true,
+    "strict": true,
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+
+    "target": "ESNext",
+    "lib": ["ES2021", "dom"],
+    /* Not for the functions themselves — the colocated *.test.ts files reach
+     * for `import.meta.glob`, which is how convex-test loads modules. */
+    "types": ["vite/client"],
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "isolatedModules": true,
+    "noEmit": true
+  },
+  "include": ["./**/*"],
+  "exclude": ["./_generated"]
+}

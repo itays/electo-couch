@@ -1,0 +1,12 @@
+/*
+ * Shared Tailwind base. Every app/package that renders UI imports this rather
+ * than `tailwindcss` directly, so the theme has a single home.
+ *
+ * The visual design system (palette, type scale, radii) is a downstream handoff
+ * — see spec §13. Until it lands this is deliberately just the Tailwind import.
+ *
+ * RTL note (spec §9): use logical utilities (`ms/me`, `ps/pe`, `start/end`,
+ * `text-start/end`) everywhere; reserve `rtl:`/`ltr:` for genuinely directional
+ * glyphs. Direction comes from the root `dir` attribute, set at SSR time.
+ */
+@import 'tailwindcss';

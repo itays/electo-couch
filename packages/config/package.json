@@ -1,0 +1,19 @@
+{
+  "name": "@electo-couch/config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig/base.json": "./tsconfig/base.json",
+    "./tsconfig/react.json": "./tsconfig/react.json",
+    "./eslint": "./eslint/base.js",
+    "./prettier": "./prettier/index.js",
+    "./tailwind": "./tailwind/base.css"
+  },
+  "devDependencies": {
+    "@tanstack/eslint-config": "^0.4.0",
+    "eslint": "^9.20.0",
+    "prettier": "^3.9.6",
+    "tailwindcss": "^4.1.18"
+  }
+}

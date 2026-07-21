@@ -1,0 +1,8 @@
+/* The app-facing stylesheet. Re-exports the shared Tailwind base so consumers
+ * import one thing (`@electo-couch/ui/styles.css`) and pick up any theme layers
+ * this package adds later. */
+@import '@electo-couch/config/tailwind';
+
+/* Tell Tailwind to scan this package's components — sources outside the
+ * importing app's root are not discovered automatically. */
+@source "./";

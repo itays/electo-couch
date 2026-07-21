@@ -1,0 +1,9 @@
+# The directory sits behind sign-in and must not be crawled or indexed — real
+# photos, bios and neighborhoods are why Browse is gated at all (spec §3).
+#
+# The landing page is the exception: it is the anonymous growth/conversion
+# surface (ADR-0003) and must stay indexable. `Allow: /$` matches the root path
+# and nothing below it, so it survives the blanket Disallow.
+User-agent: *
+Allow: /$
+Disallow: /

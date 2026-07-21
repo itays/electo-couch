@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "electo-couch-web",
+  "compatibility_date": "2025-09-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "@tanstack/react-start/server-entry",
+  "observability": { "enabled": true },
+
+  // The Convex deployment URL is not a secret (the browser connects to it
+  // directly), so it is a plain Worker var — read at request time and handed to
+  // the client through the root route loader, never inlined at build time.
+  // Everything that IS secret — auth provider keys, Twilio, Resend — is
+  // runtime-only via `wrangler secret put` and must never enter the SSR build.
+  // Convex-side secrets are set in the Convex dashboard. See spec §7.
+  //
+  // Set per environment with: wrangler deploy --var CONVEX_URL:<url>
+  // or by editing this value. Local dev reads it from .dev.vars.
+  "vars": {
+    "CONVEX_URL": "https://fortunate-emu-578.eu-west-1.convex.cloud"
+  }
+}
