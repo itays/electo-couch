@@ -7,6 +7,12 @@
       "label": "שפה",
       "en": "English",
       "he": "עברית"
+    },
+    "theme": {
+      "toggle": "החלפת ערכת נושא",
+      "light": "בהיר",
+      "dark": "כהה",
+      "system": "לפי המערכת"
     }
   },
   "landing": {

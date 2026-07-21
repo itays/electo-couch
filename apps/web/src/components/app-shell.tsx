@@ -2,17 +2,19 @@ import { Link } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 
 import { LanguageSwitcher } from '#/i18n/language-switcher'
+import { ModeToggle } from '#/theme/mode-toggle'
 
 import type { ReactNode } from 'react'
 
 /**
  * The frame every screen renders inside.
  *
- * Only two things live here for now: the brand and the language pill. Spec §6
- * requires the pill on *every* screen including the anonymous landing page — a
- * visitor served the wrong language must be able to fix it before signing in.
- * The Browse/Inbox/Post/Me navigation joins this bar once there is a session to
- * show it to (ITA-22 onward).
+ * Three things live here for now: the brand, the language pill and the theme
+ * toggle. Spec §6 requires the pill on *every* screen including the anonymous
+ * landing page — a visitor served the wrong language must be able to fix it
+ * before signing in; the theme toggle rides along beside it for the same reason,
+ * neither is worth hiding behind sign-in. The Browse/Inbox/Post/Me navigation
+ * joins this bar once there is a session to show it to (ITA-22 onward).
  *
  * Spacing is logical (`gap`, `ms-auto`, `px`), so the bar mirrors itself in
  * Hebrew with no `rtl:` overrides (spec §9).
@@ -40,8 +42,9 @@ export function AppShell({ children }: { children: ReactNode }) {
           <Link to="/" className="font-semibold" aria-label={t('common.home')}>
             {t('common.appName')}
           </Link>
-          <div className="ms-auto">
+          <div className="ms-auto flex items-center gap-2">
             <LanguageSwitcher />
+            <ModeToggle />
           </div>
         </div>
       </header>

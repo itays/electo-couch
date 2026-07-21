@@ -14,5 +14,7 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
+    // Fills in the browser APIs jsdom leaves out; see the file for which and why.
+    setupFiles: ['./src/test-setup.ts'],
   },
 })

@@ -10,6 +10,7 @@ import { act, render, screen } from '@testing-library/react'
 import { expect, test } from 'vitest'
 
 import { LocaleProvider } from '#/i18n/locale-provider'
+import { ThemeProvider } from '#/theme/theme-provider'
 import { AppShell } from '#/components/app-shell'
 import { Landing } from './index'
 
@@ -20,15 +21,19 @@ import type { Locale } from '@electo-couch/i18n'
  * things worth asserting — the language pill being present, the Terms/Privacy
  * links resolving — are properties of the composition, not of `Landing` alone.
  *
- * The nesting mirrors `__root.tsx`: provider outside, shell around the outlet.
+ * The nesting mirrors `__root.tsx`: providers outside, shell around the outlet.
+ * `ThemeProvider` is not optional here — the shell's mode toggle reads it, and a
+ * shell mounted without one throws rather than degrading.
  */
 async function renderLanding(locale: Locale) {
   const rootRoute = createRootRoute({
     component: () => (
       <LocaleProvider initialLocale={locale}>
-        <AppShell>
-          <Outlet />
-        </AppShell>
+        <ThemeProvider>
+          <AppShell>
+            <Outlet />
+          </AppShell>
+        </ThemeProvider>
       </LocaleProvider>
     ),
   })

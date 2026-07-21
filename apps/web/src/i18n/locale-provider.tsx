@@ -72,13 +72,13 @@ export function LocaleProvider({
   }, [locale, direction])
 
   return (
-    <LocaleContext.Provider value={{ locale, direction, setLocale }}>
+    <LocaleContext value={{ locale, direction, setLocale }}>
       <I18nextProvider i18n={i18n}>
         {/* Radix primitives read direction from context, not from the DOM —
             without this, menus and popovers would flip the wrong way in Hebrew. */}
         <DirectionProvider dir={direction}>{children}</DirectionProvider>
       </I18nextProvider>
-    </LocaleContext.Provider>
+    </LocaleContext>
   )
 }
 

@@ -11,6 +11,7 @@ import { FALLBACK_LOCALE, type Locale, isLocale } from '@electo-couch/i18n'
 import { AppShell } from '#/components/app-shell'
 import { AppConvexProvider } from '#/integrations/convex/provider'
 import { LocaleProvider, useLocale } from '#/i18n/locale-provider'
+import { ThemeProvider } from '#/theme/theme-provider'
 import { getConvexUrl } from '#/server/convex-url'
 import { getServerLocale } from '#/server/locale'
 
@@ -84,23 +85,33 @@ function Document({
   const { locale, direction } = useLocale()
 
   return (
-    <html lang={locale} dir={direction}>
+    // `suppressHydrationWarning` covers this element only, which is exactly the
+    // scope needed: `ThemeProvider`'s pre-hydration script stamps a class and a
+    // color-scheme onto `<html>` before React arrives, so the server's markup
+    // legitimately differs from the DOM being hydrated. `lang` and `dir` are
+    // untouched by it — they still come from the SSR-resolved locale.
+    <html lang={locale} dir={direction} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
       <body>
-        <AppConvexProvider convexUrl={convexUrl}>
-          <AppShell>{children}</AppShell>
-          <TanStackDevtools
-            config={{ position: 'bottom-right' }}
-            plugins={[
-              {
-                name: 'TanStack Router',
-                render: <TanStackRouterDevtoolsPanel />,
-              },
-            ]}
-          />
-        </AppConvexProvider>
+        {/* Inside `<body>` rather than around the document, because the script
+            it renders has to be a legal child of an element. First thing in the
+            body puts it ahead of everything it would otherwise repaint. */}
+        <ThemeProvider>
+          <AppConvexProvider convexUrl={convexUrl}>
+            <AppShell>{children}</AppShell>
+            <TanStackDevtools
+              config={{ position: 'bottom-right' }}
+              plugins={[
+                {
+                  name: 'TanStack Router',
+                  render: <TanStackRouterDevtoolsPanel />,
+                },
+              ]}
+            />
+          </AppConvexProvider>
+        </ThemeProvider>
         <Scripts />
       </body>
     </html>
