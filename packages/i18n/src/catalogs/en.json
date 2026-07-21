@@ -1,0 +1,59 @@
+{
+  "common": {
+    "appName": "electo-couch",
+    "home": "Home",
+    "skipToContent": "Skip to content",
+    "language": {
+      "label": "Language",
+      "en": "English",
+      "he": "עברית"
+    },
+    "theme": {
+      "toggle": "Toggle theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "landing": {
+    "title": "Flying in to vote? There's a couch waiting.",
+    "lede": "electo-couch connects Israelis travelling home for the Knesset election on 27 October 2026 with locals who have a place to spare. It is free, and it always will be.",
+    "how": {
+      "heading": "How it works",
+      "signIn": {
+        "title": "Sign in",
+        "body": "Social sign-in, then a one-time SMS code before you post or message. The directory stays behind sign-in so nobody's photo, bio or neighborhood is out in the open."
+      },
+      "browse": {
+        "title": "Browse offers and requests",
+        "body": "Hosts post offers, guests post requests, and both sit in one directory you can filter by neighborhood."
+      },
+      "reachOut": {
+        "title": "Say hello",
+        "body": "Either side can start the conversation. You settle the details between yourselves — there is nothing to book and nothing to pay."
+      }
+    },
+    "signIn": "Sign in to browse",
+    "signInSoon": "Sign-in opens shortly. The directory goes live well before election day.",
+    "introducer": {
+      "heading": "We introduce, we don't vouch",
+      "body": "electo-couch makes the introduction and nothing more. It does not verify anyone's character and it does not inspect anyone's home. Read the profile, ask your questions, and use your judgment — the same way you would with any stranger."
+    },
+    "voteBlind": {
+      "heading": "Nobody asks how you vote",
+      "body": "No party, no candidate, no politics anywhere on the platform. A stay is never offered or accepted in exchange for anything to do with how — or whether — anyone votes."
+    }
+  },
+  "footer": {
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "stub": "The Terms are being drafted with counsel and will be published here, in Hebrew and English, before sign-in opens."
+  },
+  "privacy": {
+    "title": "Privacy Notice",
+    "stub": "The Privacy Notice is being drafted with counsel and will be published here, in Hebrew and English, before sign-in opens."
+  }
+}

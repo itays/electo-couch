@@ -2,8 +2,10 @@
  * Shared Tailwind base. Every app/package that renders UI imports this rather
  * than `tailwindcss` directly, so the theme has a single home.
  *
- * The visual design system (palette, type scale, radii) is a downstream handoff
- * — see spec §13. Until it lands this is deliberately just the Tailwind import.
+ * Deliberately just the Tailwind import: the palette, type scale and radii are
+ * a generated shadcn preset and live one layer up, in
+ * `packages/ui/src/styles.css` (spec §7 puts the Tailwind theme in the UI
+ * package; spec §13 makes the visual system a downstream handoff).
  *
  * RTL note (spec §9): use logical utilities (`ms/me`, `ps/pe`, `start/end`,
  * `text-start/end`) everywhere; reserve `rtl:`/`ltr:` for genuinely directional
