@@ -27,8 +27,10 @@
     "@tanstack/react-start": "^1.168.32",
     "@tanstack/router-plugin": "^1.168.23",
     "convex": "^1.42.3",
+    "i18next": "^26.3.6",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "react-i18next": "^17.0.10"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.45.1",
@@ -38,6 +40,7 @@
     "@tanstack/router-cli": "^1.167.21",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
     "@types/node": "^22.10.2",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",

@@ -11,6 +11,7 @@
       "**",
       "!**/routeTree.gen.ts",
       "!**/convex/_generated",
+      "!packages/ui/src/components/ui",
       "!**/worker-configuration.d.ts",
       "!bun.lock"
     ]

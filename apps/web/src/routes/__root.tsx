@@ -6,9 +6,13 @@ import {
 } from '@tanstack/react-router'
 import { TanStackDevtools } from '@tanstack/react-devtools'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
+import { FALLBACK_LOCALE, type Locale, isLocale } from '@electo-couch/i18n'
 
+import { AppShell } from '#/components/app-shell'
 import { AppConvexProvider } from '#/integrations/convex/provider'
+import { LocaleProvider, useLocale } from '#/i18n/locale-provider'
 import { getConvexUrl } from '#/server/convex-url'
+import { getServerLocale } from '#/server/locale'
 
 import appCss from '#/styles.css?url'
 
@@ -21,11 +25,14 @@ let convexUrlPromise: Promise<string> | undefined
 
 export const Route = createRootRoute({
   // Runs on the server for the document request and is serialised into the
-  // payload, so the client gets the URL without a round trip of its own.
+  // payload, so the client gets both values without a round trip of its own.
   beforeLoad: async () => {
     convexUrlPromise ??= getConvexUrl()
 
-    return { convexUrl: await convexUrlPromise }
+    return {
+      convexUrl: await convexUrlPromise,
+      initialLocale: await resolveInitialLocale(),
+    }
   },
   head: () => ({
     meta: [
@@ -38,19 +45,52 @@ export const Route = createRootRoute({
   shellComponent: RootDocument,
 })
 
-function RootDocument({ children }: { children: ReactNode }) {
-  const { convexUrl } = useRouteContext({ from: Route.id })
+/**
+ * In the browser the answer is already in the DOM — SSR stamped `<html lang>`
+ * and `LocaleProvider` keeps it current. Reading it back costs no RPC and, more
+ * importantly, means a `beforeLoad` re-run on a client navigation cannot hand
+ * back the stale server-resolved locale and undo a visitor's switch.
+ */
+async function resolveInitialLocale(): Promise<Locale> {
+  if (typeof document === 'undefined') return getServerLocale()
 
-  // `lang`/`dir` are hardcoded for the skeleton. ITA-20 replaces them with the
-  // server-resolved locale so first paint carries the right direction (spec §9).
+  const current = document.documentElement.lang
+
+  return isLocale(current) ? current : FALLBACK_LOCALE
+}
+
+function RootDocument({ children }: { children: ReactNode }) {
+  const { convexUrl, initialLocale } = useRouteContext({ from: Route.id })
+
   return (
-    <html lang="en" dir="ltr">
+    <LocaleProvider initialLocale={initialLocale}>
+      <Document convexUrl={convexUrl}>{children}</Document>
+    </LocaleProvider>
+  )
+}
+
+/**
+ * Split from `RootDocument` purely so it sits *inside* `LocaleProvider` and can
+ * read the active locale — `lang` and `dir` have to be on the `<html>` element
+ * itself for the browser to lay the page out correctly.
+ */
+function Document({
+  convexUrl,
+  children,
+}: {
+  convexUrl: string
+  children: ReactNode
+}) {
+  const { locale, direction } = useLocale()
+
+  return (
+    <html lang={locale} dir={direction}>
       <head>
         <HeadContent />
       </head>
       <body>
         <AppConvexProvider convexUrl={convexUrl}>
-          {children}
+          <AppShell>{children}</AppShell>
           <TanStackDevtools
             config={{ position: 'bottom-right' }}
             plugins={[

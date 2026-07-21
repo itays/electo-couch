@@ -1,7 +1,6 @@
 {
-  "extends": "@electo-couch/config/tsconfig/base.json",
-  "compilerOptions": {
-    "resolveJsonModule": true
-  },
+  // `react.json` rather than `base.json`: no JSX lives here, but `react-i18next`
+  // drags React's types in, and those want the DOM lib.
+  "extends": "@electo-couch/config/tsconfig/react.json",
   "include": ["src/**/*.ts"]
 }

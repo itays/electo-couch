@@ -1,4 +1,11 @@
 {
   "extends": "@electo-couch/config/tsconfig/react.json",
+  "compilerOptions": {
+    // Mirrors the `imports` map in package.json, so the `#/` specifiers shadcn
+    // generates resolve for both TypeScript and the bundler.
+    "paths": {
+      "#/*": ["./src/*"]
+    }
+  },
   "include": ["src/**/*.ts", "src/**/*.tsx"]
 }

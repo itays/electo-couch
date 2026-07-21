@@ -1,0 +1,129 @@
+import {
+  Outlet,
+  RouterProvider,
+  createMemoryHistory,
+  createRootRoute,
+  createRoute,
+  createRouter,
+} from '@tanstack/react-router'
+import { act, render, screen } from '@testing-library/react'
+import { expect, test } from 'vitest'
+
+import { LocaleProvider } from '#/i18n/locale-provider'
+import { AppShell } from '#/components/app-shell'
+import { Landing } from './index'
+
+import type { Locale } from '@electo-couch/i18n'
+
+/**
+ * Mounts the landing page inside the real shell and a real router, because the
+ * things worth asserting — the language pill being present, the Terms/Privacy
+ * links resolving — are properties of the composition, not of `Landing` alone.
+ *
+ * The nesting mirrors `__root.tsx`: provider outside, shell around the outlet.
+ */
+async function renderLanding(locale: Locale) {
+  const rootRoute = createRootRoute({
+    component: () => (
+      <LocaleProvider initialLocale={locale}>
+        <AppShell>
+          <Outlet />
+        </AppShell>
+      </LocaleProvider>
+    ),
+  })
+  const stub = (path: string) =>
+    createRoute({
+      getParentRoute: () => rootRoute,
+      path,
+      component: () => null,
+    })
+
+  const router = createRouter({
+    routeTree: rootRoute.addChildren([
+      createRoute({
+        getParentRoute: () => rootRoute,
+        path: '/',
+        component: Landing,
+      }),
+      stub('/terms'),
+      stub('/privacy'),
+    ]),
+    history: createMemoryHistory({ initialEntries: ['/'] }),
+  })
+
+  await router.load()
+
+  // `act` because the router settles its transition state in an effect after
+  // mount; without it React warns and the assertions race that update.
+  // The app registers its own route tree in the `Register` interface, so this
+  // purpose-built test router is deliberately a different shape.
+  let result!: ReturnType<typeof render>
+  await act(async () => {
+    result = render(<RouterProvider router={router as never} />)
+  })
+
+  return result
+}
+
+test('leads with the concept, in English', async () => {
+  await renderLanding('en')
+
+  expect(
+    screen.getByRole('heading', {
+      name: "Flying in to vote? There's a couch waiting.",
+    }),
+  ).toBeDefined()
+})
+
+test('leads with the concept, in Hebrew', async () => {
+  await renderLanding('he')
+
+  expect(
+    screen.getByRole('heading', { name: 'טסים להצביע? יש ספה שמחכה.' }),
+  ).toBeDefined()
+})
+
+test('shows a sign-in call to action', async () => {
+  await renderLanding('en')
+
+  expect(
+    screen.getByRole('button', { name: 'Sign in to browse' }),
+  ).toBeDefined()
+})
+
+// Spec §6: the pill is on every screen, and the anonymous landing page is the
+// one where getting served the wrong language is most likely.
+test('carries the language switcher even with no session', async () => {
+  await renderLanding('en')
+
+  expect(screen.getByRole('button', { name: 'עברית' })).toBeDefined()
+})
+
+test('links out to the Terms and the Privacy Notice', async () => {
+  await renderLanding('en')
+
+  expect(screen.getByRole('link', { name: 'Terms' }).getAttribute('href')).toBe(
+    '/terms',
+  )
+  expect(
+    screen.getByRole('link', { name: 'Privacy' }).getAttribute('href'),
+  ).toBe('/privacy')
+})
+
+// Spec §3: Anonymous reaches the landing page and nothing else. The page must
+// not become a backdoor onto Profiles or Postings.
+test('renders without reaching for any user data', async () => {
+  const { container } = await renderLanding('en')
+
+  expect(container.textContent).not.toContain('undefined')
+  expect(screen.queryByRole('link', { name: /browse/i })).toBeNull()
+})
+
+test('states the vote-blind guarantee, which is a legal constraint not a slogan', async () => {
+  await renderLanding('en')
+
+  expect(
+    screen.getByRole('heading', { name: 'Nobody asks how you vote' }),
+  ).toBeDefined()
+})
