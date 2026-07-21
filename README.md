@@ -15,7 +15,7 @@ packages/backend/    Convex — the backend. No separate API service.
 packages/ui/         shadcn/ui components, owned in-repo + Tailwind theme
 packages/i18n/       i18next config, he/en catalogs, RTL helpers
 packages/types/      shared domain types (web + backend + future mobile)
-packages/config/     shared tsconfig, eslint, tailwind base, prettier
+packages/config/     shared tsconfig, tailwind base
 data/neighborhoods/  frozen City→Neighborhood seed data
 ```
 
@@ -54,6 +54,11 @@ Nothing secret is ever baked into the SSR build.
 
 ```bash
 turbo typecheck
-turbo lint
 turbo test
+bun run lint      # biome check . — lint + format, one pass over the whole repo
+bun run format    # biome check --write .
 ```
+
+A Husky `pre-commit` hook runs Biome over the staged files (via lint-staged),
+then `typecheck` and `test`. Biome owns both formatting and linting — there is
+no Prettier and no ESLint.

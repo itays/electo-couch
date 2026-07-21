@@ -54,7 +54,10 @@ function RootDocument({ children }: { children: ReactNode }) {
           <TanStackDevtools
             config={{ position: 'bottom-right' }}
             plugins={[
-              { name: 'TanStack Router', render: <TanStackRouterDevtoolsPanel /> },
+              {
+                name: 'TanStack Router',
+                render: <TanStackRouterDevtoolsPanel />,
+              },
             ]}
           />
         </AppConvexProvider>

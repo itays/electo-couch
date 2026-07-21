@@ -1,0 +1,7 @@
+# Abort on the first failure: without this, only the last command's exit code
+# reaches git and a lint-staged/typecheck failure would still let the commit through.
+set -e
+
+bunx lint-staged
+bun run typecheck
+bun run test

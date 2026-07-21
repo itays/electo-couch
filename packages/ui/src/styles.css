@@ -5,4 +5,4 @@
 
 /* Tell Tailwind to scan this package's components — sources outside the
  * importing app's root are not discovered automatically. */
-@source "./";
+@source './';

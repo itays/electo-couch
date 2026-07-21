@@ -198,7 +198,8 @@ electo-couch/
 │   │                        #   Radix DirectionProvider, logical-property utilities. RTL-clean.
 │   ├── i18n/                # i18next config + en.json / he.json catalogs + RTL/locale helpers.
 │   ├── types/               # shared domain types (User, Profile, Posting, ...) across web+backend+future mobile
-│   └── config/              # shared tsconfig, eslint, tailwind base, prettier
+│   └── config/              # shared tsconfig, tailwind base
+├── biome.json               # Biome: formatter + linter for the whole repo, one root pass
 ├── data/
 │   └── neighborhoods/       # static seed file(s) (JSON/SQL) for the City→Neighborhood vocab (§8)
 ├── turbo.json
@@ -209,6 +210,7 @@ electo-couch/
 - **Convex lives in `packages/backend`**, not a separate service. Frontend hosting (Workers) and backend (Convex) are the only two deploy targets.
 - **Secrets:** Convex deployment URL is a plain Worker var; auth-provider keys, Twilio, and Resend keys are `wrangler secret put` (runtime-only, not baked into the SSR build). Convex function secrets are set in the Convex dashboard.
 - **Cloudflare monorepo deploy:** set the per-Worker root directory to `apps/web`; drive builds with a Turborepo filter (`turbo deploy -F web`).
+- **Toolchain:** Biome owns both formatting and linting — no Prettier, no ESLint. It runs as a single root pass (`bun run lint` / `bun run format`), so there is no per-package `lint` script and no `lint` task in `turbo.json`. A Husky `pre-commit` hook runs Biome over the staged files via lint-staged, then `typecheck` and `test`.
 - This layout is the V0 baseline — a builder may split `packages/ui` or add a `packages/emails` for the templates (§10) if it reads cleaner; the boundaries above are the intended seams.
 
 ---
