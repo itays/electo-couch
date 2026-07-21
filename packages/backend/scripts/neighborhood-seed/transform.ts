@@ -101,7 +101,7 @@ function assertOneCityEach(neighborhoods: Neighborhood[]): void {
 }
 
 /**
- * Turns the OSM `place` nodes found inside a city into that city's slice of the
+ * Turns the OSM `place` elements found inside a city into that city's slice of the
  * Neighborhood vocabulary. Pure — the network and the file writing live in
  * `overpass.ts` and `build.ts`.
  */

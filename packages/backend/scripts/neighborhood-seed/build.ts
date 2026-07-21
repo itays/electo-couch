@@ -4,7 +4,8 @@
  *   bun run --filter @electo-couch/backend seed:build
  *
  * A one-time build step, not a runtime dependency (spec §8): it reads the
- * hand-curated launch list, harvests each city's `place` nodes from Overpass,
+ * hand-curated launch list, harvests each city's `place` nodes, ways and
+ * relations from Overpass,
  * and writes the result back into `data/neighborhoods/` for review. Committing
  * that output is what makes the vocabulary reproducible — the app only ever
  * reads the frozen files.

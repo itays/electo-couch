@@ -59,7 +59,13 @@ type OverpassResponse = {
   elements: OverpassElement[]
 }
 
-const MAX_ATTEMPTS = 10
+/**
+ * Deliberately patient: a run harvests every city in one process, so giving up
+ * on the ninth city throws away the eight before it and costs the public
+ * instance a whole second run. At the 90s cap this waits ~25 minutes for one
+ * city before conceding, which is cheaper for everyone than starting over.
+ */
+const MAX_ATTEMPTS = 20
 
 /** Comfortably past the `[timeout:180]` the query itself asks Overpass for. */
 const REQUEST_TIMEOUT_MS = 200_000

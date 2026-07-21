@@ -8,7 +8,7 @@ import type { Doc } from './_generated/dataModel'
 
 /**
  * Read access to the seeded City → Neighborhood vocabulary (spec §8). The whole
- * vocabulary is ~12 cities and ~350 neighborhoods, so the browse filter and the
+ * vocabulary is 12 cities and ~450 neighborhoods, so the browse filter and the
  * Post form can hold all of it — there is no pagination to design around.
  *
  * Both queries return the domain shape rather than the stored document: the

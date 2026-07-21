@@ -26,13 +26,35 @@ bun run --filter @electo-couch/backend seed:load    # the frozen files → Conve
 ```
 
 `seed:build` queries Overpass for `place` ∈ {suburb, neighbourhood, quarter}
-nodes inside each city's administrative boundary, drops anything missing
-`name:he` or `name:en`, de-duplicates the areas OSM maps twice, applies
+nodes, ways and relations inside each city's administrative boundary — Israeli
+mappers use all three and the sets barely overlap, so nodes alone would lose
+Florentin, Neve Tzedek and Bavli — drops anything missing `name:he` or
+`name:en`, de-duplicates the areas OSM maps twice, applies
 `curation.json`, and writes the result sorted by slug so a re-run produces a
 reviewable diff. It fails loudly when a curation entry goes stale — an exclusion
 matching nothing, or a gap-fill OSM has since caught up on. The public Overpass
 instance sheds load aggressively, so the script backs off and retries and a full
 run can take several minutes.
+
+### When a neighborhood straddles a municipal line
+
+Overpass hands a city every element its boundary *overlaps*, so an area sitting
+on the line arrives under both neighbours — Jaffa's Ajami is harvested by Bat
+Yam as well as Tel Aviv-Yafo. Seeding both copies would show the same place
+twice in the filter, so `seed:build` refuses to emit a seed while any OSM
+element is claimed by two cities, and names the offenders.
+
+Resolve each by asking OSM which municipality contains the element's centre —
+the lat/lon are in `neighborhoods.json` — and excluding the losing side:
+
+```
+[out:json][timeout:60];is_in(LAT,LON)->.a;area.a["admin_level"="8"];out tags;
+```
+
+Watch for an exclusion that already removes the winning copy for another reason:
+the Tel Aviv-Yafo copy of `Ajami and Givat Aliyah` is dropped as a bundled
+variant, which would leave the *Bat Yam* copy as the survivor. Both copies have
+to go.
 
 `seed:load` replaces both tables outright (`convex import --replace`). That is
 safe because nothing in the app writes them, and because a Posting references a

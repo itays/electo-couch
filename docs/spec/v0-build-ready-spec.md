@@ -219,10 +219,10 @@ electo-couch/
 
 Resolved in [ITA-16](https://linear.app/itaysidis/issue/ITA-16) ([research](../research/city-neighborhood-reference-data-source.md)). Neighborhood is a controlled, seeded vocabulary (see the shape in §4).
 
-- **Seed the Neighborhood tier from OpenStreetMap** (`place` ∈ {suburb, neighbourhood, quarter} nodes; ~88% carry both `name:he` + `name:en`; ODbL 1.0 — attribution + share-alike, light obligations). Use **Wikidata (CC0)** as a gap-filler for the few Merkaz cities OSM under-covers. Seed the **City tier** from OSM/gov.il, hand-curated to the launch list. **CBS statistical areas rejected** as a name source (census codes, wrong granularity).
+- **Seed the Neighborhood tier from OpenStreetMap** (`place` ∈ {suburb, neighbourhood, quarter} nodes, ways *and* relations; ~88% carry both `name:he` + `name:en`; ODbL 1.0 — attribution + share-alike, light obligations). Use **Wikidata (CC0)** as a gap-filler for the few Merkaz cities OSM under-covers. Seed the **City tier** from OSM/gov.il, hand-curated to the launch list. **CBS statistical areas rejected** as a name source (census codes, wrong granularity).
 - **One-time build-step seed, not a runtime dependency:** run an Overpass query per target city → drop entries missing he/en → curate (dedupe, merge variants) → freeze into a static seed file in `data/neighborhoods/`. The app never calls Overpass at runtime.
 - Keep own stable slug/UUID as the primary key; retain `osm_id` / `wikidata_qid` as provenance.
-- **V0 scope:** ~**10–12 cities / ~300–350 neighborhoods**, Gush Dan-weighted. Required anchors: Tel Aviv-Yafo, Jerusalem, Haifa, Be'er Sheva (~190 neighborhoods). High-traffic adds: Ramat Gan, Givatayim, Herzliya, Petah Tikva, Rishon LeZion, Bat Yam/Holon, Netanya.
+- **V0 scope: 12 cities / 450 neighborhoods**, Gush Dan-weighted. Required anchors: Tel Aviv-Yafo, Jerusalem, Haifa, Be'er Sheva (244 neighborhoods). High-traffic adds: Ramat Gan, Givatayim, Herzliya, Petah Tikva, Rishon LeZion, Bat Yam/Holon, Netanya. (Planned as ~300–350; the estimate was taken from OSM's `place` **node** layer alone, and ITA-21 found that Israeli mappers put as many neighborhoods on ways and relations — Florentin, Neve Tzedek, Kerem HaTeimanim and Bavli are all area-only. Harvesting all three is what the number reflects.)
 - **Attribution to ship:** "Neighborhood data © OpenStreetMap contributors, ODbL" (+ CC0 note for any Wikidata rows).
 
 ---
