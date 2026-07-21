@@ -43,7 +43,7 @@ Everything in §3–§12: the three-tier access model, the domain model, the cor
 
 | Layer | Choice | Ticket / doc |
 |---|---|---|
-| Monorepo | **Turborepo** (pnpm workspaces) | map Notes; layout firmed in §7 |
+| Monorepo | **Turborepo** (Bun workspaces) | map Notes; layout firmed in §7 |
 | Web app | **TanStack Start** (SSR) | map Notes |
 | Frontend hosting | **Cloudflare Workers** (Tel Aviv edge PoP, official TanStack partner, real free tier) | [ITA-10](https://linear.app/itaysidis/issue/ITA-10) · [hosting research](../research/2026-07-18-hosting-cloudflare-vs-flyio-and-convex-scaling.md) |
 | Backend + realtime DB | **Convex** — the backend, no separate API/NestJS service. **EU West (Ireland) region, chosen at project creation (immutable later).** | map Notes · [ITA-8](https://linear.app/itaysidis/issue/ITA-8) · [ITA-10](https://linear.app/itaysidis/issue/ITA-10) |
@@ -181,7 +181,7 @@ Above ~880px: top nav replaces the bottom tabs; Browse becomes a two-column grid
 
 ## 7. Monorepo package layout *(fog graduated during assembly)*
 
-Turborepo + pnpm workspaces. Structured so `apps/mobile` (React Native) can be added later without moving shared code.
+Turborepo + Bun workspaces. Structured so `apps/mobile` (React Native) can be added later without moving shared code.
 
 ```
 electo-couch/
@@ -203,7 +203,7 @@ electo-couch/
 ├── data/
 │   └── neighborhoods/       # static seed file(s) (JSON/SQL) for the City→Neighborhood vocab (§8)
 ├── turbo.json
-└── package.json             # pnpm workspaces
+└── package.json             # Bun workspaces
 ```
 
 **Notes:**
