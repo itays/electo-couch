@@ -35,7 +35,7 @@ _Hebrew_: **מאומת טלפונית**; the act is **אימות טלפוני**.
 ### The directory
 
 **Directory**:
-The single browsable feed of Postings, filtered by kind and by Neighborhood. Reachable only behind sign-in.
+The single browsable feed of Postings, filtered by kind and by Location. Reachable only behind sign-in.
 _Hebrew_: **מדריך**.
 _Avoid_: Feed, board, listings. In Hebrew especially, avoid **לוח** — "לוח מודעות" is the classified-ads board, exactly the commercial reading "directory" was chosen to escape.
 
@@ -54,10 +54,12 @@ A Posting whose kind is `request` — a Guest asking for a place to crash.
 _Hebrew_: **בקשה**.
 _Avoid_: Wanted ad.
 
-**Neighborhood**:
-The single location a Posting is tied to — where an offer *is*, or where a request *wants* to be. Drawn from a controlled, seeded vocabulary of `City → Neighborhood` entries, each with a stable id and Hebrew + English display names. Guests filter the directory by Neighborhood.
-_Hebrew_: **שכונה**, within a **עיר**. These are the seeded display names, so the Hebrew here is data, not just copy.
-_Avoid_: Area, location, address (there is no street address — location is neighborhood-level only).
+**Location**:
+One entry in the controlled, seeded vocabulary of Israeli localities — the single place a Posting is tied to, where an offer *is* or where a request *wants* to be. The vocabulary is the full data.gov.il locality list (all 1310 rows, keyed on `סמל_ישוב`), each entry carrying our own stable slug and Hebrew + English display names. It is deliberately **flat**: there is no city/neighborhood hierarchy, because a guest is constrained to the locality they are registered to vote in, and that is the granularity the product matches on. Guests filter the directory by Location, selecting one or more.
+
+A Location is a *row in that vocabulary* — not an address, not a coordinate, not an area or region. There is no street address anywhere in the product, and no map.
+_Hebrew_: **יישוב** — the registry's own word for the thing, and the one the vocabulary is keyed on (`סמל_ישוב`). These are the seeded display names, so the Hebrew here is data, not just copy. Avoid **שכונה** and **עיר**: the vocabulary is flat and has neither tier.
+_Avoid_: Neighborhood, city, area, address, region.
 
 **When-note**:
 A Posting's free-text description of *when* — e.g. "can host Oct 26–29, flexible". Deliberately unstructured: the app is an introducer, not a booking engine, so there are no structured dates and no date filtering.

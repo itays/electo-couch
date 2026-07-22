@@ -16,7 +16,7 @@ packages/ui/         shadcn/ui components, owned in-repo + Tailwind theme
 packages/i18n/       i18next config, he/en catalogs, RTL helpers
 packages/types/      shared domain types (web + backend + future mobile)
 packages/config/     shared tsconfig, tailwind base
-data/neighborhoods/  frozen City→Neighborhood seed data
+data/localities/     frozen Location seed data (gov.il locality vocabulary)
 ```
 
 Turborepo over Bun workspaces. `apps/mobile` (React Native) can be added later
