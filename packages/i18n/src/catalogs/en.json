@@ -22,11 +22,11 @@
       "heading": "How it works",
       "signIn": {
         "title": "Sign in",
-        "body": "Social sign-in, then a one-time SMS code before you post or message. The directory stays behind sign-in so nobody's photo, bio or neighborhood is out in the open."
+        "body": "Social sign-in, then a one-time SMS code before you post or message. The directory stays behind sign-in so nobody's photo, bio or location is out in the open."
       },
       "browse": {
         "title": "Browse offers and requests",
-        "body": "Hosts post offers, guests post requests, and both sit in one directory you can filter by neighborhood."
+        "body": "Hosts post offers, guests post requests, and both sit in one directory you can filter by location."
       },
       "reachOut": {
         "title": "Say hello",
