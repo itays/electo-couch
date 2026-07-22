@@ -19,7 +19,7 @@ A free, CouchSurfing-style **web** app connecting Israelis flying in for the 27 
 - **Introducer, not guarantor.** Users assess their own matches; the platform disclaims responsibility.
 - **Vote-choice-blind.** No political content, targeting, or party affiliation anywhere on-platform. Matching never conditions on how or whether anyone votes. This is what keeps the product clear of election-bribery law — see §11.
 - **Trust floor.** Real profiles (photo + bio), in-app messaging, report/block, **social login only** (Facebook / Google / LinkedIn — no email/password) **+ Twilio SMS phone verification**. Phone numbers are collected, kept server-side (never shown publicly), and deleted post-election.
-- **Neighborhood-level location.** City + neighborhood only; no building number, no map integration. Guests filter by neighborhood.
+- **Locality-level location.** One **Location** per Posting, drawn from a seeded vocabulary of Israeli localities; no building number, no map integration. Guests filter Browse by Location (multi-select).
 - **Responsive web only** for V0. React Native is a later effort.
 - **i18n is a V0 requirement**, not a fast-follow — Hebrew + English with a user-facing switcher and full RTL support.
 
@@ -32,7 +32,9 @@ Everything in §3–§12: the three-tier access model, the domain model, the cor
 - **In-app payments / paid marketplace** — decided free/altruistic.
 - **Native mobile** — web only; React Native is a later effort (the monorepo leaves room for it — see §7).
 - **Reputation / review system** — no time to accrue history before a one-time event.
-- **Exact-location maps** — neighborhood-level only, for host privacy.
+- **Exact-location maps** — locality-level only, for host privacy.
+- **Neighborhood-level granularity** — collapsed out by [ITA-39](https://linear.app/itaysidis/issue/ITA-39); one flat Location tier.
+- **Distance-radius / "nearby" Location search** — needs per-locality lat/lon plus new UI; ruled out on scope.
 - **Go-to-market / supply-seeding** — getting hosts and guests onto the app is growth, a separate effort.
 - **Structured availability dates / date filtering** — deliberately a free-text when-note (see [ADR-0002](../adr/0002-structured-location-freetext-time.md)).
 - **SMS notifications, web push, in-app digests** — email is the only out-of-app channel (see §10).
@@ -68,7 +70,7 @@ From [ADR-0003](../adr/0003-three-tier-access-model.md). Access is gated in thre
 | **Authenticated** | Social-logged-in, not yet phone-verified | Browse the full directory. **Cannot** post or message. |
 | **Verified** | Phone-verified (Twilio OTP) | Create Postings and send Messages. |
 
-- Browse is gated behind sign-in primarily for **host privacy** (real photos/bios/neighborhoods must not be publicly crawlable/indexable) and to raise the sybil floor. The landing page stays anonymous as the growth/conversion surface.
+- Browse is gated behind sign-in primarily for **host privacy** (real photos/bios/locations must not be publicly crawlable/indexable) and to raise the sybil floor. The landing page stays anonymous as the growth/conversion surface.
 - Participation (post/message) is gated behind **phone verification** — the hard sybil-resistance layer — while looking stays low-friction.
 - **Non-goal:** the sign-in wall is not a DDoS defense. Volumetric attacks are handled by Cloudflare (WAF, rate-limiting, bot management) in front of the Workers app.
 
@@ -96,7 +98,7 @@ Field lists below are the V0 baseline — a builder should firm exact Convex val
 **Posting** — one polymorphic entity ([ADR-0001](../adr/0001-single-polymorphic-posting.md)), **not** separate Listing/Request.
 - `id`, `authorId` (→ User)
 - `kind`: `offer | request`
-- `neighborhoodId` (→ one Neighborhood, controlled vocab — §8)
+- `locationSlug` (→ one Location, controlled vocab — §8; slug not `_id`, per [ADR-0004](../adr/0004-vocabulary-keyed-by-own-slug.md))
 - `whenNote`: free text (no structured dates — [ADR-0002](../adr/0002-structured-location-freetext-time.md))
 - `status`: `active | paused | closed | removed` (`removed` = operator takedown, auditably distinct from author-`closed` — §12). No draft state; Postings publish directly.
 - **Kind-specific fields** (branch on `kind`):
@@ -120,11 +122,11 @@ Field lists below are the V0 baseline — a builder should firm exact Convex val
 
 **ModerationAction** — append-only audit record of a single operator action (remove Posting, ban User): actor, action type, target (User or Posting), timestamp, optional link to the prompting Report, optional reason. Handles proactive (no-Report) actions and one-Report-many-actions. Purged post-election.
 
-**Neighborhood / City** — controlled, seeded vocabulary (§8):
+**Location** — controlled, seeded vocabulary, one flat tier (§8; [ADR-0005](../adr/0005-single-tier-location-vocabulary.md)). No City or Neighborhood entity exists:
 ```
-City         { id, name_he, name_en, slug }
-Neighborhood { id, city_id, name_he, name_en, slug, osm_id?, wikidata_qid?, lat?, lon? }
+Location { slug, nameHe, nameEn, govIlCode, searchAliases[], osmId? }
 ```
+`slug` is the primary key everything references; `govIlCode` (`סמל_ישוב`) is unique provenance and the re-seed idempotency key ([ADR-0004](../adr/0004-vocabulary-keyed-by-own-slug.md)).
 
 ---
 
@@ -160,11 +162,11 @@ Four destinations: **Browse · Inbox · Post · Me.** Bottom tab bar on mobile; 
 
 ### Browse — "Two tabs"
 
-Offers and Requests as **top-level tabs** (not a combined feed, not a city-first drill-down), each with a city + neighborhood filter above the list. Mobile: single-column list. Desktop: two-column card grid. New listings appear instantly (Convex reactivity).
+Offers and Requests as **top-level tabs** (not a combined feed, not a city-first drill-down), each with a single searchable **Location filter, multi-select** (empty = show all) above the list. Mobile: single-column list. Desktop: two-column card grid. New listings appear instantly (Convex reactivity).
 
 ### Post — one shared form
 
-One form for both kinds; an **offer/request segmented control** at the top switches the kind-dependent fields (offer: sleeps, pets/smoking/accessible, hosting-preference; request: party size). Every posting also has a neighborhood picker and a free-text "when" note (no date picker).
+One form for both kinds; an **offer/request segmented control** at the top switches the kind-dependent fields (offer: sleeps, pets/smoking/accessible, hosting-preference; request: party size). Every posting also has a single searchable **Location picker** — one control, not a city+neighborhood pair — and a free-text "when" note (no date picker). UI copy: **יישוב** / "City or town".
 
 ### Other screens
 
@@ -201,7 +203,7 @@ electo-couch/
 │   └── config/              # shared tsconfig, tailwind base
 ├── biome.json               # Biome: formatter + linter for the whole repo, one root pass
 ├── data/
-│   └── neighborhoods/       # static seed file(s) (JSON/SQL) for the City→Neighborhood vocab (§8)
+│   └── localities/         # static seed file(s) for the flat Location vocabulary (§8)
 ├── turbo.json
 └── package.json             # Bun workspaces
 ```
@@ -217,13 +219,14 @@ electo-couch/
 
 ## 8. Location reference data
 
-Resolved in [ITA-16](https://linear.app/itaysidis/issue/ITA-16) ([research](../research/city-neighborhood-reference-data-source.md)). Neighborhood is a controlled, seeded vocabulary (see the shape in §4).
+Resolved in [ITA-39](https://linear.app/itaysidis/issue/ITA-39), superseding [ITA-16](https://linear.app/itaysidis/issue/ITA-16) ([original research](../research/city-neighborhood-reference-data-source.md), now largely historical). Rationale: [ADR-0005](../adr/0005-single-tier-location-vocabulary.md). Location is a controlled, seeded vocabulary — **one flat tier** (shape in §4).
 
-- **Seed the Neighborhood tier from OpenStreetMap** (`place` ∈ {suburb, neighbourhood, quarter} nodes, ways *and* relations; ~88% carry both `name:he` + `name:en`; ODbL 1.0 — attribution + share-alike, light obligations). Use **Wikidata (CC0)** as a gap-filler for the few Merkaz cities OSM under-covers. Seed the **City tier** from OSM/gov.il, hand-curated to the launch list. **CBS statistical areas rejected** as a name source (census codes, wrong granularity).
-- **One-time build-step seed, not a runtime dependency:** run an Overpass query per target city → drop entries missing he/en → curate (dedupe, merge variants) → freeze into a static seed file in `data/neighborhoods/`. The app never calls Overpass at runtime.
-- Keep own stable slug/UUID as the primary key; retain `osm_id` / `wikidata_qid` as provenance.
-- **V0 scope: 12 cities / 450 neighborhoods**, Gush Dan-weighted. Required anchors: Tel Aviv-Yafo, Jerusalem, Haifa, Be'er Sheva (244 neighborhoods). High-traffic adds: Ramat Gan, Givatayim, Herzliya, Petah Tikva, Rishon LeZion, Bat Yam/Holon, Netanya. (Planned as ~300–350; the estimate was taken from OSM's `place` **node** layer alone, and ITA-21 found that Israeli mappers put as many neighborhoods on ways and relations — Florentin, Neve Tzedek, Kerem HaTeimanim and Bavli are all area-only. Harvesting all three is what the number reflects.)
-- **Attribution to ship:** "Neighborhood data © OpenStreetMap contributors, ODbL" (+ CC0 note for any Wikidata rows).
+- **Scope: all 1310 localities, uncurated.** The seed is the complete data.gov.il Population & Immigration Authority locality list (datastore resource `5c78e9fa-c2e2-4771-93ff-7f400a12f7ba`), keyed on `סמל_ישוב`. No launch list, no hand-picking. Israelis vote where they are *registered*, so the registry's own code list is the vocabulary the product's core constraint is expressed in — and any hand-drawn subset would be a political line on a vote-choice-blind product (§11).
+- **gov.il is the spine; OSM supplies English.** gov.il is authoritative for `govIlCode` and `nameHe`. Its `english` column is **not** a display name — it is ALL-CAPS CBS romanization (`PETAH TIQWA`, `BENE BERAQ`, `ZEFAT`), with 15 names truncated at 20 chars and 4 empty; the diaspora audience will not match it when searching. So **OpenStreetMap `name:en` overlays real English**, title-cased romanization is the fallback, `nameHe` is the last resort, and the raw romanization is kept in `searchAliases[]` so "Safed" and "Zefat" both find צפת.
+- **One-time build-step seed, not a runtime dependency:** fetch gov.il → overlay OSM `name:en` via Overpass → mint slugs → freeze into a static seed file in `data/localities/`. The app never calls Overpass or data.gov.il at runtime.
+- **Keys:** own `slug` is the primary key ([ADR-0004](../adr/0004-vocabulary-keyed-by-own-slug.md)); `govIlCode` unique provenance + re-seed idempotency key; `osmId` provenance. Six slugs collide across the source and are disambiguated with the gov.il code; the pipeline **aborts** on any unresolved duplicate.
+- **Browse filters multi-select**, because one flat tier fragments Gush Dan into ~15 islands (§6).
+- **Attribution: unresolved — do not ship the old string.** `"Neighborhood data © OpenStreetMap contributors, ODbL"` no longer describes this artifact. Open: data.gov.il's licence and its attribution requirement, and whether the OSM overlay makes the merged seed a *derivative* database (ODbL share-alike applies to all of it) or a *collective* one (it does not). Parked deliberately; see the pre-launch checklist (§14).
 
 ---
 
@@ -251,7 +254,7 @@ Resolved in [ITA-13](https://linear.app/itaysidis/issue/ITA-13).
   - New message → **immediate email, coalesced per-conversation** (no further email for that conversation until the recipient opens it; counter resets on open).
   - **No digests.**
 - **User control:** a single **global email-notifications toggle** on the User, **default on**, with a plain "you may miss stay requests" warning, plus a "manage notifications" link in every email footer. No per-event/per-posting granularity.
-- **Email content = teaser, not snippet:** sender first name + photo, event type ("wants to stay" / "replied"), Posting neighborhood, prominent deep-link into the conversation. **No message body** in the email (keeps content out of an undeletable surface per §11 privacy posture, and forces the reply back into the moderated in-app space). Templates localized to the **recipient's** language (`User.language`), RTL-aware.
+- **Email content = teaser, not snippet:** sender first name + photo, event type ("wants to stay" / "replied"), Posting Location, prominent deep-link into the conversation. **No message body** in the email (keeps content out of an undeletable surface per §11 privacy posture, and forces the reply back into the moderated in-app space). Templates localized to the **recipient's** language (`User.language`), RTL-aware.
 - **Sending infra:** **Resend** via `@convex-dev/resend` (durable, queued, retryable sends from a Convex mutation). Free tier for build/early launch; **budget Resend Pro ($20/mo) for the campaign spike** — the free plan's **100-emails/day** cap (not the 3,000/mo) is the binding constraint at peak.
 - **Day-one build task (not launch-week):** register + warm a dedicated sending domain (`mail.<domain>`) with SPF/DKIM/DMARC.
 
@@ -277,12 +280,12 @@ Two lawyer sign-offs are required pre-launch (see §14). The research below is d
 
 ### Privacy / data-protection posture ([ITA-8](https://linear.app/itaysidis/issue/ITA-8) · [research](../research/privacy-compliance-v0.md))
 
-**GDPR-lite is enough.** Post-Amendment-13, the data (social identity + verified phone + neighborhood) sits below Israeli database-registration/notification thresholds; OTP texts are exempt from the §30A spam law; EU adequacy is intact (EU→Israel transfers need no extra safeguards). Concrete build requirements:
+**GDPR-lite is enough.** Post-Amendment-13, the data (social identity + verified phone + Location) sits below Israeli database-registration/notification thresholds; OTP texts are exempt from the §30A spam law; EU adequacy is intact (EU→Israel transfers need no extra safeguards). Concrete build requirements:
 
-- **Publish a plain-language privacy notice** covering: controller identity/contact; what's collected (name, email, photo, maybe employer; verified phone; city+neighborhood); why; legal basis (consent); who it's shared with (matched counterpart, Convex processor, Twilio, OAuth IdPs — no sale/marketing); **retention window**; access/correction/deletion rights and how to exercise them; whether data is mandatory/voluntary + consequence; complaint routes (Israeli PPA; EU users' home authority); registration status. This single artifact satisfies both Israel's §11 notice duty and GDPR Art. 13.
+- **Publish a plain-language privacy notice** covering: controller identity/contact; what's collected (name, email, photo, maybe employer; verified phone; Location); why; legal basis (consent); who it's shared with (matched counterpart, Convex processor, Twilio, OAuth IdPs — no sale/marketing); **retention window**; access/correction/deletion rights and how to exercise them; whether data is mandatory/voluntary + consequence; complaint routes (Israeli PPA; EU users' home authority); registration status. This single artifact satisfies both Israel's §11 notice duty and GDPR Art. 13.
 - **Un-bundled consent** — a separate, not-pre-ticked checkbox at account creation, **not** baked into the "Sign in with Google" click. Record `consentedAt` + policy version on the User (§4).
-- **Auto post-election deletion** — a scheduled **Convex cron** that purges/anonymizes phone, neighborhood, employer, and profile data on a fixed, published date: **~45 days post-election (publish the exact date, e.g. "~11 Dec 2026")**. Reports + ModerationActions are purged in the same wipe (no durable ban list). Consent-record stubs may be decoupled and kept minimally longer to defend a claim.
-- **Phone gated behind authz'd queries** — never expose `phoneNumber` via a general/public Convex query. Use `internalQuery` for server-only reads; public queries hand-pick returned fields (return `{name, neighborhood}`, never the raw user doc) and enforce shape with return validators.
+- **Auto post-election deletion** — a scheduled **Convex cron** that purges/anonymizes phone, Location, employer, and profile data on a fixed, published date: **~45 days post-election (publish the exact date, e.g. "~11 Dec 2026")**. Reports + ModerationActions are purged in the same wipe (no durable ban list). Consent-record stubs may be decoupled and kept minimally longer to defend a claim.
+- **Phone gated behind authz'd queries** — never expose `phoneNumber` via a general/public Convex query. Use `internalQuery` for server-only reads; public queries hand-pick returned fields (return `{name, location}`, never the raw user doc) and enforce shape with return validators.
 - **Choose the Convex EU West (Ireland) region at project creation** — immutable later; keeps EU-user data EU-hosted.
 - **Self-service "view my data / delete my account"** (even a support-email flow is acceptable at V0) for Art. 15/17 + Israeli §13/§14 rights.
 - Don't `console.log` phone numbers or full user objects (dashboard log retention).
@@ -319,7 +322,8 @@ A ready-to-fire handoff prompt for that Claude Design session is prepared at [`d
 - [ ] Create the Convex project in **EU West (Ireland)** (immutable — must be right at creation).
 - [ ] Pin `better-auth ≥ 1.4.9` + `@convex-dev/better-auth ≥ 0.10.9`; prototype the phone-link flow against Convex dev.
 - [ ] Register + warm the `mail.<domain>` sending domain (SPF/DKIM/DMARC) — day-one, not launch-week.
-- [ ] Seed the City→Neighborhood vocabulary (OSM + Wikidata, ~10–12 cities) into `data/neighborhoods/`.
+- [ ] Seed the flat Location vocabulary (all 1310 gov.il localities + OSM `name:en` overlay) into `data/localities/`.
+- [ ] **Resolve seed licensing + attribution** — data.gov.il's licence and its attribution requirement, and whether the OSM `name:en` overlay makes the merged seed a derivative database under ODbL share-alike. The old string `"Neighborhood data © OpenStreetMap contributors, ODbL"` must not ship ([ITA-39](https://linear.app/itaysidis/issue/ITA-39)).
 - [ ] Build the post-election deletion Convex cron with the published date wired in.
 - [ ] Fire the visual-design handoff (§13) in parallel.
 
@@ -340,7 +344,7 @@ A ready-to-fire handoff prompt for that Claude Design session is prepared at [`d
 
 **Domain:** [`CONTEXT.md`](../../CONTEXT.md) · [ADR-0001 polymorphic Posting](../adr/0001-single-polymorphic-posting.md) · [ADR-0002 location vs time](../adr/0002-structured-location-freetext-time.md) · [ADR-0003 three-tier access](../adr/0003-three-tier-access-model.md)
 
-**Decision tickets:** [ITA-7 election law](https://linear.app/itaysidis/issue/ITA-7) · [ITA-8 privacy](https://linear.app/itaysidis/issue/ITA-8) · [ITA-9 auth provider](https://linear.app/itaysidis/issue/ITA-9) · [ITA-10 hosting/scaling](https://linear.app/itaysidis/issue/ITA-10) · [ITA-11 domain model](https://linear.app/itaysidis/issue/ITA-11) · [ITA-12 languages/RTL](https://linear.app/itaysidis/issue/ITA-12) · [ITA-13 notifications](https://linear.app/itaysidis/issue/ITA-13) · [ITA-14 screens/flows](https://linear.app/itaysidis/issue/ITA-14) · [ITA-16 neighborhood data](https://linear.app/itaysidis/issue/ITA-16) · [ITA-17 phone linking](https://linear.app/itaysidis/issue/ITA-17) · [ITA-18 moderation](https://linear.app/itaysidis/issue/ITA-18)
+**Decision tickets:** [ITA-7 election law](https://linear.app/itaysidis/issue/ITA-7) · [ITA-8 privacy](https://linear.app/itaysidis/issue/ITA-8) · [ITA-9 auth provider](https://linear.app/itaysidis/issue/ITA-9) · [ITA-10 hosting/scaling](https://linear.app/itaysidis/issue/ITA-10) · [ITA-11 domain model](https://linear.app/itaysidis/issue/ITA-11) · [ITA-12 languages/RTL](https://linear.app/itaysidis/issue/ITA-12) · [ITA-13 notifications](https://linear.app/itaysidis/issue/ITA-13) · [ITA-14 screens/flows](https://linear.app/itaysidis/issue/ITA-14) · [~~ITA-16 neighborhood data~~](https://linear.app/itaysidis/issue/ITA-16) (superseded) · [ITA-39 single-tier Location vocabulary](https://linear.app/itaysidis/issue/ITA-39) · [ITA-17 phone linking](https://linear.app/itaysidis/issue/ITA-17) · [ITA-18 moderation](https://linear.app/itaysidis/issue/ITA-18)
 
 **Research:** [election law](../research/election-law-free-lodging.md) · [privacy](../research/privacy-compliance-v0.md) · [auth provider](../research/auth-provider-comparison.md) · [Better Auth phone linking](../research/better-auth-phone-account-linking.md) · [hosting & Convex scaling](../research/2026-07-18-hosting-cloudflare-vs-flyio-and-convex-scaling.md) · [neighborhood data](../research/city-neighborhood-reference-data-source.md)
 
