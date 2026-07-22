@@ -16,9 +16,7 @@
     "dev": "convex dev",
     "codegen": "convex codegen",
     "deploy": "convex deploy",
-    "seed:build": "bun run scripts/neighborhood-seed/build.ts",
-    "seed:load": "convex import --table cities --replace -y ../../data/neighborhoods/cities.json && convex import --table neighborhoods --replace -y ../../data/neighborhoods/neighborhoods.json",
-    "typecheck": "tsc --noEmit -p convex && tsc --noEmit -p scripts && tsc --noEmit",
+    "typecheck": "tsc --noEmit -p convex && tsc --noEmit",
     "test": "vitest run"
   },
   "dependencies": {
