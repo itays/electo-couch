@@ -13,7 +13,8 @@
       "light": "Light",
       "dark": "Dark",
       "system": "System"
-    }
+    },
+    "signOut": "Sign out"
   },
   "landing": {
     "title": "Flying in to vote? There's a couch waiting.",
@@ -34,7 +35,6 @@
       }
     },
     "signIn": "Sign in to browse",
-    "signInSoon": "Sign-in opens shortly. The directory goes live well before election day.",
     "introducer": {
       "heading": "We introduce, we don't vouch",
       "body": "electo-couch makes the introduction and nothing more. It does not verify anyone's character and it does not inspect anyone's home. Read the profile, ask your questions, and use your judgment — the same way you would with any stranger."
@@ -43,6 +43,43 @@
       "heading": "Nobody asks how you vote",
       "body": "No party, no candidate, no politics anywhere on the platform. A stay is never offered or accepted in exchange for anything to do with how — or whether — anyone votes."
     }
+  },
+  "signIn": {
+    "title": "Sign in to electo-couch",
+    "lede": "The directory sits behind sign-in so that nobody's photo, description or town is out in the open. Pick whichever account you already have.",
+    "provider": {
+      "google": "Continue with Google",
+      "facebook": "Continue with Facebook",
+      "linkedin": "Continue with LinkedIn"
+    },
+    "noPassword": "There is no password to create and none to forget — electo-couch does not keep one.",
+    "error": {
+      "title": "That didn't work",
+      "banned": "This account has been removed from electo-couch and cannot sign in.",
+      "generic": "Sign-in did not complete. Please try again, or try a different account."
+    }
+  },
+  "consent": {
+    "title": "Two things to agree to",
+    "lede": "Both are separate on purpose: nothing here was agreed to by signing in, and you can read each one before you tick it.",
+    "terms": "I accept the <termsLink>Terms of Use</termsLink>, including that a stay is never conditioned on how or whether anyone votes.",
+    "privacy": "I have read the <privacyLink>Privacy Notice</privacyLink> and agree to electo-couch holding my details as it describes.",
+    "email": "Email me when someone starts a conversation or replies",
+    "emailHint": "Off means you may miss a request to stay. You can change this any time in Settings.",
+    "continue": "Continue",
+    "failed": "We couldn't record that. Please try again."
+  },
+  "browse": {
+    "title": "Directory",
+    "empty": {
+      "title": "Nothing here yet",
+      "body": "Offers and requests will appear here as people post them. The directory opens well before election day."
+    },
+    "verifyGate": {
+      "title": "Before you post or send a message",
+      "body": "You'll confirm a phone number with a one-time SMS code. Browsing needs nothing — this is only for taking part."
+    },
+    "post": "Post an offer or a request"
   },
   "footer": {
     "terms": "Terms",

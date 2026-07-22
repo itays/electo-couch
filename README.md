@@ -61,10 +61,13 @@ Nothing secret is ever baked into the SSR build.
 
 - **Convex deployment URL** — not a secret. A plain Worker var (`CONVEX_URL` in
   `apps/web/wrangler.jsonc`), read at request time.
-- **Web app secrets** (auth provider keys) — `wrangler secret put <NAME>`,
-  runtime-only.
-- **Convex function secrets** (Twilio, Resend) — the Convex dashboard or
-  `bunx convex env set`.
+- **Convex function secrets** (auth provider keys, Twilio, Resend) — the Convex
+  dashboard or `bunx convex env set`. See
+  [`packages/backend/README.md`](packages/backend/README.md#auth).
+- **Web app secrets** — none today, and by design. Better Auth runs *inside*
+  Convex, so the OAuth client secrets never reach the Worker; the app only
+  proxies `/api/auth/*` through to the deployment. If that ever changes, the
+  mechanism is `wrangler secret put <NAME>`, runtime-only.
 
 ## Checks
 

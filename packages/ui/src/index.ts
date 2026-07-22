@@ -17,7 +17,13 @@
  * one, so the app's bundle is not the whole library.
  */
 
+export { Alert, AlertDescription, AlertTitle } from './components/ui/alert'
+
 export { Button, buttonVariants } from './components/ui/button'
+
+export { Checkbox } from './components/ui/checkbox'
+
+export { Label } from './components/ui/label'
 
 export {
   DropdownMenu,

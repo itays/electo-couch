@@ -36,11 +36,43 @@ the flat gov.il locality list — see
 [`data/localities/`](../../data/localities/). Nothing here reads or writes the
 vocabulary until ITA-21 lands.
 
+## Auth
+
+Better Auth runs here, not in the web app (spec §5): `convex/auth.ts` holds the
+server config, `convex/http.ts` mounts its endpoints, and the browser reaches
+them through the app's same-origin `/api/auth/*` proxy so the session cookie
+stays first-party. Social login only — Facebook, Google, LinkedIn, no
+email/password.
+
+`better-auth` and `@convex-dev/better-auth` are pinned well above the floor spec
+§5 sets (`>= 1.4.9` / `>= 0.10.9`). Below it, a Convex adapter date-string bug
+wiped verification records — treat a downgrade as a data-loss change.
+
+### Deployment variables
+
+Set with `bunx convex env set <NAME> <value>`:
+
+| Variable | What it is |
+| --- | --- |
+| `SITE_URL` | The **web app's** origin, e.g. `https://electo-couch-web.workers.dev`. OAuth redirect URIs are built against it. Not this deployment's URL. |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth app. |
+| `FACEBOOK_CLIENT_ID` / `FACEBOOK_CLIENT_SECRET` | Facebook OAuth app. |
+| `LINKEDIN_CLIENT_ID` / `LINKEDIN_CLIENT_SECRET` | LinkedIn OAuth app. |
+
+Each provider's OAuth app needs `${SITE_URL}/api/auth/callback/${provider}`
+registered as an authorised redirect URI.
+
+An unset credential is not caught at deploy time — the module has to stay
+pushable before its secrets exist. It shows up as a provider button that fails
+instantly, and not identically per provider: Facebook refuses with
+`CLIENT_ID_AND_SECRET_REQUIRED`, while Google and LinkedIn build an authorize URL
+with an empty `client_id` and let the provider reject it.
+
 ## Secrets
 
-Convex function secrets (Twilio, Resend, auth provider keys) go in the Convex
-dashboard or `bunx convex env set`, never in this repo. The web app's secrets are
-a separate set — the whole policy is in the root README.
+Convex function secrets (auth provider keys, Twilio, Resend) go in the Convex
+dashboard or `bunx convex env set`, never in this repo. The whole policy is in
+the root README.
 
 ## Tests
 

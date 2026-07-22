@@ -53,6 +53,7 @@ async function renderLanding(locale: Locale) {
       }),
       stub('/terms'),
       stub('/privacy'),
+      stub('/sign-in'),
     ]),
     history: createMemoryHistory({ initialEntries: ['/'] }),
   })
@@ -89,12 +90,16 @@ test('leads with the concept, in Hebrew', async () => {
   ).toBeDefined()
 })
 
-test('shows a sign-in call to action', async () => {
+// The one way out of the Anonymous tier, so it has to be a real navigation
+// rather than the inert placeholder it was before sign-in existed.
+test('shows a sign-in call to action that leads to sign-in', async () => {
   await renderLanding('en')
 
   expect(
-    screen.getByRole('button', { name: 'Sign in to browse' }),
-  ).toBeDefined()
+    screen
+      .getByRole('link', { name: 'Sign in to browse' })
+      .getAttribute('href'),
+  ).toBe('/sign-in')
 })
 
 // Spec §6: the pill is on every screen, and the anonymous landing page is the
@@ -133,8 +138,15 @@ test('links out to the Terms and the Privacy Notice', async () => {
 test('renders without reaching for any user data', async () => {
   const { container } = await renderLanding('en')
 
+  const hrefs = Array.from(container.querySelectorAll('a')).map((link) =>
+    link.getAttribute('href'),
+  )
+
   expect(container.textContent).not.toContain('undefined')
-  expect(screen.queryByRole('link', { name: /browse/i })).toBeNull()
+  // Asserted on the destination rather than the link text: the CTA reads "Sign
+  // in to browse", which is the right words for a link that must not go there.
+  expect(hrefs).not.toContain('/browse')
+  expect(hrefs).toContain('/sign-in')
 })
 
 test('states the vote-blind guarantee, which is a legal constraint not a slogan', async () => {

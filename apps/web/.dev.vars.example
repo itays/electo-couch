@@ -8,3 +8,8 @@
 
 # Convex dev deployment (same URL as packages/backend/.env.local).
 CONVEX_URL=
+
+# Only for a local or self-hosted Convex backend, which puts HTTP actions on a
+# neighbouring port (3211 next to 3210). Against a cloud deployment leave this
+# empty — it is derived from CONVEX_URL.
+CONVEX_SITE_URL=

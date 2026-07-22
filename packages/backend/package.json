@@ -20,6 +20,8 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@convex-dev/better-auth": "^0.12.5",
+    "better-auth": "^1.6.24",
     "convex": "^1.42.3"
   },
   "devDependencies": {
