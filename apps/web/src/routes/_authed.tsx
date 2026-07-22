@@ -20,6 +20,12 @@ export const Route = createFileRoute('/_authed')({
   beforeLoad: async () => {
     const viewer = await getViewer()
 
+    // `anonymous` covers two cases that are deliberately indistinguishable
+    // here: no session at all, and a session belonging to a User banned since
+    // it was minted. Both land on sign-in with no banner — the common case is
+    // simply "not signed in", and telling *that* visitor something went wrong
+    // would be a lie. A banned User learns why on their next sign-in attempt,
+    // where the session hook answers `error=BANNED` (see `convex/auth.ts`).
     if (viewer.tier === 'anonymous') throw redirect({ to: '/sign-in' })
     if (!viewer.hasConsented) throw redirect({ to: '/consent' })
 

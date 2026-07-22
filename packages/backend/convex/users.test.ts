@@ -283,6 +283,44 @@ describe('recordConsent', () => {
     expect(user.consentPolicyVersion).toBe(CONSENT_POLICY_VERSION)
   })
 
+  // The consent record is the legal artifact: the moment, and the policy text
+  // the visitor was actually shown. A replay must not move it forward onto a
+  // version they never saw.
+  test('never re-stamps a consent it has already recorded', async () => {
+    const t = setup()
+    vi.setSystemTime(new Date('2026-08-01T09:00:00Z'))
+
+    const { asViewer } = await signIn(t)
+    await consent(asViewer)
+    const first = await theUser(t)
+
+    // Half an hour on, and deliberately still inside the session's own hour —
+    // the point is a live visitor replaying the step, not an expired one.
+    vi.setSystemTime(new Date('2026-08-01T09:30:00Z'))
+    await consent(asViewer)
+
+    const again = await theUser(t)
+    expect(again.consentedAt).toBe(first.consentedAt)
+    expect(again.consentPolicyVersion).toBe(first.consentPolicyVersion)
+  })
+
+  // Preferences are not the consent record — the latest answer wins, which is
+  // what makes a Settings screen possible later without a second mutation.
+  test('still takes the latest email and language answers on a repeat', async () => {
+    const t = setup()
+
+    const { asViewer } = await signIn(t)
+    await consent(asViewer, { emailNotificationsEnabled: true, language: 'he' })
+    await consent(asViewer, {
+      emailNotificationsEnabled: false,
+      language: 'en',
+    })
+
+    const user = await theUser(t)
+    expect(user.emailNotificationsEnabled).toBe(false)
+    expect(user.language).toBe('en')
+  })
+
   test('refuses either checkbox on its own', async () => {
     const t = setup()
 

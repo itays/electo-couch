@@ -46,7 +46,7 @@
   },
   "signIn": {
     "title": "Sign in to electo-couch",
-    "lede": "The directory sits behind sign-in so that nobody's photo, description or town is out in the open. Pick whichever account you already have.",
+    "lede": "The directory sits behind sign-in so that nobody's photo, description or location is out in the open. Pick whichever account you already have.",
     "provider": {
       "google": "Continue with Google",
       "facebook": "Continue with Facebook",

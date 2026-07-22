@@ -52,18 +52,8 @@ export const viewer = query({
 
     if (!authUser) return ANONYMOUS
 
-    const user = await userByAuthId(ctx, authUser._id)
-
-    // The `user.onCreate` trigger writes this row in the same transaction as
-    // the Better Auth row, so a session without one should be impossible. If it
-    // ever happens, refusing to guess is safer than inventing a tier.
-    if (!user) {
-      throw new ConvexError(
-        'Signed in, but no User row exists for the session.',
-      )
-    }
-
-    const tier = accessTierOf(authUser, { banned: user.status === 'banned' })
+    const user = await requireUserByAuthId(ctx, authUser._id)
+    const tier = accessTierOf(authUser, user)
 
     if (tier === 'anonymous') return ANONYMOUS
 
@@ -99,13 +89,7 @@ export const recordConsent = mutation({
   returns: v.null(),
   handler: async (ctx, args) => {
     const authUser = await authComponent.getAuthUser(ctx)
-    const user = await userByAuthId(ctx, authUser._id)
-
-    if (!user) {
-      throw new ConvexError(
-        'Signed in, but no User row exists for the session.',
-      )
-    }
+    const user = await requireUserByAuthId(ctx, authUser._id)
 
     if (user.status === 'banned') {
       throw new ConvexError('This account has been removed from the platform.')
@@ -116,8 +100,18 @@ export const recordConsent = mutation({
     }
 
     await ctx.db.patch(user._id, {
-      consentedAt: Date.now(),
-      consentPolicyVersion: CONSENT_POLICY_VERSION,
+      // Consent is recorded once and never re-stamped. This is the legal
+      // artifact: the moment and the policy text the visitor actually saw. A
+      // second call — a stale tab, a replayed request, a hand-rolled one —
+      // must not be able to quietly move that date forward onto a policy
+      // version they were never shown.
+      ...(user.consentedAt === undefined
+        ? {
+            consentedAt: Date.now(),
+            consentPolicyVersion: CONSENT_POLICY_VERSION,
+          }
+        : {}),
+      // Preferences, unlike the consent record, are always the latest answer.
       emailNotificationsEnabled: args.emailNotificationsEnabled,
       language: args.language,
     })
@@ -153,6 +147,26 @@ function userByAuthId(
     .query('users')
     .withIndex('by_auth_id', (q) => q.eq('authId', authId))
     .unique()
+}
+
+/**
+ * The User behind a live session.
+ *
+ * The `user.onCreate` trigger writes this row in the same transaction as the
+ * Better Auth row, so a session without one should be impossible. If it ever
+ * happens, refusing to guess is safer than inventing a tier or a consent state.
+ */
+async function requireUserByAuthId(
+  ctx: QueryCtx,
+  authId: string,
+): Promise<Doc<'users'>> {
+  const user = await userByAuthId(ctx, authId)
+
+  if (!user) {
+    throw new ConvexError('Signed in, but no User row exists for the session.')
+  }
+
+  return user
 }
 
 function profileByUserId(
