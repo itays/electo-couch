@@ -2,8 +2,6 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@electo-couch/ui'
 
-import { Route as AuthedRoute } from '#/routes/_authed'
-
 /**
  * Browse — where onboarding lands (spec §6), and empty until the directory
  * ticket fills it.
@@ -19,9 +17,21 @@ export const Route = createFileRoute('/_authed/browse')({
 })
 
 function Browse() {
+  // `_authed` has already turned an anonymous visitor away, so the only
+  // question left is Authenticated vs Verified — and only the latter can post.
+  const { viewer } = Route.useRouteContext()
+
+  return <BrowseView canPost={viewer.tier === 'verified'} />
+}
+
+/**
+ * Presentational on purpose, like the consent step: no router context and no
+ * Convex, so the one thing spec §3 draws through this screen — who may post —
+ * can be rendered straight in a test. The route above turns the tier into the
+ * single `canPost` decision this view acts on.
+ */
+export function BrowseView({ canPost }: { canPost: boolean }) {
   const { t } = useTranslation()
-  const { viewer } = AuthedRoute.useRouteContext()
-  const canPost = viewer.tier === 'verified'
 
   return (
     <div className="flex flex-col gap-10">
