@@ -5,7 +5,7 @@ import { betterAuth } from 'better-auth/minimal'
 
 import { components, internal } from './_generated/api'
 import authConfig from './auth.config'
-import { oauthCredentials, siteUrl } from './lib/env'
+import { oauthCredentials, requireSiteUrl, siteUrl } from './lib/env'
 import { FALLBACK_LANGUAGE } from './lib/language'
 
 import type { AuthFunctions, GenericCtx } from '@convex-dev/better-auth'
@@ -79,12 +79,28 @@ export const authComponent = createClient<DataModel>(components.betterAuth, {
 
 export const { onCreate, onUpdate, onDelete } = authComponent.triggersApi()
 
+/**
+ * Is `ctx` a real request context, or the empty `{}` the component passes to
+ * `createAuth({})` at route-registration time to read static options?
+ *
+ * The distinction decides how hard an unset `SITE_URL` should fail (see
+ * `createAuth`): a real ctx carries the Convex runtime handles, the static one
+ * is a bare object. `runQuery` is present on every query/mutation/action ctx
+ * and absent from `{}`.
+ */
+const isServingRequest = (ctx: GenericCtx<DataModel>): boolean =>
+  'runQuery' in ctx
+
 export const createAuth = (ctx: GenericCtx<DataModel>) =>
   betterAuth({
     // The *web app's* origin, not this deployment's: sign-in traffic reaches
     // Better Auth through the app's `/api/auth/$` proxy, so that is the origin
-    // OAuth redirect URIs are built against. See `lib/env.ts`.
-    baseURL: siteUrl(),
+    // OAuth redirect URIs are built against. Required once we are actually
+    // serving a request — an unset value there silently builds redirects and
+    // the session cookie against `.convex.site`. At registration time (`{}`)
+    // it may still be absent, so a fresh deployment stays pushable. See
+    // `lib/env.ts`.
+    baseURL: isServingRequest(ctx) ? requireSiteUrl() : siteUrl(),
     database: authComponent.adapter(ctx),
 
     /**

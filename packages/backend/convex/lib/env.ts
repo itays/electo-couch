@@ -24,9 +24,44 @@ declare const process: { env: Record<string, string | undefined> }
 
 export type SocialProvider = 'GOOGLE' | 'FACEBOOK' | 'LINKEDIN'
 
-/** The app's own origin. `undefined` lets Better Auth fall back to the request. */
+/**
+ * The app's own origin, or `undefined` when `SITE_URL` is unset.
+ *
+ * The `undefined` is only safe at push time, where the component builds a
+ * *static* Better Auth instance (`createAuth({})`) to read route paths and a
+ * fresh deployment has not had its secrets set yet — the same reason
+ * `oauthCredentials` tolerates a gap. When a request is actually being served,
+ * call {@link requireSiteUrl} instead: an unset value there does not stay
+ * `undefined` harmlessly, it makes Better Auth fall back to the request host —
+ * `.convex.site`, the third-party origin the `/api/auth` proxy exists to keep
+ * off. See `auth.ts`.
+ */
 export function siteUrl(): string | undefined {
   return process.env.SITE_URL
+}
+
+/**
+ * The app's own origin, or a loud error if `SITE_URL` is unset.
+ *
+ * The counterpart to {@link siteUrl} for the request path. Left to fall back,
+ * an unset `SITE_URL` builds OAuth redirect URIs and the session cookie against
+ * this deployment's `.convex.site` host: the redirect URIs then no longer match
+ * the `${SITE_URL}/api/auth/callback/${provider}` ones registered with each
+ * provider, and the cookie becomes third-party — Safari and anyone with
+ * third-party cookies off drop it. Both fail *silently* at the layers we own
+ * and only surface as an opaque provider rejection. Fail here instead, the way
+ * `CONVEX_URL` already does in `apps/web/src/server/auth-server.ts`.
+ */
+export function requireSiteUrl(): string {
+  const value = process.env.SITE_URL
+  if (!value) {
+    throw new Error(
+      'SITE_URL is not set. It is the web app origin OAuth redirect URIs are ' +
+        'built against (e.g. https://electo-couch-web.workers.dev). Set it ' +
+        'with `bunx convex env set SITE_URL <origin>`.',
+    )
+  }
+  return value
 }
 
 /**
