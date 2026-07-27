@@ -12,6 +12,7 @@ import { AppShell } from '#/components/app-shell'
 import { AppConvexProvider } from '#/integrations/convex/provider'
 import { LocaleProvider, useLocale } from '#/i18n/locale-provider'
 import { ThemeProvider } from '#/theme/theme-provider'
+import { getAuthToken } from '#/server/auth'
 import { getConvexUrl } from '#/server/convex-url'
 import { getServerLocale } from '#/server/locale'
 
@@ -33,6 +34,11 @@ export const Route = createRootRoute({
     return {
       convexUrl: await convexUrlPromise,
       initialLocale: await resolveInitialLocale(),
+      // Only meaningful on the server render — in the browser the Convex client
+      // is already holding a live token and `initialToken` is ignored, so this
+      // deliberately does not pay for an RPC on client navigations.
+      initialToken:
+        typeof document === 'undefined' ? await getAuthToken() : null,
     }
   },
   head: () => ({
@@ -61,11 +67,15 @@ async function resolveInitialLocale(): Promise<Locale> {
 }
 
 function RootDocument({ children }: { children: ReactNode }) {
-  const { convexUrl, initialLocale } = useRouteContext({ from: Route.id })
+  const { convexUrl, initialLocale, initialToken } = useRouteContext({
+    from: Route.id,
+  })
 
   return (
     <LocaleProvider initialLocale={initialLocale}>
-      <Document convexUrl={convexUrl}>{children}</Document>
+      <Document convexUrl={convexUrl} initialToken={initialToken}>
+        {children}
+      </Document>
     </LocaleProvider>
   )
 }
@@ -77,9 +87,11 @@ function RootDocument({ children }: { children: ReactNode }) {
  */
 function Document({
   convexUrl,
+  initialToken,
   children,
 }: {
   convexUrl: string
+  initialToken: string | null
   children: ReactNode
 }) {
   const { locale, direction } = useLocale()
@@ -99,7 +111,7 @@ function Document({
             it renders has to be a legal child of an element. First thing in the
             body puts it ahead of everything it would otherwise repaint. */}
         <ThemeProvider>
-          <AppConvexProvider convexUrl={convexUrl}>
+          <AppConvexProvider convexUrl={convexUrl} initialToken={initialToken}>
             <AppShell>{children}</AppShell>
             <TanStackDevtools
               config={{ position: 'bottom-right' }}

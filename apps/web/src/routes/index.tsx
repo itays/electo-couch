@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { Link, createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@electo-couch/ui'
 
@@ -25,15 +25,12 @@ export function Landing() {
         </p>
 
         <div className="mt-2 flex flex-col items-start gap-2">
-          {/* Sign-in itself arrives with ITA-22. The CTA is present and
-              deliberately inert rather than absent, so the page reads as the
-              conversion surface it is meant to be. */}
-          <Button size="lg" disabled>
-            {t('landing.signIn')}
+          {/* The only way out of the Anonymous tier. A `Link` rather than a
+              button with a handler: it is a navigation, so it should be
+              middle-clickable and readable in the status bar like one. */}
+          <Button size="lg" asChild>
+            <Link to="/sign-in">{t('landing.signIn')}</Link>
           </Button>
-          <p className="text-sm text-muted-foreground">
-            {t('landing.signInSoon')}
-          </p>
         </div>
       </section>
 

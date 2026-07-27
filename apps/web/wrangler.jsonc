@@ -15,7 +15,14 @@
   //
   // Set per environment with: wrangler deploy --var CONVEX_URL:<url>
   // or by editing this value. Local dev reads it from .dev.vars.
+  //
+  // CONVEX_SITE_URL is the HTTP-actions host, where Better Auth's endpoints
+  // live. It is normally derived from CONVEX_URL by swapping .convex.cloud for
+  // .convex.site, so it is left empty here and treated as unset. Fill it only
+  // for a local or self-hosted backend, which serves HTTP actions on its own
+  // port rather than its own host. See apps/web/src/server/convex-site-url.ts.
   "vars": {
-    "CONVEX_URL": "https://fortunate-emu-578.eu-west-1.convex.cloud"
+    "CONVEX_URL": "https://fortunate-emu-578.eu-west-1.convex.cloud",
+    "CONVEX_SITE_URL": ""
   }
 }

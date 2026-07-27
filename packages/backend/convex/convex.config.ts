@@ -1,12 +1,14 @@
+import betterAuth from '@convex-dev/better-auth/convex.config'
 import { defineApp } from 'convex/server'
 
 /**
  * Convex component registry.
  *
- * V0 will register `@convex-dev/better-auth` (auth, ITA-*) and
- * `@convex-dev/resend` (transactional email, spec §10) here. Empty for now —
- * the file exists so those tickets add a line rather than a seam.
+ * `@convex-dev/resend` (transactional email, spec §10) joins Better Auth here
+ * when the notification ticket lands.
  */
 const app = defineApp()
+
+app.use(betterAuth)
 
 export default app
