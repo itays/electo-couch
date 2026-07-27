@@ -1,6 +1,6 @@
 import { createClient } from '@convex-dev/better-auth'
 import { convex } from '@convex-dev/better-auth/plugins'
-import { APIError } from 'better-auth/api'
+import { APIError, getSessionFromCtx } from 'better-auth/api'
 import { betterAuth } from 'better-auth/minimal'
 import { phoneNumber } from 'better-auth/plugins/phone-number'
 
@@ -187,7 +187,22 @@ export const createAuth = (ctx: GenericCtx<DataModel>) =>
          * Auth's own code is written to a verification row nobody reads. See
          * `lib/twilio.ts` for why Verify rather than a plain SMS.
          */
-        sendOTP: async ({ phoneNumber: to }) => {
+        sendOTP: async ({ phoneNumber: to }, otpCtx) => {
+          // `/phone-number/send-otp` is unauthenticated in Better Auth — it has
+          // to be, for the sign-up-by-phone flow we do not use. Left that way
+          // it is an open button that spends money: anyone can pump it to text
+          // arbitrary numbers, and Twilio Fraud Guard is a backstop, not a
+          // door. Every legitimate call comes from an Authenticated visitor who
+          // pressed Post, so demand exactly that. The verify half already keys
+          // on the same session (`updatePhoneNumber`), so this only refuses
+          // requests that could never have finished anyway.
+          if (!otpCtx || !(await getSessionFromCtx(otpCtx))) {
+            throw new APIError('UNAUTHORIZED', {
+              code: 'SESSION_REQUIRED',
+              message: 'Sign in before verifying a phone number.',
+            })
+          }
+
           await twilioVerify(requireTwilioConfig()).start(to)
         },
 

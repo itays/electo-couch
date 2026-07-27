@@ -1,5 +1,5 @@
 import { useId, useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import {
   Button,
   Input,
@@ -26,18 +26,25 @@ import { toE164 } from './phone-number'
  * decides what a success means; this owns the conversation and, mostly, which
  * of three quite different failures the visitor is told about.
  */
-export function PhoneVerifySheet({
-  open,
-  onOpenChange,
-  onSendOtp,
-  onVerify,
-}: {
-  open: boolean
-  onOpenChange: (open: boolean) => void
+/**
+ * The two things the sheet cannot do for itself. They travel together
+ * everywhere — the caller supplies both, and both steps of the flow need the
+ * pair — so they are one type rather than two props repeated at each level.
+ */
+export type VerifyOperations = {
   /** Text a code to this number. Rejects if it could not be sent. */
   onSendOtp: (phoneNumber: string) => Promise<void>
   /** How the check went. Rejects only if the check itself broke. */
   onVerify: (phoneNumber: string, code: string) => Promise<VerifyOutcome>
+}
+
+export function PhoneVerifySheet({
+  open,
+  onOpenChange,
+  ...operations
+}: VerifyOperations & {
+  open: boolean
+  onOpenChange: (open: boolean) => void
 }) {
   const { t } = useTranslation()
 
@@ -57,7 +64,7 @@ export function PhoneVerifySheet({
             below is fresh on each open. That is deliberate: a half-entered
             number from an attempt abandoned twenty minutes ago is not something
             to restore. */}
-        <VerifyFlow onSendOtp={onSendOtp} onVerify={onVerify} />
+        <VerifyFlow {...operations} />
       </SheetContent>
     </Sheet>
   )
@@ -82,13 +89,7 @@ export type VerifyOutcome = 'verified' | 'wrongCode' | 'taken'
  */
 type Failure = 'invalid' | 'wrongCode' | 'taken' | 'failed'
 
-function VerifyFlow({
-  onSendOtp,
-  onVerify,
-}: {
-  onSendOtp: (phoneNumber: string) => Promise<void>
-  onVerify: (phoneNumber: string, code: string) => Promise<VerifyOutcome>
-}) {
+function VerifyFlow({ onSendOtp, onVerify }: VerifyOperations) {
   const { t } = useTranslation()
   const numberId = useId()
   const codeId = useId()
@@ -101,6 +102,10 @@ function VerifyFlow({
   const [code, setCode] = useState('')
   const [pending, setPending] = useState(false)
   const [failure, setFailure] = useState<Failure | null>(null)
+
+  // Named once rather than re-derived at each of the three places the two steps
+  // differ — the field, the button's label, and the footer.
+  const onCodeStep = sentTo !== null
 
   const send = async (phoneNumber: string) => {
     setPending(true)
@@ -158,7 +163,39 @@ function VerifyFlow({
         else void submitCode(sentTo)
       }}
     >
-      {sentTo === null ? (
+      {onCodeStep ? (
+        <div className="flex flex-col gap-2">
+          <Label htmlFor={codeId}>{t('verifyPhone.code.label')}</Label>
+          <Input
+            id={codeId}
+            // A single field rather than six boxes, because `one-time-code` is
+            // what makes iOS and Android offer the code straight from the SMS,
+            // and it is most reliable on one input.
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            maxLength={6}
+            dir="ltr"
+            value={code}
+            onChange={(event) => setCode(event.target.value)}
+            disabled={pending}
+            aria-invalid={failure === 'wrongCode'}
+          />
+          <p className="text-sm text-muted-foreground">
+            {/* The canonical number, not what they typed: if the code went to
+                the wrong phone this is where they can see that it did.
+
+                `<bdi dir="ltr">` and not bare interpolation: a `+972…` dropped
+                straight into a Hebrew sentence has its `+` pushed to the far
+                end by the bidi algorithm, so the number renders wrong in
+                exactly the language most of these visitors are reading. */}
+            <Trans
+              i18nKey="verifyPhone.code.sentTo"
+              values={{ phoneNumber: sentTo }}
+              components={{ number: <bdi dir="ltr" /> }}
+            />
+          </p>
+        </div>
+      ) : (
         <div className="flex flex-col gap-2">
           <Label htmlFor={numberId}>{t('verifyPhone.number.label')}</Label>
           <Input
@@ -181,29 +218,6 @@ function VerifyFlow({
             {t('verifyPhone.number.hint')}
           </p>
         </div>
-      ) : (
-        <div className="flex flex-col gap-2">
-          <Label htmlFor={codeId}>{t('verifyPhone.code.label')}</Label>
-          <Input
-            id={codeId}
-            // A single field rather than six boxes, because `one-time-code` is
-            // what makes iOS and Android offer the code straight from the SMS,
-            // and it is most reliable on one input.
-            inputMode="numeric"
-            autoComplete="one-time-code"
-            maxLength={6}
-            dir="ltr"
-            value={code}
-            onChange={(event) => setCode(event.target.value)}
-            disabled={pending}
-            aria-invalid={failure === 'wrongCode'}
-          />
-          <p className="text-sm text-muted-foreground">
-            {/* The canonical number, not what they typed: if the code went to
-                the wrong phone this is where they can see that it did. */}
-            {t('verifyPhone.code.sentTo', { phoneNumber: sentTo })}
-          </p>
-        </div>
       )}
 
       {failure ? (
@@ -213,12 +227,12 @@ function VerifyFlow({
       ) : null}
 
       <Button type="submit" size="lg" disabled={pending}>
-        {sentTo === null
-          ? t('verifyPhone.number.send')
-          : t('verifyPhone.code.verify')}
+        {onCodeStep
+          ? t('verifyPhone.code.verify')
+          : t('verifyPhone.number.send')}
       </Button>
 
-      {sentTo === null ? null : (
+      {onCodeStep ? (
         <div className="flex flex-wrap justify-center gap-2">
           {/* Both of the reasons a code does not arrive: it went to the wrong
               number, or it did not go. Neither should cost a reload. */}
@@ -242,7 +256,7 @@ function VerifyFlow({
             {t('verifyPhone.code.resend')}
           </Button>
         </div>
-      )}
+      ) : null}
     </form>
   )
 }

@@ -159,7 +159,7 @@ test('sends someone whose number is already spoken for somewhere useful', async 
 
   expect(await screen.findByRole('alert')).toHaveProperty(
     'textContent',
-    expect.stringMatching(/already confirmed on another account/i),
+    expect.stringMatching(/already confirmed that number/i),
   )
 })
 
@@ -176,6 +176,20 @@ test('tells them to wait when the check itself fails', async () => {
     'textContent',
     expect.stringMatching(/try again in a moment/i),
   )
+})
+
+// The number is shown so a visitor can spot that the code went to the wrong
+// phone — which it cannot do if the digits are reordered on the way to the
+// screen. A `+972…` dropped bare into a Hebrew sentence has its `+` pushed to
+// the far end by the bidi algorithm; `<bdi>` isolates it. Invisible in English,
+// which is exactly why it needs pinning.
+test('isolates the number from the direction of the sentence around it', async () => {
+  await reachCodeStep()
+
+  const number = screen.getByText('+972501234567')
+
+  expect(number.tagName).toBe('BDI')
+  expect(number.getAttribute('dir')).toBe('ltr')
 })
 
 // Mistyping the number is the likeliest reason no code arrives, and it happens

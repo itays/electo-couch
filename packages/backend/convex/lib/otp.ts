@@ -1,3 +1,8 @@
+/**
+ * The rules around a one-time code that are ours rather than Better Auth's or
+ * Twilio's — currently one, and the one the Verified tier rests on.
+ */
+
 import { isE164 } from './phone'
 
 import type { TwilioVerify } from './twilio'
