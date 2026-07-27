@@ -23,7 +23,17 @@ export { Button, buttonVariants } from './components/ui/button'
 
 export { Checkbox } from './components/ui/checkbox'
 
+export { Input } from './components/ui/input'
+
 export { Label } from './components/ui/label'
+
+export {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+} from './components/ui/sheet'
 
 export {
   DropdownMenu,

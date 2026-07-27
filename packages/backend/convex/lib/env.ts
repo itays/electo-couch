@@ -11,10 +11,16 @@
  * | `GOOGLE_CLIENT_ID` / `_SECRET`   | Google OAuth app credentials.             |
  * | `FACEBOOK_CLIENT_ID` / `_SECRET` | Facebook OAuth app credentials.           |
  * | `LINKEDIN_CLIENT_ID` / `_SECRET` | LinkedIn OAuth app credentials.           |
+ * | `TWILIO_ACCOUNT_SID`      | Twilio account SID (`AC…`) — the Basic-auth user for every Verify call. |
+ * | `TWILIO_AUTH_TOKEN`       | Its auth token. Rotatable in the Twilio console; rotate here in the same minute. |
+ * | `TWILIO_VERIFY_SERVICE_SID` | The Verify service (`VA…`) the OTPs are sent through. One per environment, so a dev deployment cannot consume production's quota. |
  *
  * Each provider's OAuth app needs `${SITE_URL}/api/auth/callback/${provider}`
- * registered as an authorised redirect URI.
+ * registered as an authorised redirect URI. Setting the three Twilio values up
+ * from scratch is `docs/runbooks/twilio-phone-otp.md`.
  */
+
+import type { TwilioConfig } from './twilio'
 
 // Convex functions run on a V8 isolate with `process.env` but nothing else from
 // Node, so this is declared narrowly here rather than by pulling `@types/node`
@@ -61,6 +67,39 @@ export function requireSiteUrl(): string {
         'with `bunx convex env set SITE_URL <origin>`.',
     )
   }
+  return value
+}
+
+/**
+ * The Twilio Verify credentials, or a loud error naming the one that is missing.
+ *
+ * Strict, where {@link oauthCredentials} is forgiving, because of *when* it is
+ * read: this is called from inside Better Auth's `sendOTP` / `verifyOTP` hooks
+ * (see `auth.ts`), which only run when somebody is actually verifying a phone.
+ * Convex never reaches it while analysing the module at push time, so there is
+ * no fresh-deployment gap to keep pushable — and an empty credential here does
+ * not degrade, it silently texts nobody.
+ */
+export function requireTwilioConfig(): TwilioConfig {
+  return {
+    accountSid: requireEnv('TWILIO_ACCOUNT_SID'),
+    authToken: requireEnv('TWILIO_AUTH_TOKEN'),
+    verifyServiceSid: requireEnv('TWILIO_VERIFY_SERVICE_SID'),
+  }
+}
+
+function requireEnv(name: string): string {
+  const value = process.env[name]
+
+  if (!value) {
+    throw new Error(
+      `${name} is not set. Phone verification needs all of ` +
+        'TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN and TWILIO_VERIFY_SERVICE_SID; ' +
+        'set them with `bunx convex env set <NAME> <value>`. Where each value ' +
+        'comes from: docs/runbooks/twilio-phone-otp.md.',
+    )
+  }
+
   return value
 }
 

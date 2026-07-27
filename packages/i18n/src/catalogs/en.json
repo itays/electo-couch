@@ -81,6 +81,27 @@
     },
     "post": "Post an offer or a request"
   },
+  "verifyPhone": {
+    "title": "Confirm your phone number",
+    "lede": "One text with a six-digit code, and you can post and send messages. Your number is kept to us — it never appears on your profile and nobody you talk to can see it.",
+    "number": {
+      "label": "Mobile number",
+      "placeholder": "050-123-4567",
+      "hint": "An Israeli number can be written the way you always write it. From anywhere else, start with the country code.",
+      "send": "Send me a code",
+      "invalid": "That doesn't look like a mobile number a text can reach. Have another look — landlines can't receive a code."
+    },
+    "code": {
+      "label": "The six-digit code",
+      "sentTo": "Sent to {{phoneNumber}}.",
+      "verify": "Confirm",
+      "change": "Use a different number",
+      "resend": "Send another code",
+      "wrong": "That code didn't match. It may have expired, in which case send another."
+    },
+    "taken": "That number is already confirmed on another account. If that account is yours, sign out and sign back in with it.",
+    "failed": "We couldn't send that code. Please try again in a moment."
+  },
   "footer": {
     "terms": "Terms",
     "privacy": "Privacy"

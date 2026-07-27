@@ -1,46 +1,63 @@
 import { render, screen } from '@testing-library/react'
-import { expect, test } from 'vitest'
+import userEvent from '@testing-library/user-event'
+import { expect, test, vi } from 'vitest'
 
 import { LocaleProvider } from '#/i18n/locale-provider'
 import { BrowseView } from './browse'
 
 /**
- * Browse is where the tier line of spec §3 first becomes visible: an
- * Authenticated visitor may look but not post, a Verified one may do both. The
- * route hands the view a single `canPost` decision, so these tests work that
- * prop directly — the same presentational approach the consent step takes.
+ * Browse is where the tier line of spec §3 first becomes visible, and where
+ * spec §6 has visitors cross it. The route hands the view a single `canPost`
+ * decision and the press to report, so these tests work those props directly —
+ * the same presentational approach the consent step takes.
  *
  * This screen was never rendered under test until a real session first landed
  * on it, which is exactly how a cross-route import that only broke at render
  * time slipped through; a render test is what closes that gap.
  */
-function renderBrowse(canPost: boolean) {
+function renderBrowse(canPost: boolean, onPost = vi.fn()) {
   render(
     <LocaleProvider initialLocale="en">
-      <BrowseView canPost={canPost} />
+      <BrowseView canPost={canPost} onPost={onPost} />
     </LocaleProvider>,
   )
 
-  return { post: screen.getByRole('button', { name: /post an offer/i }) }
+  return {
+    post: screen.getByRole('button', { name: /post an offer/i }),
+    onPost,
+    user: userEvent.setup(),
+  }
 }
 
 const disabled = (element: HTMLElement) =>
   element.hasAttribute('disabled') ||
   element.getAttribute('aria-disabled') === 'true'
 
-// Spec §3: Authenticated reaches Browse and can look, but the post affordance
-// is inert until a phone is verified (ITA-23). Present-but-disabled, not
-// absent, so the way to take part stays visible.
-test('shows the post affordance disabled for an Authenticated visitor', () => {
+// Spec §6: the phone sheet appears on the first *attempt* to post, so the
+// attempt has to be possible. A disabled button would be a dead end with no way
+// to reach verification at all — the button is live and the route decides what
+// the press means.
+test('leaves the post affordance live for an Authenticated visitor', () => {
   const { post } = renderBrowse(false)
 
-  expect(disabled(post)).toBe(true)
+  expect(disabled(post)).toBe(false)
 })
 
-test('enables the post affordance for a Verified visitor', () => {
+test('leaves the post affordance live for a Verified visitor', () => {
   const { post } = renderBrowse(true)
 
   expect(disabled(post)).toBe(false)
+})
+
+test.each([
+  ['an Authenticated', false],
+  ['a Verified', true],
+])('reports %s visitor pressing Post', async (_who, canPost) => {
+  const { post, onPost, user } = renderBrowse(canPost)
+
+  await user.click(post)
+
+  expect(onPost).toHaveBeenCalledOnce()
 })
 
 // The verify gate is the visible path from looking to taking part, so it is
