@@ -151,7 +151,14 @@ function ConsentCheckbox({
           disabled={disabled}
           className="mt-0.5"
         />
-        <Label htmlFor={id} className="font-normal leading-snug">
+        {/* `block` because `Label` is a flex row, and these labels are
+            sentences with a link in the middle: `<Trans>` hands it several
+            children, and as flex items the text either side of the link gets
+            its own shrunken column, with `gap-2` standing in for the space
+            before the comma. Overridden here rather than in `packages/ui`
+            because the row is right for what labels usually hold — a word and
+            a control beside it — and a sentence is the exception. */}
+        <Label htmlFor={id} className="block font-normal leading-snug">
           {children}
         </Label>
       </div>

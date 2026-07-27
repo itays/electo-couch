@@ -153,6 +153,28 @@ test('lets the email opt-in be declined without holding up consent', async () =>
   })
 })
 
+// These two labels are sentences with a link in the middle, so `<Trans>` hands
+// the label several children — and shadcn's `Label` is a flex row, which made
+// each of them a flex item: three shrunken columns instead of a sentence, with
+// `gap-2` where the space before the comma should be (ITA-40). The call site
+// overrides the display, and this pins that override in place.
+//
+// Asserted on the class list, not `getComputedStyle`: jsdom loads no
+// stylesheet, so a `<label>` computes the same `display` whether or not the
+// row is back. `block` is asserted positively rather than `flex` negatively,
+// because tailwind-merge keeps only the last class of the `display` group —
+// `block` surviving is proof no competing display class did, which a
+// `not.toContain('flex')` would miss if the base ever emitted `inline-flex`.
+test('runs the multi-part labels as one sentence, not a row of fragments', async () => {
+  await renderForm(onSubmit)
+
+  for (const name of [/terms of use/i, /privacy notice/i]) {
+    const label = screen.getByRole('link', { name }).closest('label')
+
+    expect(label?.className.split(/\s+/)).toContain('block')
+  }
+})
+
 test('links out to the Terms and to the Privacy Notice', async () => {
   await renderForm(onSubmit)
 
