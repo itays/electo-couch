@@ -15,6 +15,9 @@ import type * as lib_access from "../lib/access.js";
 import type * as lib_consent from "../lib/consent.js";
 import type * as lib_env from "../lib/env.js";
 import type * as lib_language from "../lib/language.js";
+import type * as lib_otp from "../lib/otp.js";
+import type * as lib_phone from "../lib/phone.js";
+import type * as lib_twilio from "../lib/twilio.js";
 import type * as users from "../users.js";
 
 import type {
@@ -31,6 +34,9 @@ declare const fullApi: ApiFromModules<{
   "lib/consent": typeof lib_consent;
   "lib/env": typeof lib_env;
   "lib/language": typeof lib_language;
+  "lib/otp": typeof lib_otp;
+  "lib/phone": typeof lib_phone;
+  "lib/twilio": typeof lib_twilio;
   users: typeof users;
 }>;
 

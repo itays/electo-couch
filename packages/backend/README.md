@@ -44,6 +44,13 @@ them through the app's same-origin `/api/auth/*` proxy so the session cookie
 stays first-party. Social login only — Facebook, Google, LinkedIn, no
 email/password.
 
+Phone verification is the same Better Auth instance's `phoneNumber` plugin over
+**Twilio Verify** (`convex/lib/twilio.ts`), and it never signs anybody in: the
+app's only route into it is `/phone-number/verify` with `updatePhoneNumber`,
+which attaches a verified number to the OAuth session the visitor already has.
+That is what moves them from Authenticated to Verified, and the tier is read
+from the `phoneNumberVerified` column rather than copied anywhere.
+
 `better-auth` and `@convex-dev/better-auth` are pinned well above the floor spec
 §5 sets (`>= 1.4.9` / `>= 0.10.9`). Below it, a Convex adapter date-string bug
 wiped verification records — treat a downgrade as a data-loss change.
@@ -58,15 +65,24 @@ Set with `bunx convex env set <NAME> <value>`:
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth app. |
 | `FACEBOOK_CLIENT_ID` / `FACEBOOK_CLIENT_SECRET` | Facebook OAuth app. |
 | `LINKEDIN_CLIENT_ID` / `LINKEDIN_CLIENT_SECRET` | LinkedIn OAuth app. |
+| `TWILIO_ACCOUNT_SID` / `TWILIO_AUTH_TOKEN` | Twilio account credentials. |
+| `TWILIO_VERIFY_SERVICE_SID` | The Verify service OTPs are sent through — **one per deployment**, so dev cannot spend production's quota. |
 
 Each provider's OAuth app needs `${SITE_URL}/api/auth/callback/${provider}`
-registered as an authorised redirect URI.
+registered as an authorised redirect URI. Creating the Twilio side from
+scratch, including the geo-permission step that silently blocks Israeli
+numbers, is [`docs/runbooks/twilio-phone-otp.md`](../../docs/runbooks/twilio-phone-otp.md).
 
-An unset credential is not caught at deploy time — the module has to stay
-pushable before its secrets exist. It shows up as a provider button that fails
-instantly, and not identically per provider: Facebook refuses with
+An unset **OAuth** credential is not caught at deploy time — the module has to
+stay pushable before its secrets exist. It shows up as a provider button that
+fails instantly, and not identically per provider: Facebook refuses with
 `CLIENT_ID_AND_SECRET_REQUIRED`, while Google and LinkedIn build an authorize URL
 with an empty `client_id` and let the provider reject it.
+
+An unset **Twilio** value is different: it is read from inside a request hook
+rather than at push time, so it throws by name on the first attempt to verify a
+phone. The visitor sees "we couldn't send that code"; the Convex logs say which
+variable is missing.
 
 ## Secrets
 

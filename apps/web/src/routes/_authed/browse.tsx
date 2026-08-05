@@ -2,15 +2,19 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@electo-couch/ui'
 
+import { PhoneVerification } from '#/verification/phone-verification'
+import { useVerifiedAction } from '#/verification/use-verified-action'
+
 /**
  * Browse — where onboarding lands (spec §6), and empty until the directory
  * ticket fills it.
  *
- * What it does carry today is the tier distinction spec §3 turns on:
- * **Authenticated** reaches this page and can look, but the post affordance is
- * inert, because posting needs a verified phone. The button is present and
- * disabled rather than absent, so the path to taking part is visible before
- * anyone goes looking for it — phone verification itself arrives with ITA-23.
+ * What it does carry today is the tier distinction spec §3 turns on, and the
+ * step across it. Posting still needs a verified phone, but the affordance is
+ * **live for everyone**: an Authenticated visitor pressing it gets the
+ * phone-verify sheet, and their press is what happens once they are through it.
+ * That is spec §6's lazy verification — the ask arrives at the moment it is
+ * finally relevant, and never at sign-in.
  */
 export const Route = createFileRoute('/_authed/browse')({
   component: Browse,
@@ -18,10 +22,25 @@ export const Route = createFileRoute('/_authed/browse')({
 
 function Browse() {
   // `_authed` has already turned an anonymous visitor away, so the only
-  // question left is Authenticated vs Verified — and only the latter can post.
+  // question left is Authenticated vs Verified.
   const { viewer } = Route.useRouteContext()
+  const post = useVerifiedAction(viewer.tier === 'verified')
 
-  return <BrowseView canPost={viewer.tier === 'verified'} />
+  return (
+    <>
+      <BrowseView
+        canPost={viewer.tier === 'verified'}
+        onPost={() => {
+          post.attempt(() => {
+            // The Post form is ITA-24. Everything that gets a visitor to the
+            // point of opening it — the tier, the sheet, the held press — is
+            // here and working; there is simply nothing yet to open.
+          })
+        }}
+      />
+      <PhoneVerification action={post} />
+    </>
+  )
 }
 
 /**
@@ -29,8 +48,18 @@ function Browse() {
  * Convex, so the one thing spec §3 draws through this screen — who may post —
  * can be rendered straight in a test. The route above turns the tier into the
  * single `canPost` decision this view acts on.
+ *
+ * `canPost` no longer disables anything. It decides what the screen *says*: a
+ * visitor who cannot post yet is told what the press will ask of them, so that
+ * the sheet is an expected step rather than a surprise interrogation.
  */
-export function BrowseView({ canPost }: { canPost: boolean }) {
+export function BrowseView({
+  canPost,
+  onPost,
+}: {
+  canPost: boolean
+  onPost: () => void
+}) {
   const { t } = useTranslation()
 
   return (
@@ -38,7 +67,7 @@ export function BrowseView({ canPost }: { canPost: boolean }) {
       <div className="flex flex-wrap items-center gap-4">
         <h1 className="text-2xl font-semibold">{t('browse.title')}</h1>
         <div className="ms-auto">
-          <Button disabled={!canPost}>{t('browse.post')}</Button>
+          <Button onClick={onPost}>{t('browse.post')}</Button>
         </div>
       </div>
 

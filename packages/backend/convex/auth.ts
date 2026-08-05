@@ -1,12 +1,21 @@
 import { createClient } from '@convex-dev/better-auth'
 import { convex } from '@convex-dev/better-auth/plugins'
-import { APIError } from 'better-auth/api'
+import { APIError, getSessionFromCtx } from 'better-auth/api'
 import { betterAuth } from 'better-auth/minimal'
+import { phoneNumber } from 'better-auth/plugins/phone-number'
 
 import { components, internal } from './_generated/api'
 import authConfig from './auth.config'
-import { oauthCredentials, requireSiteUrl, siteUrl } from './lib/env'
+import {
+  oauthCredentials,
+  requireSiteUrl,
+  requireTwilioConfig,
+  siteUrl,
+} from './lib/env'
 import { FALLBACK_LANGUAGE } from './lib/language'
+import { otpIsValid } from './lib/otp'
+import { isE164 } from './lib/phone'
+import { twilioVerify } from './lib/twilio'
 
 import type { AuthFunctions, GenericCtx } from '@convex-dev/better-auth'
 import type { DataModel } from './_generated/dataModel'
@@ -16,9 +25,9 @@ import type { DataModel } from './_generated/dataModel'
  *
  * Two halves meet here. Better Auth owns identity and the trust floor — the
  * `user`, `session` and `account` rows live inside the component, including the
- * `phoneNumber` / `phoneNumberVerified` columns its phone plugin will write in
- * ITA-23. This module owns everything the app needs that Better Auth has no
- * opinion about, and keeps the two in step through exactly two hooks:
+ * `phoneNumber` / `phoneNumberVerified` columns its phone plugin writes. This
+ * module owns everything the app needs that Better Auth has no opinion about,
+ * and keeps the two in step through exactly two hooks:
  *
  * - a `user.onCreate` **trigger**, which mints the app-side User + Profile in
  *   the same transaction as the Better Auth row, so there is no window in which
@@ -124,8 +133,10 @@ export const createAuth = (ctx: GenericCtx<DataModel>) =>
            * The ban gate (spec §12): a `banned` User is rejected at sign-in.
            *
            * Sitting on session creation rather than on the OAuth callback
-           * covers every route into a session at once — any provider, and the
-           * phone-verify path ITA-23 adds — because they all end here.
+           * covers every provider at once, because they all end here. Phone
+           * verification does not: it attaches a number to a session that
+           * already exists and mints no new one, so a User banned mid-session
+           * is caught by `accessTierOf` instead (see `lib/access.ts`).
            *
            * Throwing an `APIError` rather than returning `false` is what makes
            * the refusal legible: Better Auth's OAuth callback catches it and
@@ -148,5 +159,70 @@ export const createAuth = (ctx: GenericCtx<DataModel>) =>
       },
     },
 
-    plugins: [convex({ authConfig })],
+    plugins: [
+      /**
+       * Phone verification — the Authenticated → Verified step (spec §3, §5).
+       *
+       * Nothing here signs anybody in. The app's only route into this plugin is
+       * `/phone-number/verify` with `updatePhoneNumber: true`, which attaches a
+       * verified number to *the session the caller already has* (ITA-17): the
+       * handler resolves that session by `userId` alone, so it works the same
+       * whichever provider signed them in, and writes `phoneNumber` /
+       * `phoneNumberVerified` onto the existing Better Auth `user` row. No
+       * second account, no merge. `accessTierOf` in `lib/access.ts` then reads
+       * that column and the tier moves — which is why nothing here writes to
+       * our own `users` table: a copy would be a second source of truth for the
+       * gate.
+       *
+       * `signUpOnVerification` is deliberately absent, so that the plugin's
+       * other branch — the one that mints an account from a phone number — can
+       * never fire. Social login is the only way in (spec §5).
+       */
+      phoneNumber({
+        /**
+         * Send the code Twilio generated, not the one Better Auth did.
+         *
+         * `code` is ignored on purpose: with `verifyOTP` below supplied, Twilio
+         * Verify owns generating, texting and checking the OTP, and Better
+         * Auth's own code is written to a verification row nobody reads. See
+         * `lib/twilio.ts` for why Verify rather than a plain SMS.
+         */
+        sendOTP: async ({ phoneNumber: to }, otpCtx) => {
+          // `/phone-number/send-otp` is unauthenticated in Better Auth — it has
+          // to be, for the sign-up-by-phone flow we do not use. Left that way
+          // it is an open button that spends money: anyone can pump it to text
+          // arbitrary numbers, and Twilio Fraud Guard is a backstop, not a
+          // door. Every legitimate call comes from an Authenticated visitor who
+          // pressed Post, so demand exactly that. The verify half already keys
+          // on the same session (`updatePhoneNumber`), so this only refuses
+          // requests that could never have finished anyway.
+          if (!otpCtx || !(await getSessionFromCtx(otpCtx))) {
+            throw new APIError('UNAUTHORIZED', {
+              code: 'SESSION_REQUIRED',
+              message: 'Sign in before verifying a phone number.',
+            })
+          }
+
+          await twilioVerify(requireTwilioConfig()).start(to)
+        },
+
+        // Guards the endpoint that *writes* the number, which Better Auth does
+        // not run `phoneNumberValidator` on — the reason that matters is in
+        // `lib/otp.ts`, along with the check itself.
+        verifyOTP: ({ phoneNumber: to, code }) =>
+          otpIsValid(
+            { phoneNumber: to, code },
+            twilioVerify(requireTwilioConfig()),
+          ),
+
+        /**
+         * Rejects a badly-spelled number before it costs an SMS. Better Auth
+         * runs this on `/phone-number/send-otp`; the write path is guarded
+         * separately, above.
+         */
+        phoneNumberValidator: isE164,
+      }),
+
+      convex({ authConfig }),
+    ],
   })
