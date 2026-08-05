@@ -72,7 +72,17 @@ export function twilioVerify(
     },
 
     async check(phoneNumber, code) {
-      const response = await post('VerificationChecks', {
+      // `VerificationCheck` is singular where `Verifications` above is plural.
+      // That is Twilio's own inconsistency, not a typo here, and it is worth a
+      // comment because getting it wrong is invisible: the plural spelling is a
+      // route Twilio does not serve, and an unserved route answers `404` with
+      // error `20404` — exactly what a verification that has expired or run out
+      // of attempts answers. The `404` branch below then reads it as "wrong
+      // code", so every check fails while the visitor is told to retype. Twilio
+      // echoes the request path in all three cases, so the response cannot tell
+      // them apart; only the docs can.
+      // https://www.twilio.com/docs/verify/api/verification-check
+      const response = await post('VerificationCheck', {
         To: phoneNumber,
         Code: code,
       })

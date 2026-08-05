@@ -111,8 +111,11 @@ describe('check', () => {
 
     const request = await sentRequest()
 
+    // Singular, where `start` posts to the plural `Verifications`. Pinned
+    // because the plural spelling is a route Twilio does not serve and fails
+    // indistinguishably from a wrong code — see the comment in `twilio.ts`.
     expect(request.url).toBe(
-      `https://verify.twilio.com/v2/Services/${config.verifyServiceSid}/VerificationChecks`,
+      `https://verify.twilio.com/v2/Services/${config.verifyServiceSid}/VerificationCheck`,
     )
     expect(request.body.get('To')).toBe('+972501234567')
     expect(request.body.get('Code')).toBe('123456')
