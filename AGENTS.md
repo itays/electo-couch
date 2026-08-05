@@ -13,3 +13,7 @@ Linear models workflow as states, so two of the five canonical roles are states 
 ### Domain docs
 
 Single-context: one `CONTEXT.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+### Output structure
+
+Prefer clear, precise language. When the user requests simplified technical English or plain language, follow ASD-STE100 / ISO 24495-1 principles and the project’s CONTEXT.md ubiquitous language.
