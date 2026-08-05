@@ -2,6 +2,8 @@ import { defineSchema, defineTable } from 'convex/server'
 import { v } from 'convex/values'
 
 import { languageValidator } from './lib/language'
+import { locationFields } from './lib/location'
+import { postingDocumentValidator } from './lib/posting'
 
 /**
  * The V0 domain model is spec §4 (User, Profile, Posting, Location,
@@ -10,10 +12,9 @@ import { languageValidator } from './lib/language'
  * When adding tables: shard writes and aggregate at read time — Convex is OCC,
  * and a hot document is the failure mode that bites on election night.
  *
- * The `Location` vocabulary (spec §8) is owned by ITA-21, which is being
- * rebuilt against the flat gov.il locality list — see
- * `docs/adr/0005-single-tier-location-vocabulary.md`. The previous
- * `cities` / `neighborhoods` tables went with the two-tier model.
+ * The flat `Location` vocabulary (spec §8) uses the gov.il locality list — see
+ * `docs/adr/0005-single-tier-location-vocabulary.md`. The previous `cities` /
+ * `neighborhoods` model was retired before this runtime table landed.
  */
 export default defineSchema({
   /**
@@ -67,9 +68,18 @@ export default defineSchema({
     bio: v.string(),
     /**
      * Their home Location — a `slug` from the seeded vocabulary, not an `_id`
-     * (ADR-0004). Optional, and a bare string until ITA-21 lands the
-     * `locations` table this can be checked against.
+     * (ADR-0004). Optional; write paths must check it against `locations`.
      */
     homeLocationSlug: v.optional(v.string()),
   }).index('by_user_id', ['userId']),
+
+  locations: defineTable(locationFields)
+    .index('by_slug', ['slug'])
+    .index('by_gov_il_code', ['govIlCode'])
+    .index('by_name_en', ['nameEn']),
+
+  postings: defineTable(postingDocumentValidator)
+    .index('by_author', ['authorId'])
+    .index('by_status_and_kind', ['status', 'kind'])
+    .index('by_status_and_location', ['status', 'locationSlug']),
 })

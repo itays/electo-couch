@@ -1,0 +1,5460 @@
+{
+  "osmTimestamp": "2026-06-01T08:52:28Z",
+  "locations": [
+    {
+      "nameHe": "כמאנה",
+      "nameEn": "Kamanneh",
+      "osmId": 8244338547
+    },
+    {
+      "nameHe": "חברון",
+      "nameEn": "Hebron",
+      "osmId": 299937114
+    },
+    {
+      "nameHe": "סנסנה",
+      "nameEn": "Sansana",
+      "osmId": 381371674
+    },
+    {
+      "nameHe": "אבירים",
+      "nameEn": "Abirim",
+      "osmId": 411899180
+    },
+    {
+      "nameHe": "אבו גוש",
+      "nameEn": "Abu Ghosh",
+      "osmId": 222030040
+    },
+    {
+      "nameHe": "אבו סנאן",
+      "nameEn": "Abu Sinan",
+      "osmId": 278470076
+    },
+    {
+      "nameHe": "אבו תלול",
+      "nameEn": "Abu Tlul Al Shahbi",
+      "osmId": 4867904270
+    },
+    {
+      "nameHe": "אדמית",
+      "nameEn": "Adamit",
+      "osmId": 278477145
+    },
+    {
+      "nameHe": "עדנים",
+      "nameEn": "Adanim",
+      "osmId": 278477781
+    },
+    {
+      "nameHe": "אדרת",
+      "nameEn": "Aderet",
+      "osmId": 275589898
+    },
+    {
+      "nameHe": "אדירים",
+      "nameEn": "Adirim",
+      "osmId": 275589901
+    },
+    {
+      "nameHe": "עדי עד",
+      "nameEn": "Adey Ad",
+      "osmId": 1320818701
+    },
+    {
+      "nameHe": "עדי",
+      "nameEn": "Adi",
+      "osmId": 1066632916
+    },
+    {
+      "nameHe": "אדורה",
+      "nameEn": "Adora",
+      "osmId": 606019196
+    },
+    {
+      "nameHe": "אדוריים",
+      "nameEn": "Adorayim",
+      "osmId": 12023047775
+    },
+    {
+      "nameHe": "אפק",
+      "nameEn": "Afek",
+      "osmId": 275589907
+    },
+    {
+      "nameHe": "אפיק",
+      "nameEn": "Afik",
+      "osmId": 1656011600
+    },
+    {
+      "nameHe": "אפיקים",
+      "nameEn": "Afikim",
+      "osmId": 278474378
+    },
+    {
+      "nameHe": "עפולה",
+      "nameEn": "Afula",
+      "osmId": 278477139
+    },
+    {
+      "nameHe": "עגור",
+      "nameEn": "Agur",
+      "osmId": 344227581
+    },
+    {
+      "nameHe": "אחווה",
+      "nameEn": "Achva",
+      "osmId": 9076709329
+    },
+    {
+      "nameHe": "אחיעזר",
+      "nameEn": "Ahiezer",
+      "osmId": 278478074
+    },
+    {
+      "nameHe": "אחיהוד",
+      "nameEn": "Ahihud",
+      "osmId": 278478649
+    },
+    {
+      "nameHe": "אחיסמך",
+      "nameEn": "Ahisamakh",
+      "osmId": 278470767
+    },
+    {
+      "nameHe": "אחיטוב",
+      "nameEn": "Ahituv",
+      "osmId": 278473517
+    },
+    {
+      "nameHe": "אחיה",
+      "nameEn": "Ahia",
+      "osmId": 1320755288
+    },
+    {
+      "nameHe": "אחוזם",
+      "nameEn": "Ahuzam",
+      "osmId": 278476395
+    },
+    {
+      "nameHe": "אחוזת ברק",
+      "nameEn": "Ahuzat Barak",
+      "osmId": 691192491
+    },
+    {
+      "nameHe": "עכו",
+      "nameEn": "Acre",
+      "osmId": 278473852
+    },
+    {
+      "nameHe": "אל סייד",
+      "nameEn": "A-Sayid",
+      "osmId": 7220890418
+    },
+    {
+      "nameHe": "עלי זהב",
+      "nameEn": "Alei Zahav",
+      "osmId": 622296703
+    },
+    {
+      "nameHe": "אלפי מנשה",
+      "nameEn": "Alfei Menashe",
+      "osmId": 702291529
+    },
+    {
+      "nameHe": "אלון",
+      "nameEn": "Allon",
+      "osmId": 604428051
+    },
+    {
+      "nameHe": "אלון הגליל",
+      "nameEn": "Alon HaGalil",
+      "osmId": 495955375
+    },
+    {
+      "nameHe": "אלון שבות",
+      "nameEn": "Alon Shvut",
+      "osmId": 1583582204
+    },
+    {
+      "nameHe": "אלוני אבא",
+      "nameEn": "Alonei Abba",
+      "osmId": 278478291
+    },
+    {
+      "nameHe": "אלוני הבשן",
+      "nameEn": "Alonei HaBashan",
+      "osmId": 581222365
+    },
+    {
+      "nameHe": "אלוני יצחק",
+      "nameEn": "Allone Yizhaq",
+      "osmId": 278469728
+    },
+    {
+      "nameHe": "אלונים",
+      "nameEn": "Alonim",
+      "osmId": 278473962
+    },
+    {
+      "nameHe": "עלמה",
+      "nameEn": "Alma",
+      "osmId": 278475643
+    },
+    {
+      "nameHe": "אלמגור",
+      "nameEn": "Almagor",
+      "osmId": 278473250
+    },
+    {
+      "nameHe": "אלמוג",
+      "nameEn": "Almog",
+      "osmId": 606063360
+    },
+    {
+      "nameHe": "עלמון",
+      "nameEn": "Almon",
+      "osmId": 604628352
+    },
+    {
+      "nameHe": "עלומים",
+      "nameEn": "Alumim",
+      "osmId": 278476358
+    },
+    {
+      "nameHe": "אלומה",
+      "nameEn": "Aluma",
+      "osmId": 654139745
+    },
+    {
+      "nameHe": "אלומות",
+      "nameEn": "Alumot",
+      "osmId": 278477065
+    },
+    {
+      "nameHe": "אמציה",
+      "nameEn": "Amazya",
+      "osmId": 278477282
+    },
+    {
+      "nameHe": "עמיר",
+      "nameEn": "Amir",
+      "osmId": 278473656
+    },
+    {
+      "nameHe": "אמירים",
+      "nameEn": "Amirim",
+      "osmId": 278474476
+    },
+    {
+      "nameHe": "עמיעד",
+      "nameEn": "Amiad",
+      "osmId": 278474193
+    },
+    {
+      "nameHe": "עמיעוז",
+      "nameEn": "Amioz",
+      "osmId": 278469676
+    },
+    {
+      "nameHe": "עמיחי",
+      "nameEn": "Amihay",
+      "osmId": 4947105364
+    },
+    {
+      "nameHe": "עמינדב",
+      "nameEn": "Aminadav",
+      "osmId": 278471399
+    },
+    {
+      "nameHe": "עמיקם",
+      "nameEn": "Amikam",
+      "osmId": 332218653
+    },
+    {
+      "nameHe": "אמנון",
+      "nameEn": "Amnun",
+      "osmId": 372902583
+    },
+    {
+      "nameHe": "עמקה",
+      "nameEn": "Amka",
+      "osmId": 278477037
+    },
+    {
+      "nameHe": "עמוקה",
+      "nameEn": "Amuka",
+      "osmId": 951558658
+    },
+    {
+      "nameHe": "אניעם",
+      "nameEn": "Aniam",
+      "osmId": 495939438
+    },
+    {
+      "nameHe": "ערערה",
+      "nameEn": "Ar'ara",
+      "osmId": 278476869
+    },
+    {
+      "nameHe": "ערד",
+      "nameEn": "Arad",
+      "osmId": 275585094
+    },
+    {
+      "nameHe": "ארבל",
+      "nameEn": "Arbel",
+      "osmId": 10285674412
+    },
+    {
+      "nameHe": "ארגמן",
+      "nameEn": "Argaman",
+      "osmId": 750725979
+    },
+    {
+      "nameHe": "אריאל",
+      "nameEn": "Ariel",
+      "osmId": 1695006618
+    },
+    {
+      "nameHe": "עראבה",
+      "nameEn": "Arraba",
+      "osmId": 278471532
+    },
+    {
+      "nameHe": "ארסוף",
+      "nameEn": "Arsuf",
+      "osmId": 4708450087
+    },
+    {
+      "nameHe": "ערוגות",
+      "nameEn": "Arugot",
+      "osmId": 278474309
+    },
+    {
+      "nameHe": "עשהאל",
+      "nameEn": "Asa'el",
+      "osmId": 4190252866
+    },
+    {
+      "nameHe": "עשרת",
+      "nameEn": "Aseret",
+      "osmId": 278477066
+    },
+    {
+      "nameHe": "אשלים",
+      "nameEn": "Ashalim",
+      "osmId": 278473111
+    },
+    {
+      "nameHe": "אשדוד",
+      "nameEn": "Ashdod",
+      "osmId": 196303399
+    },
+    {
+      "nameHe": "אשרת",
+      "nameEn": "Oshrat",
+      "osmId": 1129399070
+    },
+    {
+      "nameHe": "אשקלון",
+      "nameEn": "Ashkelon",
+      "osmId": 278476881
+    },
+    {
+      "nameHe": "עטרת",
+      "nameEn": "Ateret",
+      "osmId": 604614816
+    },
+    {
+      "nameHe": "עתלית",
+      "nameEn": "Atlit",
+      "osmId": 246264514
+    },
+    {
+      "nameHe": "עצמון שגב",
+      "nameEn": "Atsmon",
+      "osmId": 278475007
+    },
+    {
+      "nameHe": "עבדון",
+      "nameEn": "Avdon",
+      "osmId": 278473557
+    },
+    {
+      "nameHe": "אביאל",
+      "nameEn": "Aviel",
+      "osmId": 278473224
+    },
+    {
+      "nameHe": "אביעזר",
+      "nameEn": "Aviezer",
+      "osmId": 278470442
+    },
+    {
+      "nameHe": "אביגיל",
+      "nameEn": "Avigail",
+      "osmId": 13296387531
+    },
+    {
+      "nameHe": "אביגדור",
+      "nameEn": "Avigdor",
+      "osmId": 278473499
+    },
+    {
+      "nameHe": "אביחיל",
+      "nameEn": "Avihayil",
+      "osmId": 278455770
+    },
+    {
+      "nameHe": "אביטל",
+      "nameEn": "Avital",
+      "osmId": 278476507
+    },
+    {
+      "nameHe": "אביבים",
+      "nameEn": "Avivim",
+      "osmId": 331876670
+    },
+    {
+      "nameHe": "אבני איתן",
+      "nameEn": "Avnay Eitan",
+      "osmId": 12597720703
+    },
+    {
+      "nameHe": "אבני חפץ",
+      "nameEn": "Avnei Hefetz",
+      "osmId": 393752600
+    },
+    {
+      "nameHe": "אבשלום",
+      "nameEn": "Avshalom",
+      "osmId": 340065444
+    },
+    {
+      "nameHe": "אבטליון",
+      "nameEn": "Avtalion",
+      "osmId": 278474559
+    },
+    {
+      "nameHe": "עיינות",
+      "nameEn": "Ayanot",
+      "osmId": 274607811
+    },
+    {
+      "nameHe": "איילת השחר",
+      "nameEn": "Ayelet HaShahar",
+      "osmId": 278477019
+    },
+    {
+      "nameHe": "עזריה",
+      "nameEn": "Azarya",
+      "osmId": 278473717
+    },
+    {
+      "nameHe": "אזור",
+      "nameEn": "Azor",
+      "osmId": 278473203
+    },
+    {
+      "nameHe": "עזריאל",
+      "nameEn": "Azri'el",
+      "osmId": 275595065
+    },
+    {
+      "nameHe": "עזריקם",
+      "nameEn": "Azriqam",
+      "osmId": 275595064
+    },
+    {
+      "nameHe": "בחן",
+      "nameEn": "Bahan",
+      "osmId": 278472755
+    },
+    {
+      "nameHe": "בלפוריה",
+      "nameEn": "Balfouriyya",
+      "osmId": 278477358
+    },
+    {
+      "nameHe": "באקה אל-גרביה",
+      "nameEn": "Baqa al Gharbiyya",
+      "osmId": 278372186
+    },
+    {
+      "nameHe": "בר גיורא",
+      "nameEn": "Bar Giyora",
+      "osmId": 278478609
+    },
+    {
+      "nameHe": "בר כוכבא",
+      "nameEn": "Bar Kochba",
+      "osmId": 12051720255
+    },
+    {
+      "nameHe": "בר יוחאי",
+      "nameEn": "Bar Yohai",
+      "osmId": 350315721
+    },
+    {
+      "nameHe": "ברעם",
+      "nameEn": "Bar'am",
+      "osmId": 278474853
+    },
+    {
+      "nameHe": "ברק",
+      "nameEn": "Barak",
+      "osmId": 278474239
+    },
+    {
+      "nameHe": "ברקת",
+      "nameEn": "Bareket",
+      "osmId": 278478012
+    },
+    {
+      "nameHe": "ברקן",
+      "nameEn": "Barkan",
+      "osmId": 1695018265
+    },
+    {
+      "nameHe": "ברקאי",
+      "nameEn": "Barkai",
+      "osmId": 278471497
+    },
+    {
+      "nameHe": "בסמת טבעון",
+      "nameEn": "Basmat Tab'un",
+      "osmId": 278478706
+    },
+    {
+      "nameHe": "בת עין",
+      "nameEn": "Bat Ayin",
+      "osmId": 605830204
+    },
+    {
+      "nameHe": "בת הדר",
+      "nameEn": "Bat Hadar",
+      "osmId": 1098494151
+    },
+    {
+      "nameHe": "בת חפר",
+      "nameEn": "Bat Hefer",
+      "osmId": 278371783
+    },
+    {
+      "nameHe": "בת חן",
+      "nameEn": "Bat Hen",
+      "osmId": 278455785
+    },
+    {
+      "nameHe": "בת שלמה",
+      "nameEn": "Bat Shlomo",
+      "osmId": 278474391
+    },
+    {
+      "nameHe": "בת ים",
+      "nameEn": "Bat Yam",
+      "osmId": 278478190
+    },
+    {
+      "nameHe": "בצרה",
+      "nameEn": "Bazra",
+      "osmId": 268703637
+    },
+    {
+      "nameHe": "באר מילכה",
+      "nameEn": "Be'er Milka",
+      "osmId": 970308195
+    },
+    {
+      "nameHe": "באר אורה",
+      "nameEn": "Beer Ora",
+      "osmId": 278476306
+    },
+    {
+      "nameHe": "באר שבע",
+      "nameEn": "Beersheba",
+      "osmId": 738723480
+    },
+    {
+      "nameHe": "באר טוביה",
+      "nameEn": "Beer Tuvia",
+      "osmId": 278476852
+    },
+    {
+      "nameHe": "באר יעקב",
+      "nameEn": "Beer Yaakov",
+      "osmId": 245976052
+    },
+    {
+      "nameHe": "בארי",
+      "nameEn": "Beeri",
+      "osmId": 278475463
+    },
+    {
+      "nameHe": "בארות יצחק",
+      "nameEn": "Be'erot Yitzhak",
+      "osmId": 278478591
+    },
+    {
+      "nameHe": "בארותיים",
+      "nameEn": "Be'erotaim",
+      "osmId": 278371787
+    },
+    {
+      "nameHe": "באר גנים",
+      "nameEn": "Be'er Ganim",
+      "osmId": 1317200446
+    },
+    {
+      "nameHe": "בית ג'ן",
+      "nameEn": "Beit Jann",
+      "osmId": 278476247
+    },
+    {
+      "nameHe": "בן עמי",
+      "nameEn": "Ben Ammi",
+      "osmId": 278476383
+    },
+    {
+      "nameHe": "בן זכאי",
+      "nameEn": "Ben Zakkay",
+      "osmId": 278477101
+    },
+    {
+      "nameHe": "בניה",
+      "nameEn": "Benaya",
+      "osmId": 278475581
+    },
+    {
+      "nameHe": "בני עטרות",
+      "nameEn": "Bnei Atarot",
+      "osmId": 278473953
+    },
+    {
+      "nameHe": "בני ברק",
+      "nameEn": "Bnei Brak",
+      "osmId": 277528108
+    },
+    {
+      "nameHe": "בני דרום",
+      "nameEn": "Bnei Darom",
+      "osmId": 278477765
+    },
+    {
+      "nameHe": "בני דרור",
+      "nameEn": "Bney Dror",
+      "osmId": 278477136
+    },
+    {
+      "nameHe": "בני נצרים",
+      "nameEn": "Bnei Netzarim",
+      "osmId": 1344853177
+    },
+    {
+      "nameHe": "בני ראם",
+      "nameEn": "Bnei Reem",
+      "osmId": 278476480
+    },
+    {
+      "nameHe": "בני יהודה",
+      "nameEn": "Bnei Yehuda",
+      "osmId": 1656011601
+    },
+    {
+      "nameHe": "בני ציון",
+      "nameEn": "Bnei Zion",
+      "osmId": 278475682
+    },
+    {
+      "nameHe": "בקעות",
+      "nameEn": "Bekaot",
+      "osmId": 750727940
+    },
+    {
+      "nameHe": "בקוע",
+      "nameEn": "Bkoa",
+      "osmId": 278470600
+    },
+    {
+      "nameHe": "ברכיה",
+      "nameEn": "Berekhya",
+      "osmId": 278474337
+    },
+    {
+      "nameHe": "ברור חיל",
+      "nameEn": "Beror Hayil",
+      "osmId": 278472977
+    },
+    {
+      "nameHe": "ברוש",
+      "nameEn": "Brosh",
+      "osmId": 278473083
+    },
+    {
+      "nameHe": "בית אלפא",
+      "nameEn": "Beit Alfa",
+      "osmId": 278477069
+    },
+    {
+      "nameHe": "בית עריף",
+      "nameEn": "Beit Arif",
+      "osmId": 278478301
+    },
+    {
+      "nameHe": "בית אריה",
+      "nameEn": "Bet Arye - Ofarim",
+      "osmId": 286402706
+    },
+    {
+      "nameHe": "בית ברל",
+      "nameEn": "Beit Berl",
+      "osmId": 8887805836
+    },
+    {
+      "nameHe": "בית דגן",
+      "nameEn": "Beit Dagan",
+      "osmId": 278477130
+    },
+    {
+      "nameHe": "בית אל",
+      "nameEn": "Beit El",
+      "osmId": 353156244
+    },
+    {
+      "nameHe": "בית אלעזרי",
+      "nameEn": "Beit Elazari",
+      "osmId": 278473955
+    },
+    {
+      "nameHe": "בית עזרא",
+      "nameEn": "Beit Ezra",
+      "osmId": 278475598
+    },
+    {
+      "nameHe": "בית גמליאל",
+      "nameEn": "Beit Gamliel",
+      "osmId": 278474198
+    },
+    {
+      "nameHe": "בית גוברין",
+      "nameEn": "Beit Guvrin",
+      "osmId": 278477420
+    },
+    {
+      "nameHe": "בית הערבה",
+      "nameEn": "Beit HaArava",
+      "osmId": 432337001
+    },
+    {
+      "nameHe": "בית העמק",
+      "nameEn": "Beit HaEmek",
+      "osmId": 278478072
+    },
+    {
+      "nameHe": "בית הגדי",
+      "nameEn": "Beit HaGaddi",
+      "osmId": 278475589
+    },
+    {
+      "nameHe": "בית הלוי",
+      "nameEn": "Beit HaLevi",
+      "osmId": 278473941
+    },
+    {
+      "nameHe": "בית חנן",
+      "nameEn": "Beit Hanan",
+      "osmId": 278477954
+    },
+    {
+      "nameHe": "בית חנניה",
+      "nameEn": "Beit Hananya",
+      "osmId": 278478181
+    },
+    {
+      "nameHe": "בית השיטה",
+      "nameEn": "Beit HaShita",
+      "osmId": 278476254
+    },
+    {
+      "nameHe": "בית חשמונאי",
+      "nameEn": "Beit Hashmonai",
+      "osmId": 278474498
+    },
+    {
+      "nameHe": "בית הלל",
+      "nameEn": "Beit Hillel",
+      "osmId": 278473946
+    },
+    {
+      "nameHe": "בית חלקיה",
+      "nameEn": "Beit Hilkia",
+      "osmId": 278475798
+    },
+    {
+      "nameHe": "בית חוגלה",
+      "nameEn": "Beit Hogla",
+      "osmId": 8235675752
+    },
+    {
+      "nameHe": "בית חורון",
+      "nameEn": "Beit Horon",
+      "osmId": 432265057
+    },
+    {
+      "nameHe": "בית לחם הגלילית",
+      "nameEn": "Bethlehem of Galilee",
+      "osmId": 278473076
+    },
+    {
+      "nameHe": "בית מאיר",
+      "nameEn": "Beit Meir",
+      "osmId": 246826967
+    },
+    {
+      "nameHe": "בית נחמיה",
+      "nameEn": "Beit Nehemia",
+      "osmId": 278477751
+    },
+    {
+      "nameHe": "בית נקופה",
+      "nameEn": "Beit Neqofa",
+      "osmId": 278473353
+    },
+    {
+      "nameHe": "בית ניר",
+      "nameEn": "Beit Nir",
+      "osmId": 278474916
+    },
+    {
+      "nameHe": "בית אורן",
+      "nameEn": "Beit Oren",
+      "osmId": 278473938
+    },
+    {
+      "nameHe": "בית עובד",
+      "nameEn": "Bet Oved",
+      "osmId": 278475623
+    },
+    {
+      "nameHe": "בית קמה",
+      "nameEn": "Beit Kama",
+      "osmId": 278473960
+    },
+    {
+      "nameHe": "בית קשת",
+      "nameEn": "Beit Keshet",
+      "osmId": 278475759
+    },
+    {
+      "nameHe": "בית רימון",
+      "nameEn": "Beit Rimmon",
+      "osmId": 278473029
+    },
+    {
+      "nameHe": "בית שאן",
+      "nameEn": "Beit Shean",
+      "osmId": 278473514
+    },
+    {
+      "nameHe": "בית שערים",
+      "nameEn": "Beit Shearim",
+      "osmId": 278476512
+    },
+    {
+      "nameHe": "בית שמש",
+      "nameEn": "Beit Shemesh",
+      "osmId": 316019781
+    },
+    {
+      "nameHe": "בית עוזיאל",
+      "nameEn": "Beit Uziel",
+      "osmId": 278477181
+    },
+    {
+      "nameHe": "בית ינאי",
+      "nameEn": "Beit Yanai",
+      "osmId": 278470116
+    },
+    {
+      "nameHe": "בית יתיר",
+      "nameEn": "Beit Yatir",
+      "osmId": 606043114
+    },
+    {
+      "nameHe": "בית יהושע",
+      "nameEn": "Beit Yehoshua",
+      "osmId": 246250328
+    },
+    {
+      "nameHe": "בית יוסף",
+      "nameEn": "Beit Yosef",
+      "osmId": 278473130
+    },
+    {
+      "nameHe": "בית זית",
+      "nameEn": "Bet Zayit",
+      "osmId": 278477865
+    },
+    {
+      "nameHe": "בית זרע",
+      "nameEn": "Beit Zera",
+      "osmId": 278478917
+    },
+    {
+      "nameHe": "ביתר עילית",
+      "nameEn": "Beitar Ilit",
+      "osmId": 415000885
+    },
+    {
+      "nameHe": "בצת",
+      "nameEn": "Bezet",
+      "osmId": 278477171
+    },
+    {
+      "nameHe": "בענה",
+      "nameEn": "Bi'ina",
+      "osmId": 278478216
+    },
+    {
+      "nameHe": "ביר הדאג'",
+      "nameEn": "Bir Hadaj",
+      "osmId": 1075632005
+    },
+    {
+      "nameHe": "ביריה",
+      "nameEn": "Birya",
+      "osmId": 278474399
+    },
+    {
+      "nameHe": "ביתן אהרן",
+      "nameEn": "Bitan Aharon",
+      "osmId": 278473908
+    },
+    {
+      "nameHe": "בטחה",
+      "nameEn": "Bitha",
+      "osmId": 278470324
+    },
+    {
+      "nameHe": "ביצרון",
+      "nameEn": "Bitzaron",
+      "osmId": 278473126
+    },
+    {
+      "nameHe": "בני דקלים",
+      "nameEn": "Bney Dkalim",
+      "osmId": 1344828075
+    },
+    {
+      "nameHe": "ברוש הבקעה",
+      "nameEn": "Brosh HaBik'a",
+      "osmId": 5811958623
+    },
+    {
+      "nameHe": "ברוכין",
+      "nameEn": "Brukhin",
+      "osmId": 1416056203
+    },
+    {
+      "nameHe": "בוקעאתא",
+      "nameEn": "Buq'atha",
+      "osmId": 1657261912
+    },
+    {
+      "nameHe": "בורגתה",
+      "nameEn": "Burgata",
+      "osmId": 278371891
+    },
+    {
+      "nameHe": "בוסתן הגליל",
+      "nameEn": "Bustan HaGalil",
+      "osmId": 278473724
+    },
+    {
+      "nameHe": "דבוריה",
+      "nameEn": "Daburia",
+      "osmId": 278478869
+    },
+    {
+      "nameHe": "דפנה",
+      "nameEn": "Dafna",
+      "osmId": 278473113
+    },
+    {
+      "nameHe": "דחי",
+      "nameEn": "Dahi",
+      "osmId": 278477531
+    },
+    {
+      "nameHe": "דליה",
+      "nameEn": "Daliya",
+      "osmId": 278477137
+    },
+    {
+      "nameHe": "דלתון",
+      "nameEn": "Dalton",
+      "osmId": 278473124
+    },
+    {
+      "nameHe": "דן",
+      "nameEn": "Dan",
+      "osmId": 278474014
+    },
+    {
+      "nameHe": "דברת",
+      "nameEn": "Dovrat",
+      "osmId": 278470736
+    },
+    {
+      "nameHe": "דגניה א'",
+      "nameEn": "Deganya Alef",
+      "osmId": 278473115
+    },
+    {
+      "nameHe": "דגניה ב'",
+      "nameEn": "Deganya Bet",
+      "osmId": 278469696
+    },
+    {
+      "nameHe": "דמיידה",
+      "nameEn": "Dmeide",
+      "osmId": 498235821
+    },
+    {
+      "nameHe": "דקל",
+      "nameEn": "Dekel",
+      "osmId": 340065262
+    },
+    {
+      "nameHe": "דריג'את",
+      "nameEn": "Drijat",
+      "osmId": 1075567954
+    },
+    {
+      "nameHe": "דבורה",
+      "nameEn": "Dvora",
+      "osmId": 275283321
+    },
+    {
+      "nameHe": "דימונה",
+      "nameEn": "Dimona",
+      "osmId": 275283306
+    },
+    {
+      "nameHe": "דישון",
+      "nameEn": "Dishon",
+      "osmId": 275283309
+    },
+    {
+      "nameHe": "דולב",
+      "nameEn": "Dolev",
+      "osmId": 432286864
+    },
+    {
+      "nameHe": "דור",
+      "nameEn": "Dor",
+      "osmId": 278473561
+    },
+    {
+      "nameHe": "דורות",
+      "nameEn": "Dorot",
+      "osmId": 278473235
+    },
+    {
+      "nameHe": "דביר",
+      "nameEn": "Dvir",
+      "osmId": 275283317
+    },
+    {
+      "nameHe": "אפרת",
+      "nameEn": "Efrat",
+      "osmId": 431636494
+    },
+    {
+      "nameHe": "עין חוד",
+      "nameEn": "Ein Hawd",
+      "osmId": 280680120
+    },
+    {
+      "nameHe": "עין מאהל",
+      "nameEn": "Ein Mahel",
+      "osmId": 278477205
+    },
+    {
+      "nameHe": "עין נקובא",
+      "nameEn": "Ein Nakuba",
+      "osmId": 597748353
+    },
+    {
+      "nameHe": "עין קנייא",
+      "nameEn": "Ein Qiniyye",
+      "osmId": 2866107525
+    },
+    {
+      "nameHe": "עין ראפה",
+      "nameEn": "Ein Rafa",
+      "osmId": 278474023
+    },
+    {
+      "nameHe": "אלעד",
+      "nameEn": "Elad",
+      "osmId": 389991575
+    },
+    {
+      "nameHe": "אלעזר",
+      "nameEn": "Elazar",
+      "osmId": 528572117
+    },
+    {
+      "nameHe": "אל-רום",
+      "nameEn": "El Rom",
+      "osmId": 1657260022
+    },
+    {
+      "nameHe": "אילת",
+      "nameEn": "Eilat",
+      "osmId": 27132996
+    },
+    {
+      "nameHe": "עלי",
+      "nameEn": "Eli",
+      "osmId": 1695016388
+    },
+    {
+      "nameHe": "אליאב",
+      "nameEn": "Eliav",
+      "osmId": 2162592991
+    },
+    {
+      "nameHe": "אליפז",
+      "nameEn": "Elifaz",
+      "osmId": 429882224
+    },
+    {
+      "nameHe": "אליפלט",
+      "nameEn": "Elifelet",
+      "osmId": 278472503
+    },
+    {
+      "nameHe": "אלישמע",
+      "nameEn": "Elishama",
+      "osmId": 278477236
+    },
+    {
+      "nameHe": "אילון",
+      "nameEn": "Eilon",
+      "osmId": 278478262
+    },
+    {
+      "nameHe": "אלון מורה",
+      "nameEn": "Elon Moreh",
+      "osmId": 768036292
+    },
+    {
+      "nameHe": "אילות",
+      "nameEn": "Eilot",
+      "osmId": 278476355
+    },
+    {
+      "nameHe": "אלקנה",
+      "nameEn": "Elkana",
+      "osmId": 876967646
+    },
+    {
+      "nameHe": "אלקוש",
+      "nameEn": "Elqosh",
+      "osmId": 278477228
+    },
+    {
+      "nameHe": "אליכין",
+      "nameEn": "Elyakhin",
+      "osmId": 278473013
+    },
+    {
+      "nameHe": "אליקים",
+      "nameEn": "Elyakim",
+      "osmId": 278469957
+    },
+    {
+      "nameHe": "אלישיב",
+      "nameEn": "Elyashiv",
+      "osmId": 278475757
+    },
+    {
+      "nameHe": "אמונים",
+      "nameEn": "Emunim",
+      "osmId": 278477274
+    },
+    {
+      "nameHe": "עין איילה",
+      "nameEn": "Ein Ayyala",
+      "osmId": 278476392
+    },
+    {
+      "nameHe": "עין דור",
+      "nameEn": "Ein Dor",
+      "osmId": 278474123
+    },
+    {
+      "nameHe": "עין גדי",
+      "nameEn": "Ein Gedi",
+      "osmId": 278478136
+    },
+    {
+      "nameHe": "עין גב",
+      "nameEn": "Ein Gev",
+      "osmId": 278477456
+    },
+    {
+      "nameHe": "עין הבשור",
+      "nameEn": "Ein HaBsor",
+      "osmId": 601555741
+    },
+    {
+      "nameHe": "עין העמק",
+      "nameEn": "Ein HaEmek",
+      "osmId": 278473618
+    },
+    {
+      "nameHe": "עין החורש",
+      "nameEn": "Ein HaHoresh",
+      "osmId": 278478282
+    },
+    {
+      "nameHe": "עין המפרץ",
+      "nameEn": "Ein HaMifratz",
+      "osmId": 278477361
+    },
+    {
+      "nameHe": "עין הנציב",
+      "nameEn": "Ein HaNatziv",
+      "osmId": 278478104
+    },
+    {
+      "nameHe": "עין השלושה",
+      "nameEn": "Ein HaShlosha",
+      "osmId": 278472750
+    },
+    {
+      "nameHe": "עין השופט",
+      "nameEn": "Ein HaShofet",
+      "osmId": 278477536
+    },
+    {
+      "nameHe": "עין חצבה",
+      "nameEn": "Ein Hatseva",
+      "osmId": 278471690
+    },
+    {
+      "nameHe": "עין הוד",
+      "nameEn": "Ein Hod",
+      "osmId": 276683127
+    },
+    {
+      "nameHe": "עין עירון",
+      "nameEn": "Ein Iron",
+      "osmId": 278478125
+    },
+    {
+      "nameHe": "עין כרמל",
+      "nameEn": "Ein Carmel",
+      "osmId": 278477559
+    },
+    {
+      "nameHe": "עין שריד",
+      "nameEn": "Ein Sarid",
+      "osmId": 3058016005
+    },
+    {
+      "nameHe": "עין שמר",
+      "nameEn": "Ein Shemer",
+      "osmId": 278475149
+    },
+    {
+      "nameHe": "עין תמר",
+      "nameEn": "Ein Tamar",
+      "osmId": 605993556
+    },
+    {
+      "nameHe": "עין ורד",
+      "nameEn": "Ein Vered",
+      "osmId": 278477155
+    },
+    {
+      "nameHe": "עין יעקב",
+      "nameEn": "Ein Yaaqov",
+      "osmId": 278471508
+    },
+    {
+      "nameHe": "עין יהב",
+      "nameEn": "Ein Yahav",
+      "osmId": 278478478
+    },
+    {
+      "nameHe": "עין זיוון",
+      "nameEn": "Ein Zivan",
+      "osmId": 728623422
+    },
+    {
+      "nameHe": "עין צורים",
+      "nameEn": "Ein Zurim",
+      "osmId": 278473546
+    },
+    {
+      "nameHe": "עינת",
+      "nameEn": "Einat",
+      "osmId": 278477062
+    },
+    {
+      "nameHe": "ארז",
+      "nameEn": "Erez",
+      "osmId": 278476260
+    },
+    {
+      "nameHe": "אשבול",
+      "nameEn": "Eshbol",
+      "osmId": 278478521
+    },
+    {
+      "nameHe": "אשל הנשיא",
+      "nameEn": "Eshel HaNasi",
+      "osmId": 278475586
+    },
+    {
+      "nameHe": "אשחר",
+      "nameEn": "Eshchar",
+      "osmId": 278477728
+    },
+    {
+      "nameHe": "אשכולות",
+      "nameEn": "Eshkolot",
+      "osmId": 381338992
+    },
+    {
+      "nameHe": "אשתאול",
+      "nameEn": "Eshtaol",
+      "osmId": 278476456
+    },
+    {
+      "nameHe": "איתן",
+      "nameEn": "Eitan",
+      "osmId": 278474584
+    },
+    {
+      "nameHe": "איתנים",
+      "nameEn": "Eitanim",
+      "osmId": 8307131112
+    },
+    {
+      "nameHe": "אבן מנחם",
+      "nameEn": "Even Menahem",
+      "osmId": 278477167
+    },
+    {
+      "nameHe": "אבן ספיר",
+      "nameEn": "Even Sappir",
+      "osmId": 278476513
+    },
+    {
+      "nameHe": "אבן שמואל",
+      "nameEn": "Even Shemuel",
+      "osmId": 278475597
+    },
+    {
+      "nameHe": "אבן יהודה",
+      "nameEn": "Even Yehuda",
+      "osmId": 246250334
+    },
+    {
+      "nameHe": "עברון",
+      "nameEn": "Evron",
+      "osmId": 278478349
+    },
+    {
+      "nameHe": "אייל",
+      "nameEn": "Eyal",
+      "osmId": 278478186
+    },
+    {
+      "nameHe": "עזר",
+      "nameEn": "Ezer",
+      "osmId": 587104607
+    },
+    {
+      "nameHe": "עזוז",
+      "nameEn": "Ezuz",
+      "osmId": 274596911
+    },
+    {
+      "nameHe": "פסוטה",
+      "nameEn": "Fassuta",
+      "osmId": 278470236
+    },
+    {
+      "nameHe": "פוריידיס",
+      "nameEn": "Fureidis",
+      "osmId": 278470479
+    },
+    {
+      "nameHe": "געש",
+      "nameEn": "Gaash",
+      "osmId": 278476934
+    },
+    {
+      "nameHe": "געתון",
+      "nameEn": "Gaaton",
+      "osmId": 278474597
+    },
+    {
+      "nameHe": "גדיש",
+      "nameEn": "Gadish",
+      "osmId": 278476399
+    },
+    {
+      "nameHe": "גדות",
+      "nameEn": "Gadot",
+      "osmId": 3078967477
+    },
+    {
+      "nameHe": "גלאון",
+      "nameEn": "Galon",
+      "osmId": 3582412950
+    },
+    {
+      "nameHe": "גן הדרום",
+      "nameEn": "Gan HaDarom",
+      "osmId": 278476622
+    },
+    {
+      "nameHe": "גן השומרון",
+      "nameEn": "Gan HaShomron",
+      "osmId": 278470476
+    },
+    {
+      "nameHe": "גן חיים",
+      "nameEn": "Gan Haim",
+      "osmId": 9336946706
+    },
+    {
+      "nameHe": "גן נר",
+      "nameEn": "Gan Ner",
+      "osmId": 495981365
+    },
+    {
+      "nameHe": "גן שמואל",
+      "nameEn": "Gan Shemuel",
+      "osmId": 278477283
+    },
+    {
+      "nameHe": "גן שורק",
+      "nameEn": "Gan Soreq",
+      "osmId": 278475588
+    },
+    {
+      "nameHe": "גן יבנה",
+      "nameEn": "Gan Yavne",
+      "osmId": 278477943
+    },
+    {
+      "nameHe": "גן יאשיה",
+      "nameEn": "Gan Yoshiah",
+      "osmId": 278372016
+    },
+    {
+      "nameHe": "גני עם",
+      "nameEn": "Ganei Am",
+      "osmId": 278473199
+    },
+    {
+      "nameHe": "גני הדר",
+      "nameEn": "Ganei Hadar",
+      "osmId": 503520386
+    },
+    {
+      "nameHe": "גני מודיעין",
+      "nameEn": "Gane Modi'in",
+      "osmId": 7041858029
+    },
+    {
+      "nameHe": "גני טל",
+      "nameEn": "Ganei Tal",
+      "osmId": 1317216363
+    },
+    {
+      "nameHe": "גני תקווה",
+      "nameEn": "Ganei Tikva",
+      "osmId": 278470092
+    },
+    {
+      "nameHe": "גני יוחנן",
+      "nameEn": "Ganei Yohanan",
+      "osmId": 1014267170
+    },
+    {
+      "nameHe": "גנות",
+      "nameEn": "Ganot",
+      "osmId": 11627216572
+    },
+    {
+      "nameHe": "גנות הדר",
+      "nameEn": "Gannot Hadar",
+      "osmId": 278478607
+    },
+    {
+      "nameHe": "גת רימון",
+      "nameEn": "Gat Rimmon",
+      "osmId": 278476403
+    },
+    {
+      "nameHe": "גזית",
+      "nameEn": "Gazit",
+      "osmId": 278475592
+    },
+    {
+      "nameHe": "גיאה",
+      "nameEn": "Gea",
+      "osmId": 278477147
+    },
+    {
+      "nameHe": "גאליה",
+      "nameEn": "Ge'alya",
+      "osmId": 278473940
+    },
+    {
+      "nameHe": "גאולי תימן",
+      "nameEn": "Geuley Teiman",
+      "osmId": 278473629
+    },
+    {
+      "nameHe": "גאולים",
+      "nameEn": "Geulim",
+      "osmId": 278371308
+    },
+    {
+      "nameHe": "גדרה",
+      "nameEn": "Gedera",
+      "osmId": 404159318
+    },
+    {
+      "nameHe": "גפן",
+      "nameEn": "Gefen",
+      "osmId": 278474405
+    },
+    {
+      "nameHe": "גליל ים",
+      "nameEn": "Glil Yam",
+      "osmId": 246231901
+    },
+    {
+      "nameHe": "גרופית",
+      "nameEn": "Grofit",
+      "osmId": 278476936
+    },
+    {
+      "nameHe": "גשר",
+      "nameEn": "Gesher",
+      "osmId": 278469681
+    },
+    {
+      "nameHe": "גשר הזיו",
+      "nameEn": "Gesher HaZiv",
+      "osmId": 278473297
+    },
+    {
+      "nameHe": "גשור",
+      "nameEn": "Geshur",
+      "osmId": 300161007
+    },
+    {
+      "nameHe": "גבע",
+      "nameEn": "Geva",
+      "osmId": 3997288401
+    },
+    {
+      "nameHe": "גבע כרמל",
+      "nameEn": "Geva Karmel",
+      "osmId": 278476856
+    },
+    {
+      "nameHe": "גבעות בר",
+      "nameEn": "Givot Bar",
+      "osmId": 606009272
+    },
+    {
+      "nameHe": "גברעם",
+      "nameEn": "Gvaram",
+      "osmId": 278476492
+    },
+    {
+      "nameHe": "גבת",
+      "nameEn": "Gvat",
+      "osmId": 278477055
+    },
+    {
+      "nameHe": "גבים",
+      "nameEn": "Gevim",
+      "osmId": 278472664
+    },
+    {
+      "nameHe": "גבולות",
+      "nameEn": "Gvulot",
+      "osmId": 278476039
+    },
+    {
+      "nameHe": "גזר",
+      "nameEn": "Gezer",
+      "osmId": 11757562659
+    },
+    {
+      "nameHe": "ע'ג'ר",
+      "nameEn": "Ghajar",
+      "osmId": 4672294477
+    },
+    {
+      "nameHe": "גיבתון",
+      "nameEn": "Gibton",
+      "osmId": 278478624
+    },
+    {
+      "nameHe": "גדעונה",
+      "nameEn": "Gidona",
+      "osmId": 278474374
+    },
+    {
+      "nameHe": "גילת",
+      "nameEn": "Gilat",
+      "osmId": 278478533
+    },
+    {
+      "nameHe": "גלגל",
+      "nameEn": "Gilgal",
+      "osmId": 635067602
+    },
+    {
+      "nameHe": "גילון",
+      "nameEn": "Gilon",
+      "osmId": 732597776
+    },
+    {
+      "nameHe": "גמזו",
+      "nameEn": "Gimzo",
+      "osmId": 278476233
+    },
+    {
+      "nameHe": "גינתון",
+      "nameEn": "Ginaton",
+      "osmId": 278473789
+    },
+    {
+      "nameHe": "גינוסר",
+      "nameEn": "Ginosar",
+      "osmId": 278478439
+    },
+    {
+      "nameHe": "גיתה",
+      "nameEn": "Gita",
+      "osmId": 1255386590
+    },
+    {
+      "nameHe": "גיתית",
+      "nameEn": "Gitit",
+      "osmId": 750740174
+    },
+    {
+      "nameHe": "גבעת אבני",
+      "nameEn": "Givat Avni",
+      "osmId": 278623455
+    },
+    {
+      "nameHe": "גבעת ברנר",
+      "nameEn": "Givat Brenner",
+      "osmId": 408402956
+    },
+    {
+      "nameHe": "גבעת אלה",
+      "nameEn": "Givat Ela",
+      "osmId": 486304575
+    },
+    {
+      "nameHe": "גבעת השלושה",
+      "nameEn": "Givat HaShlosha",
+      "osmId": 278473605
+    },
+    {
+      "nameHe": "גבעת חיים (איחוד)",
+      "nameEn": "Givat Haim",
+      "osmId": 434306573
+    },
+    {
+      "nameHe": "גבעת חיים (מאוחד)",
+      "nameEn": "Givat Hayyim (Meuhad)",
+      "osmId": 278475684
+    },
+    {
+      "nameHe": "גבעת כח",
+      "nameEn": "Giv'at Koah",
+      "osmId": 278478793
+    },
+    {
+      "nameHe": "גבעת עוז",
+      "nameEn": "Givat Oz",
+      "osmId": 278476964
+    },
+    {
+      "nameHe": "גבעת שפירא",
+      "nameEn": "Givat Shapira",
+      "osmId": 278478611
+    },
+    {
+      "nameHe": "גבעת שמש",
+      "nameEn": "Givat Shemesh",
+      "osmId": 8307131113
+    },
+    {
+      "nameHe": "גבעת שמואל",
+      "nameEn": "Givat Shmuel",
+      "osmId": 3997917865
+    },
+    {
+      "nameHe": "גבעת יערים",
+      "nameEn": "Givat Yearim",
+      "osmId": 1643318944
+    },
+    {
+      "nameHe": "גבעת ישעיהו",
+      "nameEn": "Giv'at Yeshayahu",
+      "osmId": 278474382
+    },
+    {
+      "nameHe": "גבעת יואב",
+      "nameEn": "Givat Yoav",
+      "osmId": 1656011612
+    },
+    {
+      "nameHe": "גבעת זאב",
+      "nameEn": "Givat Zeev",
+      "osmId": 246843692
+    },
+    {
+      "nameHe": "גבעתיים",
+      "nameEn": "Givatayim",
+      "osmId": 277528109
+    },
+    {
+      "nameHe": "גבעתי",
+      "nameEn": "Givati",
+      "osmId": 278476983
+    },
+    {
+      "nameHe": "גבעולים",
+      "nameEn": "Givolim",
+      "osmId": 278475997
+    },
+    {
+      "nameHe": "גבעון החדשה",
+      "nameEn": "Givon HaHadasha",
+      "osmId": 604456862
+    },
+    {
+      "nameHe": "גבעות עדן",
+      "nameEn": "Geva'ot Eden",
+      "osmId": 1746668655
+    },
+    {
+      "nameHe": "גבעות הרואה",
+      "nameEn": "Giv‘ot HaRo'e",
+      "osmId": 13708383597
+    },
+    {
+      "nameHe": "גיזו",
+      "nameEn": "Gizo",
+      "osmId": 1730307308
+    },
+    {
+      "nameHe": "גונן",
+      "nameEn": "Gonen",
+      "osmId": 278473512
+    },
+    {
+      "nameHe": "גורן",
+      "nameEn": "Goren",
+      "osmId": 278473954
+    },
+    {
+      "nameHe": "גבעות",
+      "nameEn": "Gvaot",
+      "osmId": 605917065
+    },
+    {
+      "nameHe": "הבונים",
+      "nameEn": "HaBonim",
+      "osmId": 278477488
+    },
+    {
+      "nameHe": "הדר עם",
+      "nameEn": "Hadar Am",
+      "osmId": 278472745
+    },
+    {
+      "nameHe": "חדרה",
+      "nameEn": "Hadera",
+      "osmId": 1475317050
+    },
+    {
+      "nameHe": "חדיד",
+      "nameEn": "Hadid",
+      "osmId": 278476970
+    },
+    {
+      "nameHe": "חפץ חיים",
+      "nameEn": "Hafetz Haim",
+      "osmId": 278475022
+    },
+    {
+      "nameHe": "חגור",
+      "nameEn": "Hagor",
+      "osmId": 278475098
+    },
+    {
+      "nameHe": "הגושרים",
+      "nameEn": "HaGoshrim",
+      "osmId": 278478639
+    },
+    {
+      "nameHe": "החותרים",
+      "nameEn": "HaHoterim",
+      "osmId": 278478456
+    },
+    {
+      "nameHe": "חיפה",
+      "nameEn": "Haifa",
+      "osmId": 1656107649
+    },
+    {
+      "nameHe": "המעפיל",
+      "nameEn": "HaMaapil",
+      "osmId": 278478781
+    },
+    {
+      "nameHe": "חמדיה",
+      "nameEn": "Hamadya",
+      "osmId": 278477161
+    },
+    {
+      "nameHe": "חמרה",
+      "nameEn": "Hamra",
+      "osmId": 750633546
+    },
+    {
+      "nameHe": "חניתה",
+      "nameEn": "Hanita",
+      "osmId": 278473602
+    },
+    {
+      "nameHe": "חנתון",
+      "nameEn": "Hanaton",
+      "osmId": 290390596
+    },
+    {
+      "nameHe": "חניאל",
+      "nameEn": "Haniel",
+      "osmId": 278371892
+    },
+    {
+      "nameHe": "העוגן",
+      "nameEn": "HaOgen",
+      "osmId": 3059957257
+    },
+    {
+      "nameHe": "האון",
+      "nameEn": "HaOn",
+      "osmId": 278474811
+    },
+    {
+      "nameHe": "הר אדר",
+      "nameEn": "Har Adar",
+      "osmId": 222478918
+    },
+    {
+      "nameHe": "הר עמשא",
+      "nameEn": "Har Amasa",
+      "osmId": 605985669
+    },
+    {
+      "nameHe": "הר גילה",
+      "nameEn": "Har Gilo",
+      "osmId": 1365142452
+    },
+    {
+      "nameHe": "הראל",
+      "nameEn": "Harel",
+      "osmId": 4349860703
+    },
+    {
+      "nameHe": "הררית",
+      "nameEn": "Hararit",
+      "osmId": 278474093
+    },
+    {
+      "nameHe": "חרשים",
+      "nameEn": "Harashim",
+      "osmId": 278473538
+    },
+    {
+      "nameHe": "הרדוף",
+      "nameEn": "Harduf",
+      "osmId": 429882161
+    },
+    {
+      "nameHe": "חרשה",
+      "nameEn": "Harasha",
+      "osmId": 2266238822
+    },
+    {
+      "nameHe": "חריש",
+      "nameEn": "Harish",
+      "osmId": 661437345
+    },
+    {
+      "nameHe": "חרוצים",
+      "nameEn": "Harutzim",
+      "osmId": 278473757
+    },
+    {
+      "nameHe": "חשמונאים",
+      "nameEn": "Hashmonaim",
+      "osmId": 592416867
+    },
+    {
+      "nameHe": "הסוללים",
+      "nameEn": "HaSolelim",
+      "osmId": 278469713
+    },
+    {
+      "nameHe": "חבצלת השרון",
+      "nameEn": "Havazelet HaSharon",
+      "osmId": 278477251
+    },
+    {
+      "nameHe": "היוגב",
+      "nameEn": "HaYogev",
+      "osmId": 278474294
+    },
+    {
+      "nameHe": "חצב",
+      "nameEn": "Hatsav",
+      "osmId": 278475238
+    },
+    {
+      "nameHe": "חצרים",
+      "nameEn": "Hatzerim",
+      "osmId": 278473173
+    },
+    {
+      "nameHe": "חצבה",
+      "nameEn": "Hatseva",
+      "osmId": 2188338096
+    },
+    {
+      "nameHe": "חזון",
+      "nameEn": "Hazon",
+      "osmId": 278473692
+    },
+    {
+      "nameHe": "חצור הגלילית",
+      "nameEn": "Hatzor HaGlilit",
+      "osmId": 278474273
+    },
+    {
+      "nameHe": "הזורעים",
+      "nameEn": "HaZorim",
+      "osmId": 278477345
+    },
+    {
+      "nameHe": "הזורע",
+      "nameEn": "HaZorea",
+      "osmId": 278475887
+    },
+    {
+      "nameHe": "חלץ",
+      "nameEn": "Heletz",
+      "osmId": 278477193
+    },
+    {
+      "nameHe": "חרב לאת",
+      "nameEn": "Herev Le'et",
+      "osmId": 278476465
+    },
+    {
+      "nameHe": "חרמש",
+      "nameEn": "Hermesh",
+      "osmId": 768039977
+    },
+    {
+      "nameHe": "הרצליה",
+      "nameEn": "Herzliya",
+      "osmId": 278470198
+    },
+    {
+      "nameHe": "חבר",
+      "nameEn": "Hever",
+      "osmId": 278474490
+    },
+    {
+      "nameHe": "חיבת ציון",
+      "nameEn": "Hibbat Ziyyon",
+      "osmId": 278477962
+    },
+    {
+      "nameHe": "חיננית",
+      "nameEn": "Hinanit",
+      "osmId": 661444735
+    },
+    {
+      "nameHe": "הוד השרון",
+      "nameEn": "Hod HaSharon",
+      "osmId": 246845741
+    },
+    {
+      "nameHe": "הודיה",
+      "nameEn": "Hodiyya",
+      "osmId": 278471606
+    },
+    {
+      "nameHe": "חופית",
+      "nameEn": "Hofit",
+      "osmId": 278456505
+    },
+    {
+      "nameHe": "חגלה",
+      "nameEn": "Hogla",
+      "osmId": 278470217
+    },
+    {
+      "nameHe": "חולית",
+      "nameEn": "Holit",
+      "osmId": 340065026
+    },
+    {
+      "nameHe": "חולון",
+      "nameEn": "Holon",
+      "osmId": 196307269
+    },
+    {
+      "nameHe": "חומש",
+      "nameEn": "Homesh",
+      "osmId": 4927249673
+    },
+    {
+      "nameHe": "חורשים",
+      "nameEn": "Khorashim",
+      "osmId": 278477718
+    },
+    {
+      "nameHe": "חוסן",
+      "nameEn": "Hosen",
+      "osmId": 278474134
+    },
+    {
+      "nameHe": "הושעיה",
+      "nameEn": "Hoshaya",
+      "osmId": 2298087495
+    },
+    {
+      "nameHe": "חולתה",
+      "nameEn": "Hulata",
+      "osmId": 278475053
+    },
+    {
+      "nameHe": "חולדה",
+      "nameEn": "Hulda",
+      "osmId": 278470023
+    },
+    {
+      "nameHe": "חוקוק",
+      "nameEn": "Hukok",
+      "osmId": 278476811
+    },
+    {
+      "nameHe": "חורה",
+      "nameEn": "Hura",
+      "osmId": 558575432
+    },
+    {
+      "nameHe": "חורפיש",
+      "nameEn": "Hurfeish",
+      "osmId": 278477829
+    },
+    {
+      "nameHe": "חוסנייה",
+      "nameEn": "Hussniyya",
+      "osmId": 1075639654
+    },
+    {
+      "nameHe": "איבי הנחל",
+      "nameEn": "Ibbe HaNahal",
+      "osmId": 703065514
+    },
+    {
+      "nameHe": "איבים",
+      "nameEn": "Ibbim",
+      "osmId": 278470753
+    },
+    {
+      "nameHe": "עידן",
+      "nameEn": "Idan",
+      "osmId": 598664248
+    },
+    {
+      "nameHe": "אילניה",
+      "nameEn": "Ilaniya",
+      "osmId": 278473309
+    },
+    {
+      "nameHe": "עמנואל",
+      "nameEn": "Emanuel",
+      "osmId": 257450411
+    },
+    {
+      "nameHe": "עיר אובות",
+      "nameEn": "Ir Ovot",
+      "osmId": 4726035535
+    },
+    {
+      "nameHe": "אירוס",
+      "nameEn": "Iris",
+      "osmId": 3164178670
+    },
+    {
+      "nameHe": "עספיא",
+      "nameEn": "Isfiya",
+      "osmId": 278476926
+    },
+    {
+      "nameHe": "איתמר",
+      "nameEn": "Itamar",
+      "osmId": 768035839
+    },
+    {
+      "nameHe": "ג'ת",
+      "nameEn": "Jatt",
+      "osmId": 278473025
+    },
+    {
+      "nameHe": "ג'לג'וליה",
+      "nameEn": "Jaljulya",
+      "osmId": 278477247
+    },
+    {
+      "nameHe": "ירושלים",
+      "nameEn": "Jerusalem",
+      "osmId": 29090735
+    },
+    {
+      "nameHe": "ג'סר א-זרקא",
+      "nameEn": "Jisr az Zarqa",
+      "osmId": 278473497
+    },
+    {
+      "nameHe": "ג'דיידה-מכר",
+      "nameEn": "Jadeida-Makr",
+      "osmId": 278476032
+    },
+    {
+      "nameHe": "כברי",
+      "nameEn": "Kabri",
+      "osmId": 278478040
+    },
+    {
+      "nameHe": "כאבול",
+      "nameEn": "Kabul",
+      "osmId": 278477045
+    },
+    {
+      "nameHe": "כדיתה",
+      "nameEn": "Kaddita",
+      "osmId": 4212977081
+    },
+    {
+      "nameHe": "כדורי",
+      "nameEn": "Kaduri",
+      "osmId": 5846856511
+    },
+    {
+      "nameHe": "כפר ברא",
+      "nameEn": "Kfar Bara",
+      "osmId": 278475566
+    },
+    {
+      "nameHe": "כפר כמא",
+      "nameEn": "Kfar Kama",
+      "osmId": 2550244021
+    },
+    {
+      "nameHe": "כפר כנא",
+      "nameEn": "Kfar Kanna",
+      "osmId": 278477555
+    },
+    {
+      "nameHe": "כפר מנדא",
+      "nameEn": "Kafr Manda",
+      "osmId": 3401598170
+    },
+    {
+      "nameHe": "כפר קרע",
+      "nameEn": "Kfar Kara",
+      "osmId": 278473398
+    },
+    {
+      "nameHe": "כפר קאסם",
+      "nameEn": "Kfar Kasim",
+      "osmId": 278478127
+    },
+    {
+      "nameHe": "כפר יאסיף",
+      "nameEn": "Kafr Yasif",
+      "osmId": 278474386
+    },
+    {
+      "nameHe": "כחל",
+      "nameEn": "Kahal",
+      "osmId": 288691435
+    },
+    {
+      "nameHe": "כלנית",
+      "nameEn": "Kallanit",
+      "osmId": 278474430
+    },
+    {
+      "nameHe": "כמון",
+      "nameEn": "Kammon",
+      "osmId": 278469942
+    },
+    {
+      "nameHe": "כנף",
+      "nameEn": "Kanaf",
+      "osmId": 300162809
+    },
+    {
+      "nameHe": "כנות",
+      "nameEn": "Kannot",
+      "osmId": 278476495
+    },
+    {
+      "nameHe": "כאוכב אבו אל-היג'א",
+      "nameEn": "Kaukab Abu al-Hija",
+      "osmId": 275957492
+    },
+    {
+      "nameHe": "כרכום",
+      "nameEn": "Karkom",
+      "osmId": 331344785
+    },
+    {
+      "nameHe": "כרמי קטיף",
+      "nameEn": "Karmay Katif",
+      "osmId": 9705793812
+    },
+    {
+      "nameHe": "כרמי יוסף",
+      "nameEn": "Karmei Yosef",
+      "osmId": 1698696614
+    },
+    {
+      "nameHe": "כרמי צור",
+      "nameEn": "Karmei Tzur",
+      "osmId": 703731363
+    },
+    {
+      "nameHe": "כרמל",
+      "nameEn": "Carmel",
+      "osmId": 5366853461
+    },
+    {
+      "nameHe": "כרמיאל",
+      "nameEn": "Karmiel",
+      "osmId": 278478620
+    },
+    {
+      "nameHe": "כרמיה",
+      "nameEn": "Karmia",
+      "osmId": 1710530036
+    },
+    {
+      "nameHe": "קדם ערבה",
+      "nameEn": "Kedem Arava",
+      "osmId": 3491241370
+    },
+    {
+      "nameHe": "כפר אדומים",
+      "nameEn": "Kfar Adumim",
+      "osmId": 604432708
+    },
+    {
+      "nameHe": "כפר אחים",
+      "nameEn": "Kfar Ahim",
+      "osmId": 278476765
+    },
+    {
+      "nameHe": "כפר אביב",
+      "nameEn": "Kfar Aviv",
+      "osmId": 278476499
+    },
+    {
+      "nameHe": "כפר עבודה",
+      "nameEn": "Kfar Avoda",
+      "osmId": 278474120
+    },
+    {
+      "nameHe": "כפר עזה",
+      "nameEn": "Kfar Azza",
+      "osmId": 278471165
+    },
+    {
+      "nameHe": "כפר ברוך",
+      "nameEn": "Kfar Baruch",
+      "osmId": 278474024
+    },
+    {
+      "nameHe": "כפר ביאליק",
+      "nameEn": "Kfar Bialik",
+      "osmId": 278478573
+    },
+    {
+      "nameHe": "כפר בלום",
+      "nameEn": "Kfar Blum",
+      "osmId": 275283320
+    },
+    {
+      "nameHe": "כפר דניאל",
+      "nameEn": "Kfar Daniel",
+      "osmId": 275283313
+    },
+    {
+      "nameHe": "כפר עציון",
+      "nameEn": "Kfar Etzion",
+      "osmId": 605833787
+    },
+    {
+      "nameHe": "כפר גלים",
+      "nameEn": "Kfar Gallim",
+      "osmId": 278477819
+    },
+    {
+      "nameHe": "כפר גדעון",
+      "nameEn": "Kfar Gideon",
+      "osmId": 278478099
+    },
+    {
+      "nameHe": "כפר גלעדי",
+      "nameEn": "Kfar Giladi",
+      "osmId": 3058564252
+    },
+    {
+      "nameHe": "כפר גליקסון",
+      "nameEn": "Kefar Glickson",
+      "osmId": 278477169
+    },
+    {
+      "nameHe": "כפר החורש",
+      "nameEn": "Kfar HaHoresh",
+      "osmId": 278475603
+    },
+    {
+      "nameHe": "כפר המכבי",
+      "nameEn": "Kfar HaMaccabi",
+      "osmId": 278474012
+    },
+    {
+      "nameHe": "כפר הנגיד",
+      "nameEn": "Kfar HaNagid",
+      "osmId": 278473961
+    },
+    {
+      "nameHe": "כפר חנניה",
+      "nameEn": "Kfar Hananya",
+      "osmId": 278476189
+    },
+    {
+      "nameHe": "כפר הנשיא",
+      "nameEn": "Kfar HaNasi",
+      "osmId": 278477159
+    },
+    {
+      "nameHe": "כפר הנוער הדתי",
+      "nameEn": "Kfar HaNoar HaDati",
+      "osmId": 278477647
+    },
+    {
+      "nameHe": "כפר האורנים",
+      "nameEn": "Kfar HaOranim",
+      "osmId": 337277133
+    },
+    {
+      "nameHe": "כפר חרוב",
+      "nameEn": "Kfar Haruv",
+      "osmId": 13294105857
+    },
+    {
+      "nameHe": "כפר חיים",
+      "nameEn": "Kfar Hayyim",
+      "osmId": 278370160
+    },
+    {
+      "nameHe": "כפר הס",
+      "nameEn": "Kfar Hess",
+      "osmId": 278473186
+    },
+    {
+      "nameHe": "כפר חיטים",
+      "nameEn": "Kfar Hitim",
+      "osmId": 278476835
+    },
+    {
+      "nameHe": "כפר חושן",
+      "nameEn": "Kfar Hoshen",
+      "osmId": 278478685
+    },
+    {
+      "nameHe": "כפר קיש",
+      "nameEn": "Kfar Kish",
+      "osmId": 1033580962
+    },
+    {
+      "nameHe": "כפר מסריק",
+      "nameEn": "Kfar Masarik",
+      "osmId": 246849928
+    },
+    {
+      "nameHe": "כפר מימון",
+      "nameEn": "Kfar Maymon",
+      "osmId": 278470432
+    },
+    {
+      "nameHe": "כפר מנחם",
+      "nameEn": "Kfar Menachem",
+      "osmId": 278473293
+    },
+    {
+      "nameHe": "כפר מונש",
+      "nameEn": "Kfar Monash",
+      "osmId": 278371303
+    },
+    {
+      "nameHe": "כפר מרדכי",
+      "nameEn": "Kfar Mordechai",
+      "osmId": 278473725
+    },
+    {
+      "nameHe": "כפר נטר",
+      "nameEn": "Kfar Netter",
+      "osmId": 278477112
+    },
+    {
+      "nameHe": "כפר פינס",
+      "nameEn": "Kfar Pines",
+      "osmId": 278475696
+    },
+    {
+      "nameHe": "כפר רופין",
+      "nameEn": "Kfar Ruppin",
+      "osmId": 278470559
+    },
+    {
+      "nameHe": "כפר רות",
+      "nameEn": "Kfar Ruth",
+      "osmId": 337260408
+    },
+    {
+      "nameHe": "כפר סבא",
+      "nameEn": "Kfar Saba",
+      "osmId": 278478760
+    },
+    {
+      "nameHe": "כפר שמאי",
+      "nameEn": "Kfar Shammay",
+      "osmId": 278469859
+    },
+    {
+      "nameHe": "כפר שמריהו",
+      "nameEn": "Kfar Shmaryahu",
+      "osmId": 278476048
+    },
+    {
+      "nameHe": "כפר שמואל",
+      "nameEn": "Kfar Shmuel",
+      "osmId": 278471104
+    },
+    {
+      "nameHe": "כפר סירקין",
+      "nameEn": "Kfar Sirkin",
+      "osmId": 246255485
+    },
+    {
+      "nameHe": "כפר סאלד",
+      "nameEn": "Kfar Szold",
+      "osmId": 278476840
+    },
+    {
+      "nameHe": "כפר תפוח",
+      "nameEn": "Kfar Tapuach",
+      "osmId": 768051410
+    },
+    {
+      "nameHe": "כפר תבור",
+      "nameEn": "Kfar Tavor",
+      "osmId": 278473207
+    },
+    {
+      "nameHe": "כפר טרומן",
+      "nameEn": "Kfar Truman",
+      "osmId": 275232533
+    },
+    {
+      "nameHe": "כפר אוריה",
+      "nameEn": "Kfar Uriya",
+      "osmId": 275232508
+    },
+    {
+      "nameHe": "כפר ויתקין",
+      "nameEn": "Kfar Vitkin",
+      "osmId": 275232523
+    },
+    {
+      "nameHe": "כפר ורבורג",
+      "nameEn": "Kfar Warburg",
+      "osmId": 275232515
+    },
+    {
+      "nameHe": "כפר ורדים",
+      "nameEn": "Kfar Vradim",
+      "osmId": 278473797
+    },
+    {
+      "nameHe": "כפר יעבץ",
+      "nameEn": "Kfar Yabez",
+      "osmId": 275232512
+    },
+    {
+      "nameHe": "כפר יחזקאל",
+      "nameEn": "Kfar Yehezkel",
+      "osmId": 275232521
+    },
+    {
+      "nameHe": "כפר יהושע",
+      "nameEn": "Kfar Yehoshua",
+      "osmId": 275232507
+    },
+    {
+      "nameHe": "כפר יונה",
+      "nameEn": "Kfar Yona",
+      "osmId": 278476989
+    },
+    {
+      "nameHe": "כפר זיתים",
+      "nameEn": "Kfar Zetim",
+      "osmId": 278478701
+    },
+    {
+      "nameHe": "כפר זוהרים",
+      "nameEn": "Kfar Zoharim",
+      "osmId": 8307131114
+    },
+    {
+      "nameHe": "כליל",
+      "nameEn": "Klil",
+      "osmId": 429882160
+    },
+    {
+      "nameHe": "כמהין",
+      "nameEn": "Kmehin",
+      "osmId": 970299572
+    },
+    {
+      "nameHe": "כרמים",
+      "nameEn": "Kramim",
+      "osmId": 1657282941
+    },
+    {
+      "nameHe": "כרם בן זמרה",
+      "nameEn": "Kerem Ben Zimra",
+      "osmId": 278475707
+    },
+    {
+      "nameHe": "כרם רעים",
+      "nameEn": "Kerem Re'im",
+      "osmId": 6333262058
+    },
+    {
+      "nameHe": "כרם שלום",
+      "nameEn": "Kerem Shalom",
+      "osmId": 278478498
+    },
+    {
+      "nameHe": "כסלון",
+      "nameEn": "Kesalon",
+      "osmId": 1643319096
+    },
+    {
+      "nameHe": "כישור",
+      "nameEn": "Kishor",
+      "osmId": 429882328
+    },
+    {
+      "nameHe": "כיסופים",
+      "nameEn": "Kisufim",
+      "osmId": 278474561
+    },
+    {
+      "nameHe": "כוכב השחר",
+      "nameEn": "Kokhav HaShahar",
+      "osmId": 604510609
+    },
+    {
+      "nameHe": "כוכב מיכאל",
+      "nameEn": "Kokhav Michael",
+      "osmId": 278476997
+    },
+    {
+      "nameHe": "כוכב יעקב",
+      "nameEn": "Kokhav Yaakov",
+      "osmId": 604522025
+    },
+    {
+      "nameHe": "כורזים",
+      "nameEn": "Korazim",
+      "osmId": 372902939
+    },
+    {
+      "nameHe": "כסיפה",
+      "nameEn": "Kuseife",
+      "osmId": 599556920
+    },
+    {
+      "nameHe": "להב",
+      "nameEn": "Lahav",
+      "osmId": 278477804
+    },
+    {
+      "nameHe": "להבות הבשן",
+      "nameEn": "Lahavot HaBashan",
+      "osmId": 278478487
+    },
+    {
+      "nameHe": "להבות חביבה",
+      "nameEn": "Lehavot Chaviva",
+      "osmId": 278372133
+    },
+    {
+      "nameHe": "לכיש",
+      "nameEn": "Lakhish",
+      "osmId": 3653809945
+    },
+    {
+      "nameHe": "לפיד",
+      "nameEn": "Lapid",
+      "osmId": 337254307
+    },
+    {
+      "nameHe": "לפידות",
+      "nameEn": "Lappidot",
+      "osmId": 278472853
+    },
+    {
+      "nameHe": "לקיה",
+      "nameEn": "Lakiya",
+      "osmId": 1077209317
+    },
+    {
+      "nameHe": "לביא",
+      "nameEn": "Lavi",
+      "osmId": 278478740
+    },
+    {
+      "nameHe": "לבון",
+      "nameEn": "Lavon",
+      "osmId": 429882157
+    },
+    {
+      "nameHe": "להבים",
+      "nameEn": "Lehavim",
+      "osmId": 353022551
+    },
+    {
+      "nameHe": "לשם",
+      "nameEn": "Leshem",
+      "osmId": 2423418375
+    },
+    {
+      "nameHe": "שריגים (לי-און)",
+      "nameEn": "Sarigim (Li-On)",
+      "osmId": 9566372117
+    },
+    {
+      "nameHe": "לימן",
+      "nameEn": "Liman",
+      "osmId": 278476093
+    },
+    {
+      "nameHe": "לוד",
+      "nameEn": "Lod",
+      "osmId": 278473689
+    },
+    {
+      "nameHe": "לוטן",
+      "nameEn": "Lotan",
+      "osmId": 429882256
+    },
+    {
+      "nameHe": "לוטם",
+      "nameEn": "Lotem",
+      "osmId": 275547485
+    },
+    {
+      "nameHe": "לוזית",
+      "nameEn": "Luzit",
+      "osmId": 278477650
+    },
+    {
+      "nameHe": "מעגן",
+      "nameEn": "Maagan",
+      "osmId": 331350973
+    },
+    {
+      "nameHe": "מעגן מיכאל",
+      "nameEn": "Maagan Michael",
+      "osmId": 246264593
+    },
+    {
+      "nameHe": "מעלה אדומים",
+      "nameEn": "Maale Adumim",
+      "osmId": 282405648
+    },
+    {
+      "nameHe": "מעלה עמוס",
+      "nameEn": "Maale Amos",
+      "osmId": 703063397
+    },
+    {
+      "nameHe": "מעלה אפרים",
+      "nameEn": "Maale Efraim",
+      "osmId": 354962707
+    },
+    {
+      "nameHe": "מעלה גמלא",
+      "nameEn": "Maale Gamla",
+      "osmId": 289314823
+    },
+    {
+      "nameHe": "מעלה גלבוע",
+      "nameEn": "Maale Gilboa",
+      "osmId": 278474514
+    },
+    {
+      "nameHe": "מעלה החמישה",
+      "nameEn": "Maale HaHamisha",
+      "osmId": 227474990
+    },
+    {
+      "nameHe": "מעלה לבונה",
+      "nameEn": "Maale Levona",
+      "osmId": 604554091
+    },
+    {
+      "nameHe": "מעלה מכמש",
+      "nameEn": "Ma'ale Mikhmash",
+      "osmId": 435179572
+    },
+    {
+      "nameHe": "מענית",
+      "nameEn": "Maanit",
+      "osmId": 278478536
+    },
+    {
+      "nameHe": "מעברות",
+      "nameEn": "Maabarot",
+      "osmId": 278477009
+    },
+    {
+      "nameHe": "מעגלים",
+      "nameEn": "Maagalim",
+      "osmId": 278473939
+    },
+    {
+      "nameHe": "מעון",
+      "nameEn": "Maon",
+      "osmId": 13296411230
+    },
+    {
+      "nameHe": "מאור",
+      "nameEn": "Maor",
+      "osmId": 278470482
+    },
+    {
+      "nameHe": "מעוז חיים",
+      "nameEn": "Maoz Hayim",
+      "osmId": 278475697
+    },
+    {
+      "nameHe": "מבועים",
+      "nameEn": "Mabbuim",
+      "osmId": 278471767
+    },
+    {
+      "nameHe": "מגן",
+      "nameEn": "Maggen",
+      "osmId": 278477993
+    },
+    {
+      "nameHe": "מגן שאול",
+      "nameEn": "Magen Shaul",
+      "osmId": 278478725
+    },
+    {
+      "nameHe": "מגל",
+      "nameEn": "Magal",
+      "osmId": 278478586
+    },
+    {
+      "nameHe": "מגשימים",
+      "nameEn": "Magshimim",
+      "osmId": 278475584
+    },
+    {
+      "nameHe": "מחניים",
+      "nameEn": "Mahanayim",
+      "osmId": 278470468
+    },
+    {
+      "nameHe": "צוקים",
+      "nameEn": "Zukim",
+      "osmId": 4619022516
+    },
+    {
+      "nameHe": "מחסיה",
+      "nameEn": "Mahseya",
+      "osmId": 278474449
+    },
+    {
+      "nameHe": "מג'ד אל-כרום",
+      "nameEn": "Majd al Kurum",
+      "osmId": 278473200
+    },
+    {
+      "nameHe": "מג'דל שמס",
+      "nameEn": "Majdal Shams",
+      "osmId": 2866107524
+    },
+    {
+      "nameHe": "מכחול",
+      "nameEn": "Makchul",
+      "osmId": 1075567824
+    },
+    {
+      "nameHe": "מלאכי השלום",
+      "nameEn": "Mal'akhe HaShalom",
+      "osmId": 9432016016
+    },
+    {
+      "nameHe": "מלכיה",
+      "nameEn": "Malkiya",
+      "osmId": 275283329
+    },
+    {
+      "nameHe": "מנוף",
+      "nameEn": "Manof",
+      "osmId": 483441038
+    },
+    {
+      "nameHe": "מנות",
+      "nameEn": "Manot",
+      "osmId": 278478210
+    },
+    {
+      "nameHe": "מרגליות",
+      "nameEn": "Margaliyyot",
+      "osmId": 278477827
+    },
+    {
+      "nameHe": "מסעדה",
+      "nameEn": "Mas'ade",
+      "osmId": 404335599
+    },
+    {
+      "nameHe": "משאבי שדה",
+      "nameEn": "Mashabei Sadeh",
+      "osmId": 278473560
+    },
+    {
+      "nameHe": "משען",
+      "nameEn": "Mashen",
+      "osmId": 278473948
+    },
+    {
+      "nameHe": "משכיות",
+      "nameEn": "Maskiot",
+      "osmId": 750732970
+    },
+    {
+      "nameHe": "מסלול",
+      "nameEn": "Maslul",
+      "osmId": 275589919
+    },
+    {
+      "nameHe": "מסד",
+      "nameEn": "Massad",
+      "osmId": 278478098
+    },
+    {
+      "nameHe": "מסדה",
+      "nameEn": "Massada",
+      "osmId": 278473078
+    },
+    {
+      "nameHe": "משואה",
+      "nameEn": "Masua",
+      "osmId": 635065714
+    },
+    {
+      "nameHe": "משואות יצחק",
+      "nameEn": "Masuot Yitzhak",
+      "osmId": 278473905
+    },
+    {
+      "nameHe": "מטע",
+      "nameEn": "Mata",
+      "osmId": 278474516
+    },
+    {
+      "nameHe": "מתן",
+      "nameEn": "Matan",
+      "osmId": 370399997
+    },
+    {
+      "nameHe": "מתת",
+      "nameEn": "Matat",
+      "osmId": 415538096
+    },
+    {
+      "nameHe": "מתתיהו",
+      "nameEn": "Matityahu",
+      "osmId": 1362025966
+    },
+    {
+      "nameHe": "מבקיעים",
+      "nameEn": "Mavkiim",
+      "osmId": 278473375
+    },
+    {
+      "nameHe": "מזכרת בתיה",
+      "nameEn": "Mazkeret Batya",
+      "osmId": 267609808
+    },
+    {
+      "nameHe": "מצליח",
+      "nameEn": "Mazliah",
+      "osmId": 278474698
+    },
+    {
+      "nameHe": "מזור",
+      "nameEn": "Mazor",
+      "osmId": 278476963
+    },
+    {
+      "nameHe": "מזרעה",
+      "nameEn": "Mazra'a",
+      "osmId": 278477067
+    },
+    {
+      "nameHe": "מצובה",
+      "nameEn": "Matsuva",
+      "osmId": 278475152
+    },
+    {
+      "nameHe": "מי עמי",
+      "nameEn": "Mei Ami",
+      "osmId": 278478122
+    },
+    {
+      "nameHe": "מעונה",
+      "nameEn": "Meona",
+      "osmId": 278476419
+    },
+    {
+      "nameHe": "מפלסים",
+      "nameEn": "Mefallesim",
+      "osmId": 278473537
+    },
+    {
+      "nameHe": "מגדים",
+      "nameEn": "Megadim",
+      "osmId": 278474401
+    },
+    {
+      "nameHe": "מגידו",
+      "nameEn": "Megiddo",
+      "osmId": 5941459532
+    },
+    {
+      "nameHe": "מחולה",
+      "nameEn": "Mehola",
+      "osmId": 354960428
+    },
+    {
+      "nameHe": "מייסר",
+      "nameEn": "Meisar",
+      "osmId": 1248813273
+    },
+    {
+      "nameHe": "מכורה",
+      "nameEn": "Mehora",
+      "osmId": 750637001
+    },
+    {
+      "nameHe": "מלאה",
+      "nameEn": "Mle'a",
+      "osmId": 278476089
+    },
+    {
+      "nameHe": "מלילות",
+      "nameEn": "Melilot",
+      "osmId": 275547483
+    },
+    {
+      "nameHe": "מנחמיה",
+      "nameEn": "Menahamiya",
+      "osmId": 275547480
+    },
+    {
+      "nameHe": "מנרה",
+      "nameEn": "Manara",
+      "osmId": 278474109
+    },
+    {
+      "nameHe": "מנוחה",
+      "nameEn": "Menuha",
+      "osmId": 278470723
+    },
+    {
+      "nameHe": "מירב",
+      "nameEn": "Meirav",
+      "osmId": 413529027
+    },
+    {
+      "nameHe": "מרחב עם",
+      "nameEn": "Merhav Am",
+      "osmId": 666283754
+    },
+    {
+      "nameHe": "מרכז שפירא",
+      "nameEn": "Merkaz Shapira",
+      "osmId": 278473683
+    },
+    {
+      "nameHe": "מרום גולן",
+      "nameEn": "Merom Golan",
+      "osmId": 300163928
+    },
+    {
+      "nameHe": "מירון",
+      "nameEn": "Meron",
+      "osmId": 275295949
+    },
+    {
+      "nameHe": "מישר",
+      "nameEn": "Meishar",
+      "osmId": 275295951
+    },
+    {
+      "nameHe": "משהד",
+      "nameEn": "Mashhad",
+      "osmId": 278473121
+    },
+    {
+      "nameHe": "מסילת ציון",
+      "nameEn": "Messilat Zion",
+      "osmId": 275295953
+    },
+    {
+      "nameHe": "מסילות",
+      "nameEn": "Mesilot",
+      "osmId": 275295944
+    },
+    {
+      "nameHe": "מיתר",
+      "nameEn": "Meitar",
+      "osmId": 536507510
+    },
+    {
+      "nameHe": "מיטב",
+      "nameEn": "Meitav",
+      "osmId": 275295942
+    },
+    {
+      "nameHe": "מטולה",
+      "nameEn": "Metula",
+      "osmId": 3058579969
+    },
+    {
+      "nameHe": "מבשרת ציון",
+      "nameEn": "Mevaseret Tsiyon",
+      "osmId": 632206546
+    },
+    {
+      "nameHe": "מבוא ביתר",
+      "nameEn": "Mevo Betar",
+      "osmId": 278476238
+    },
+    {
+      "nameHe": "מבוא דותן",
+      "nameEn": "Mevo Dotan",
+      "osmId": 768052658
+    },
+    {
+      "nameHe": "מבוא חמה",
+      "nameEn": "Mevo Hama",
+      "osmId": 289309596
+    },
+    {
+      "nameHe": "מבוא חורון",
+      "nameEn": "Mevo Horon",
+      "osmId": 604394644
+    },
+    {
+      "nameHe": "מבוא מודיעים",
+      "nameEn": "Mevo Modiim",
+      "osmId": 278474384
+    },
+    {
+      "nameHe": "מבואות יריחו",
+      "nameEn": "Mevo'ot Yeriho",
+      "osmId": 750750117
+    },
+    {
+      "nameHe": "מיצר",
+      "nameEn": "Meitsar",
+      "osmId": 300161573
+    },
+    {
+      "nameHe": "מצר",
+      "nameEn": "Metzer",
+      "osmId": 275585097
+    },
+    {
+      "nameHe": "מעיליא",
+      "nameEn": "Miilya",
+      "osmId": 278473510
+    },
+    {
+      "nameHe": "מדרך עוז",
+      "nameEn": "Midrach Oz",
+      "osmId": 278475336
+    },
+    {
+      "nameHe": "מדרשת בן גוריון",
+      "nameEn": "Midreshet Ben-Gurion",
+      "osmId": 7446977302
+    },
+    {
+      "nameHe": "מגדל",
+      "nameEn": "Migdal",
+      "osmId": 278478737
+    },
+    {
+      "nameHe": "מגדל העמק",
+      "nameEn": "Migdal HaEmeq",
+      "osmId": 278473526
+    },
+    {
+      "nameHe": "מגדל עוז",
+      "nameEn": "Migdal Oz",
+      "osmId": 431636495
+    },
+    {
+      "nameHe": "מגדלים",
+      "nameEn": "Migdalim",
+      "osmId": 768053122
+    },
+    {
+      "nameHe": "מגרון",
+      "nameEn": "Migron",
+      "osmId": 1912942578
+    },
+    {
+      "nameHe": "מכמנים",
+      "nameEn": "Michmannim",
+      "osmId": 278478278
+    },
+    {
+      "nameHe": "מכמורת",
+      "nameEn": "Michmoret",
+      "osmId": 278477004
+    },
+    {
+      "nameHe": "משגב עם",
+      "nameEn": "Misgav Am",
+      "osmId": 275589917
+    },
+    {
+      "nameHe": "משגב דב",
+      "nameEn": "Misgav Dov",
+      "osmId": 278473047
+    },
+    {
+      "nameHe": "משמר איילון",
+      "nameEn": "Mishmar Ayyalon",
+      "osmId": 278470136
+    },
+    {
+      "nameHe": "משמר דוד",
+      "nameEn": "Mishmar David",
+      "osmId": 278476979
+    },
+    {
+      "nameHe": "משמר העמק",
+      "nameEn": "Mishmar HaEmek",
+      "osmId": 278475875
+    },
+    {
+      "nameHe": "משמר הנגב",
+      "nameEn": "Mishmar HaNegev",
+      "osmId": 278477188
+    },
+    {
+      "nameHe": "משמר השרון",
+      "nameEn": "Mishmar HaSharon",
+      "osmId": 278370164
+    },
+    {
+      "nameHe": "משמר השבעה",
+      "nameEn": "Mishmar HaShiv'a",
+      "osmId": 11581883632
+    },
+    {
+      "nameHe": "משמר הירדן",
+      "nameEn": "Mishmar HaYarden",
+      "osmId": 278478379
+    },
+    {
+      "nameHe": "משמר יהודה",
+      "nameEn": "Mishmar Yehuda",
+      "osmId": 13708399406
+    },
+    {
+      "nameHe": "משמרות",
+      "nameEn": "Mishmarot",
+      "osmId": 274607839
+    },
+    {
+      "nameHe": "משמרת",
+      "nameEn": "Mishmeret",
+      "osmId": 268703640
+    },
+    {
+      "nameHe": "מצפה אילן",
+      "nameEn": "Mitzpe Ilan",
+      "osmId": 739370332
+    },
+    {
+      "nameHe": "מבטחים",
+      "nameEn": "Mivtahim",
+      "osmId": 274607819
+    },
+    {
+      "nameHe": "מצפה",
+      "nameEn": "Mizpa",
+      "osmId": 278477267
+    },
+    {
+      "nameHe": "מצפה אביב",
+      "nameEn": "Mitzpe Aviv",
+      "osmId": 667021140
+    },
+    {
+      "nameHe": "מצפה נטופה",
+      "nameEn": "Mitzpe Netofa",
+      "osmId": 840176497
+    },
+    {
+      "nameHe": "מצפה רמון",
+      "nameEn": "Mitspe Ramon",
+      "osmId": 278478389
+    },
+    {
+      "nameHe": "מצפה שלם",
+      "nameEn": "Mitspe Shalem",
+      "osmId": 518520124
+    },
+    {
+      "nameHe": "מצפה יריחו",
+      "nameEn": "Mitspe Yeriho",
+      "osmId": 432337895
+    },
+    {
+      "nameHe": "מזרע",
+      "nameEn": "Mizra",
+      "osmId": 278477089
+    },
+    {
+      "nameHe": "מודיעין עילית",
+      "nameEn": "Modi'in Illit",
+      "osmId": 432287759
+    },
+    {
+      "nameHe": "מודיעין-מכבים-רעות",
+      "nameEn": "Modiin-Maccabim-Reut",
+      "osmId": 246843698
+    },
+    {
+      "nameHe": "מולדת",
+      "nameEn": "Moledet",
+      "osmId": 12811183219
+    },
+    {
+      "nameHe": "מורן",
+      "nameEn": "Moran",
+      "osmId": 278471466
+    },
+    {
+      "nameHe": "מורשת",
+      "nameEn": "Moreshet",
+      "osmId": 1060079697
+    },
+    {
+      "nameHe": "מוצא עילית",
+      "nameEn": "Motza Illit",
+      "osmId": 278476410
+    },
+    {
+      "nameHe": "מגאר",
+      "nameEn": "Maghar",
+      "osmId": 278471174
+    },
+    {
+      "nameHe": "נעלה",
+      "nameEn": "Na'ale",
+      "osmId": 432269863
+    },
+    {
+      "nameHe": "נען",
+      "nameEn": "Naan",
+      "osmId": 275232536
+    },
+    {
+      "nameHe": "נערן",
+      "nameEn": "Naaran",
+      "osmId": 635058496
+    },
+    {
+      "nameHe": "נעמה",
+      "nameEn": "Na'ama",
+      "osmId": 432340579
+    },
+    {
+      "nameHe": "אשבל",
+      "nameEn": "Eshbal",
+      "osmId": 479349409
+    },
+    {
+      "nameHe": "חמדת",
+      "nameEn": "Hemdat",
+      "osmId": 750728467
+    },
+    {
+      "nameHe": "נחל עוז",
+      "nameEn": "Nahal Oz",
+      "osmId": 278476070
+    },
+    {
+      "nameHe": "שיטים",
+      "nameEn": "Shittim",
+      "osmId": 278474413
+    },
+    {
+      "nameHe": "נחלה",
+      "nameEn": "Nahala",
+      "osmId": 278478828
+    },
+    {
+      "nameHe": "נהלל",
+      "nameEn": "Nahalal",
+      "osmId": 278478010
+    },
+    {
+      "nameHe": "נחליאל",
+      "nameEn": "Nahliel",
+      "osmId": 432290066
+    },
+    {
+      "nameHe": "נחם",
+      "nameEn": "Naham",
+      "osmId": 278473288
+    },
+    {
+      "nameHe": "נהריה",
+      "nameEn": "Nahariyya",
+      "osmId": 140377675
+    },
+    {
+      "nameHe": "נחף",
+      "nameEn": "Nahf",
+      "osmId": 278478505
+    },
+    {
+      "nameHe": "נחשולים",
+      "nameEn": "Nahsholim",
+      "osmId": 246264590
+    },
+    {
+      "nameHe": "נחשון",
+      "nameEn": "Nahshon",
+      "osmId": 278476992
+    },
+    {
+      "nameHe": "נחשונים",
+      "nameEn": "Nahshonim",
+      "osmId": 271920581
+    },
+    {
+      "nameHe": "נטף",
+      "nameEn": "Nataf",
+      "osmId": 597757951
+    },
+    {
+      "nameHe": "נטור",
+      "nameEn": "Natur",
+      "osmId": 300162020
+    },
+    {
+      "nameHe": "נווה",
+      "nameEn": "Navve",
+      "osmId": 1344853185
+    },
+    {
+      "nameHe": "נצרת",
+      "nameEn": "Nazareth",
+      "osmId": 278477461
+    },
+    {
+      "nameHe": "נאות גולן",
+      "nameEn": "Neot Golan",
+      "osmId": 1656011615
+    },
+    {
+      "nameHe": "נאות הכיכר",
+      "nameEn": "Neot HaKikar",
+      "osmId": 278474104
+    },
+    {
+      "nameHe": "נאות מרדכי",
+      "nameEn": "Neot Mordekhay",
+      "osmId": 278475683
+    },
+    {
+      "nameHe": "נעורים",
+      "nameEn": "Neurim",
+      "osmId": 3997124203
+    },
+    {
+      "nameHe": "נגבה",
+      "nameEn": "Negba",
+      "osmId": 278470492
+    },
+    {
+      "nameHe": "נגוהות",
+      "nameEn": "Negohot",
+      "osmId": 606050278
+    },
+    {
+      "nameHe": "נחלים",
+      "nameEn": "Nehalim",
+      "osmId": 246255486
+    },
+    {
+      "nameHe": "נהורה",
+      "nameEn": "Nehora",
+      "osmId": 278478516
+    },
+    {
+      "nameHe": "נחושה",
+      "nameEn": "Nehusha",
+      "osmId": 278477914
+    },
+    {
+      "nameHe": "ניין",
+      "nameEn": "Nein",
+      "osmId": 278476928
+    },
+    {
+      "nameHe": "נריה",
+      "nameEn": "Neria",
+      "osmId": 604595426
+    },
+    {
+      "nameHe": "נס עמים",
+      "nameEn": "Nes Ammim",
+      "osmId": 274607813
+    },
+    {
+      "nameHe": "נס הרים",
+      "nameEn": "Nes Harim",
+      "osmId": 274607804
+    },
+    {
+      "nameHe": "נס ציונה",
+      "nameEn": "Ness Ziona",
+      "osmId": 202433223
+    },
+    {
+      "nameHe": "נשר",
+      "nameEn": "Nesher",
+      "osmId": 275585093
+    },
+    {
+      "nameHe": "נטע",
+      "nameEn": "Neta",
+      "osmId": 1344828157
+    },
+    {
+      "nameHe": "נטעים",
+      "nameEn": "Netaim",
+      "osmId": 274607830
+    },
+    {
+      "nameHe": "נתניה",
+      "nameEn": "Netanya",
+      "osmId": 1683129849
+    },
+    {
+      "nameHe": "נתיב העשרה",
+      "nameEn": "Netiv HaAsara",
+      "osmId": 631419468
+    },
+    {
+      "nameHe": "נתיב הגדוד",
+      "nameEn": "Netiv HaGdud",
+      "osmId": 635058926
+    },
+    {
+      "nameHe": "נתיב השיירה",
+      "nameEn": "Netiv HaShayyara",
+      "osmId": 278477715
+    },
+    {
+      "nameHe": "נתיבות",
+      "nameEn": "Netivot",
+      "osmId": 278478336
+    },
+    {
+      "nameHe": "נטועה",
+      "nameEn": "Netua",
+      "osmId": 429882155
+    },
+    {
+      "nameHe": "נבטים",
+      "nameEn": "Nevatim",
+      "osmId": 275589911
+    },
+    {
+      "nameHe": "נווה דניאל",
+      "nameEn": "Neve Daniel",
+      "osmId": 250742587
+    },
+    {
+      "nameHe": "נווה איתן",
+      "nameEn": "Neve Eitan",
+      "osmId": 278477872
+    },
+    {
+      "nameHe": "נווה חריף",
+      "nameEn": "Neve Harif",
+      "osmId": 278475998
+    },
+    {
+      "nameHe": "נווה אילן",
+      "nameEn": "Neve 'Ilan",
+      "osmId": 429854878
+    },
+    {
+      "nameHe": "נווה מיכאל",
+      "nameEn": "Neve Michael",
+      "osmId": 278475805
+    },
+    {
+      "nameHe": "נווה מבטח",
+      "nameEn": "Neve Mivtah",
+      "osmId": 278473254
+    },
+    {
+      "nameHe": "נווה שלום",
+      "nameEn": "Neve Shalom",
+      "osmId": 3824810211
+    },
+    {
+      "nameHe": "נווה אור",
+      "nameEn": "Neve Ur",
+      "osmId": 278477891
+    },
+    {
+      "nameHe": "נווה ים",
+      "nameEn": "Neve Yam",
+      "osmId": 246264545
+    },
+    {
+      "nameHe": "נווה ירק",
+      "nameEn": "Neve Yaraq",
+      "osmId": 278476003
+    },
+    {
+      "nameHe": "נווה זיו",
+      "nameEn": "Neve Ziv",
+      "osmId": 349907206
+    },
+    {
+      "nameHe": "נווה זוהר",
+      "nameEn": "Neve Zohar",
+      "osmId": 278477627
+    },
+    {
+      "nameHe": "נצר חזני",
+      "nameEn": "Netzer Hazani",
+      "osmId": 1317216364
+    },
+    {
+      "nameHe": "נצר סרני",
+      "nameEn": "Netzer Sereni",
+      "osmId": 945299853
+    },
+    {
+      "nameHe": "נמרוד",
+      "nameEn": "Nimrod",
+      "osmId": 1652294180
+    },
+    {
+      "nameHe": "ניר עם",
+      "nameEn": "Nir Am",
+      "osmId": 278476380
+    },
+    {
+      "nameHe": "ניר עקיבא",
+      "nameEn": "Nir Aqiva",
+      "osmId": 278477303
+    },
+    {
+      "nameHe": "ניר בנים",
+      "nameEn": "Nir Banim",
+      "osmId": 278477959
+    },
+    {
+      "nameHe": "ניר אליהו",
+      "nameEn": "Nir Eliyahu",
+      "osmId": 278474220
+    },
+    {
+      "nameHe": "ניר עציון",
+      "nameEn": "Nir Etzion",
+      "osmId": 278478537
+    },
+    {
+      "nameHe": "ניר גלים",
+      "nameEn": "Nir Gallim",
+      "osmId": 278476844
+    },
+    {
+      "nameHe": "ניר משה",
+      "nameEn": "Nir Moshe",
+      "osmId": 278478506
+    },
+    {
+      "nameHe": "ניר עוז",
+      "nameEn": "Nir Oz",
+      "osmId": 278470720
+    },
+    {
+      "nameHe": "ניר יפה",
+      "nameEn": "Nir Yafeh",
+      "osmId": 278470122
+    },
+    {
+      "nameHe": "ניר ישראל",
+      "nameEn": "Nir Yisrael",
+      "osmId": 278477064
+    },
+    {
+      "nameHe": "ניר יצחק",
+      "nameEn": "Nir Yizhak",
+      "osmId": 278475769
+    },
+    {
+      "nameHe": "ניר צבי",
+      "nameEn": "Nir Tzvi",
+      "osmId": 278478430
+    },
+    {
+      "nameHe": "נירים",
+      "nameEn": "Nirim",
+      "osmId": 278477983
+    },
+    {
+      "nameHe": "נירית",
+      "nameEn": "Nirit",
+      "osmId": 370400000
+    },
+    {
+      "nameHe": "ניצן",
+      "nameEn": "Nitzan",
+      "osmId": 278478451
+    },
+    {
+      "nameHe": "ניצן ב'",
+      "nameEn": "Nitzan Bet",
+      "osmId": 1375201367
+    },
+    {
+      "nameHe": "ניצני עוז",
+      "nameEn": "Nitzaney Oz",
+      "osmId": 278371570
+    },
+    {
+      "nameHe": "ניצני סיני",
+      "nameEn": "Nitzanei Sinai",
+      "osmId": 278474507
+    },
+    {
+      "nameHe": "ניצנים",
+      "nameEn": "Nitsanim",
+      "osmId": 278477600
+    },
+    {
+      "nameHe": "נועם",
+      "nameEn": "Noam",
+      "osmId": 278469795
+    },
+    {
+      "nameHe": "נוף איילון",
+      "nameEn": "Nof Ayalon",
+      "osmId": 829832975
+    },
+    {
+      "nameHe": "נוף הגליל",
+      "nameEn": "Nof HaGalil",
+      "osmId": 214022033
+    },
+    {
+      "nameHe": "נופי פרת",
+      "nameEn": "Nofe Prat",
+      "osmId": 604450468
+    },
+    {
+      "nameHe": "נופך",
+      "nameEn": "Nofekh",
+      "osmId": 278477482
+    },
+    {
+      "nameHe": "נופים",
+      "nameEn": "Nofim",
+      "osmId": 1699404932
+    },
+    {
+      "nameHe": "נופית",
+      "nameEn": "Nofit",
+      "osmId": 527446771
+    },
+    {
+      "nameHe": "נוגה",
+      "nameEn": "Noga",
+      "osmId": 278478702
+    },
+    {
+      "nameHe": "נוקדים",
+      "nameEn": "Nokdim",
+      "osmId": 703066118
+    },
+    {
+      "nameHe": "נורדיה",
+      "nameEn": "Nordia",
+      "osmId": 278476371
+    },
+    {
+      "nameHe": "נוב",
+      "nameEn": "Nov",
+      "osmId": 1652312952
+    },
+    {
+      "nameHe": "נורית",
+      "nameEn": "Nurit",
+      "osmId": 278477851
+    },
+    {
+      "nameHe": "אודם",
+      "nameEn": "Odem",
+      "osmId": 1657258955
+    },
+    {
+      "nameHe": "אופקים",
+      "nameEn": "Ofakim",
+      "osmId": 278474639
+    },
+    {
+      "nameHe": "עופר",
+      "nameEn": "Ofer",
+      "osmId": 278477516
+    },
+    {
+      "nameHe": "אוהד",
+      "nameEn": "Ohad",
+      "osmId": 603908651
+    },
+    {
+      "nameHe": "עולש",
+      "nameEn": "Olesh",
+      "osmId": 278473382
+    },
+    {
+      "nameHe": "אומן",
+      "nameEn": "Merkaz Omen",
+      "osmId": 278477221
+    },
+    {
+      "nameHe": "עומר",
+      "nameEn": "Omer",
+      "osmId": 278477903
+    },
+    {
+      "nameHe": "אומץ",
+      "nameEn": "Ometz",
+      "osmId": 6579919006
+    },
+    {
+      "nameHe": "אור עקיבא",
+      "nameEn": "Or Akiva",
+      "osmId": 246264595
+    },
+    {
+      "nameHe": "אור הגנוז",
+      "nameEn": "Or Haganuz",
+      "osmId": 350315169
+    },
+    {
+      "nameHe": "אור הנר",
+      "nameEn": "Or HaNer",
+      "osmId": 278478167
+    },
+    {
+      "nameHe": "אור יהודה",
+      "nameEn": "Or Yehuda",
+      "osmId": 196332841
+    },
+    {
+      "nameHe": "אורה",
+      "nameEn": "Ora",
+      "osmId": 278474357
+    },
+    {
+      "nameHe": "אורנים",
+      "nameEn": "Oranim",
+      "osmId": 278476457
+    },
+    {
+      "nameHe": "אורנית",
+      "nameEn": "Oranit",
+      "osmId": 699996912
+    },
+    {
+      "nameHe": "אורות",
+      "nameEn": "Orot",
+      "osmId": 278478045
+    },
+    {
+      "nameHe": "אורטל",
+      "nameEn": "Ortal",
+      "osmId": 300165824
+    },
+    {
+      "nameHe": "אובנת",
+      "nameEn": "Ovnat",
+      "osmId": 606061340
+    },
+    {
+      "nameHe": "עוצם",
+      "nameEn": "Otzem",
+      "osmId": 278475763
+    },
+    {
+      "nameHe": "פלמחים",
+      "nameEn": "Palmahim",
+      "osmId": 278475630
+    },
+    {
+      "nameHe": "פארן",
+      "nameEn": "Paran",
+      "osmId": 278476839
+    },
+    {
+      "nameHe": "פרדס חנה-כרכור",
+      "nameEn": "Pardes Hana-Karkur",
+      "osmId": 267616938
+    },
+    {
+      "nameHe": "פרדסיה",
+      "nameEn": "Pardesiya",
+      "osmId": 278476520
+    },
+    {
+      "nameHe": "פרוד",
+      "nameEn": "Parod",
+      "osmId": 278477816
+    },
+    {
+      "nameHe": "פטיש",
+      "nameEn": "Patish",
+      "osmId": 278473882
+    },
+    {
+      "nameHe": "פדיה",
+      "nameEn": "Pedaya",
+      "osmId": 278472979
+    },
+    {
+      "nameHe": "פדואל",
+      "nameEn": "Peduel",
+      "osmId": 622296704
+    },
+    {
+      "nameHe": "פדויים",
+      "nameEn": "Pduyim",
+      "osmId": 278470002
+    },
+    {
+      "nameHe": "פלך",
+      "nameEn": "Pelekh",
+      "osmId": 476150365
+    },
+    {
+      "nameHe": "פרזון",
+      "nameEn": "Prazon",
+      "osmId": 278477481
+    },
+    {
+      "nameHe": "פרי גן",
+      "nameEn": "Pri Gan",
+      "osmId": 340065176
+    },
+    {
+      "nameHe": "פסגות",
+      "nameEn": "Psagot",
+      "osmId": 432286746
+    },
+    {
+      "nameHe": "פתח תקווה",
+      "nameEn": "Petah Tikva",
+      "osmId": 1683305965
+    },
+    {
+      "nameHe": "פתחיה",
+      "nameEn": "Petahia",
+      "osmId": 278473040
+    },
+    {
+      "nameHe": "פצאל",
+      "nameEn": "Petza'el",
+      "osmId": 354963171
+    },
+    {
+      "nameHe": "פורת",
+      "nameEn": "Porat",
+      "osmId": 278474177
+    },
+    {
+      "nameHe": "פוריה עילית",
+      "nameEn": "Poria Illit",
+      "osmId": 278477215
+    },
+    {
+      "nameHe": "פוריה - נווה עובד",
+      "nameEn": "Poria – Neve Oved",
+      "osmId": 278476829
+    },
+    {
+      "nameHe": "קדרים",
+      "nameEn": "Kadarim",
+      "osmId": 278470164
+    },
+    {
+      "nameHe": "קלנסווה",
+      "nameEn": "Kalanswa",
+      "osmId": 278371482
+    },
+    {
+      "nameHe": "קליה",
+      "nameEn": "Kalya",
+      "osmId": 431637088
+    },
+    {
+      "nameHe": "קרני שומרון",
+      "nameEn": "Karnei Shomron",
+      "osmId": 768030451
+    },
+    {
+      "nameHe": "קציר",
+      "nameEn": "Katzir",
+      "osmId": 661441525
+    },
+    {
+      "nameHe": "קצרין",
+      "nameEn": "Katzrin",
+      "osmId": 1654111437
+    },
+    {
+      "nameHe": "קדמה",
+      "nameEn": "Kedma",
+      "osmId": 278475612
+    },
+    {
+      "nameHe": "קדומים",
+      "nameEn": "Kdumim",
+      "osmId": 768024862
+    },
+    {
+      "nameHe": "קלחים",
+      "nameEn": "Klachim",
+      "osmId": 278475578
+    },
+    {
+      "nameHe": "קיסריה",
+      "nameEn": "Caesarea",
+      "osmId": 60512868
+    },
+    {
+      "nameHe": "קשת",
+      "nameEn": "Keshet",
+      "osmId": 495939594
+    },
+    {
+      "nameHe": "קטורה",
+      "nameEn": "Ketura",
+      "osmId": 428001914
+    },
+    {
+      "nameHe": "קבוצת יבנה",
+      "nameEn": "Qevuzat Yavne",
+      "osmId": 275295946
+    },
+    {
+      "nameHe": "קדמת צבי",
+      "nameEn": "Kidmat Tzvi",
+      "osmId": 1654111436
+    },
+    {
+      "nameHe": "קדרון",
+      "nameEn": "Kidron",
+      "osmId": 278473386
+    },
+    {
+      "nameHe": "קרית ארבע",
+      "nameEn": "Kiryat Arba",
+      "osmId": 768027338
+    },
+    {
+      "nameHe": "קרית אתא",
+      "nameEn": "Qiryat Ata",
+      "osmId": 246849113
+    },
+    {
+      "nameHe": "קרית עקרון",
+      "nameEn": "Kiryat Ekron",
+      "osmId": 275283315
+    },
+    {
+      "nameHe": "קרית מלאכי",
+      "nameEn": "Kiryat Malachi",
+      "osmId": 275547478
+    },
+    {
+      "nameHe": "קרית שמונה",
+      "nameEn": "Kiryat Shmona",
+      "osmId": 278475691
+    },
+    {
+      "nameHe": "קרית יערים",
+      "nameEn": "Kiryat Yearim",
+      "osmId": 222030051
+    },
+    {
+      "nameHe": "קוממיות",
+      "nameEn": "Komemiyut",
+      "osmId": 278473758
+    },
+    {
+      "nameHe": "קורנית",
+      "nameEn": "Koranit",
+      "osmId": 278477451
+    },
+    {
+      "nameHe": "רעננה",
+      "nameEn": "Raanana",
+      "osmId": 348385591
+    },
+    {
+      "nameHe": "רהט",
+      "nameEn": "Rahat",
+      "osmId": 280115936
+    },
+    {
+      "nameHe": "רמת דוד",
+      "nameEn": "Ramat David",
+      "osmId": 278478658
+    },
+    {
+      "nameHe": "רמת גן",
+      "nameEn": "Ramat Gan",
+      "osmId": 1697981331
+    },
+    {
+      "nameHe": "רמת הכובש",
+      "nameEn": "Ramat HaKovesh",
+      "osmId": 278477244
+    },
+    {
+      "nameHe": "רמת השרון",
+      "nameEn": "Ramat HaSharon",
+      "osmId": 278478765
+    },
+    {
+      "nameHe": "רמת השופט",
+      "nameEn": "Ramat HaShofet",
+      "osmId": 278473007
+    },
+    {
+      "nameHe": "רמת מגשימים",
+      "nameEn": "Ramat Magshimim",
+      "osmId": 1652312954
+    },
+    {
+      "nameHe": "רמת רחל",
+      "nameEn": "Ramat Rahel",
+      "osmId": 278472877
+    },
+    {
+      "nameHe": "רמת רזיאל",
+      "nameEn": "Ramat Razi'el",
+      "osmId": 1643320145
+    },
+    {
+      "nameHe": "רמת ישי",
+      "nameEn": "Ramat Yishai",
+      "osmId": 278470497
+    },
+    {
+      "nameHe": "רמת יוחנן",
+      "nameEn": "Ramat Yahanan",
+      "osmId": 278473310
+    },
+    {
+      "nameHe": "רמת צבי",
+      "nameEn": "Ramat Zevi",
+      "osmId": 278475709
+    },
+    {
+      "nameHe": "ראמה",
+      "nameEn": "Rama",
+      "osmId": 278475159
+    },
+    {
+      "nameHe": "רמלה",
+      "nameEn": "Ramla",
+      "osmId": 278476781
+    },
+    {
+      "nameHe": "רמות",
+      "nameEn": "Ramot",
+      "osmId": 1652312953
+    },
+    {
+      "nameHe": "רמות השבים",
+      "nameEn": "Ramot HaShavim",
+      "osmId": 274596904
+    },
+    {
+      "nameHe": "רמות מאיר",
+      "nameEn": "Ramot Meir",
+      "osmId": 274596931
+    },
+    {
+      "nameHe": "רמות מנשה",
+      "nameEn": "Ramot Menashe",
+      "osmId": 278474873
+    },
+    {
+      "nameHe": "רמות נפתלי",
+      "nameEn": "Ramot Naftali",
+      "osmId": 278469898
+    },
+    {
+      "nameHe": "רנן",
+      "nameEn": "Ranen",
+      "osmId": 278478214
+    },
+    {
+      "nameHe": "רקפת",
+      "nameEn": "Rakefet",
+      "osmId": 278477001
+    },
+    {
+      "nameHe": "ראס אל-עין",
+      "nameEn": "Ras al-Ein",
+      "osmId": 1075774341
+    },
+    {
+      "nameHe": "ראס עלי",
+      "nameEn": "Ras Ali",
+      "osmId": 1100530828
+    },
+    {
+      "nameHe": "רביד",
+      "nameEn": "Ravid",
+      "osmId": 496127466
+    },
+    {
+      "nameHe": "רעים",
+      "nameEn": "Reim",
+      "osmId": 278477512
+    },
+    {
+      "nameHe": "רגבים",
+      "nameEn": "Regavim",
+      "osmId": 278476353
+    },
+    {
+      "nameHe": "רגבה",
+      "nameEn": "Regba",
+      "osmId": 278472738
+    },
+    {
+      "nameHe": "ריחן",
+      "nameEn": "Reihan",
+      "osmId": 661446357
+    },
+    {
+      "nameHe": "רחלים",
+      "nameEn": "Rechelim",
+      "osmId": 768060252
+    },
+    {
+      "nameHe": "רחוב",
+      "nameEn": "Rehov",
+      "osmId": 278478175
+    },
+    {
+      "nameHe": "רחובות",
+      "nameEn": "Rehovot",
+      "osmId": 278477509
+    },
+    {
+      "nameHe": "ריינה",
+      "nameEn": "Reineh",
+      "osmId": 278473054
+    },
+    {
+      "nameHe": "רכסים",
+      "nameEn": "Rekhasim",
+      "osmId": 278469703
+    },
+    {
+      "nameHe": "רשפים",
+      "nameEn": "Reshafim",
+      "osmId": 278476962
+    },
+    {
+      "nameHe": "רתמים",
+      "nameEn": "Rettamim",
+      "osmId": 1075631885
+    },
+    {
+      "nameHe": "רבדים",
+      "nameEn": "Revadim",
+      "osmId": 278473536
+    },
+    {
+      "nameHe": "רבבה",
+      "nameEn": "Revava",
+      "osmId": 2168971361
+    },
+    {
+      "nameHe": "רביבים",
+      "nameEn": "Revivim",
+      "osmId": 4767689650
+    },
+    {
+      "nameHe": "רווחה",
+      "nameEn": "Revaha",
+      "osmId": 278475571
+    },
+    {
+      "nameHe": "רוויה",
+      "nameEn": "Revaya",
+      "osmId": 278473918
+    },
+    {
+      "nameHe": "רימונים",
+      "nameEn": "Rimonim",
+      "osmId": 432288686
+    },
+    {
+      "nameHe": "רינתיה",
+      "nameEn": "Rinatya",
+      "osmId": 278473913
+    },
+    {
+      "nameHe": "ראשון לציון",
+      "nameEn": "Rishon LeZion",
+      "osmId": 196353200
+    },
+    {
+      "nameHe": "רשפון",
+      "nameEn": "Rishpon",
+      "osmId": 5645750066
+    },
+    {
+      "nameHe": "רועי",
+      "nameEn": "Roi",
+      "osmId": 750728310
+    },
+    {
+      "nameHe": "ראש העין",
+      "nameEn": "Rosh HaAyin",
+      "osmId": 246255482
+    },
+    {
+      "nameHe": "ראש פינה",
+      "nameEn": "Rosh Pina",
+      "osmId": 275957491
+    },
+    {
+      "nameHe": "ראש צורים",
+      "nameEn": "Rosh Tzurim",
+      "osmId": 528566051
+    },
+    {
+      "nameHe": "רותם",
+      "nameEn": "Rotem",
+      "osmId": 750733775
+    },
+    {
+      "nameHe": "רוחמה",
+      "nameEn": "Ruhama",
+      "osmId": 278470613
+    },
+    {
+      "nameHe": "רומאנה",
+      "nameEn": "Rumana",
+      "osmId": 1027298330
+    },
+    {
+      "nameHe": "סעד",
+      "nameEn": "Saad",
+      "osmId": 278477056
+    },
+    {
+      "nameHe": "סער",
+      "nameEn": "Saar",
+      "osmId": 278473976
+    },
+    {
+      "nameHe": "שא-נור",
+      "nameEn": "Sa-Nur",
+      "osmId": 13720177736
+    },
+    {
+      "nameHe": "סאג'ור",
+      "nameEn": "Sajur",
+      "osmId": 278474079
+    },
+    {
+      "nameHe": "סלעית",
+      "nameEn": "Salit",
+      "osmId": 392249024
+    },
+    {
+      "nameHe": "סלמה",
+      "nameEn": "Sallama",
+      "osmId": 278476873
+    },
+    {
+      "nameHe": "סמר",
+      "nameEn": "Samar",
+      "osmId": 429882226
+    },
+    {
+      "nameHe": "ספיר",
+      "nameEn": "Sapir",
+      "osmId": 278476801
+    },
+    {
+      "nameHe": "שריד",
+      "nameEn": "Sarid",
+      "osmId": 278476412
+    },
+    {
+      "nameHe": "סאסא",
+      "nameEn": "Sasa",
+      "osmId": 278473081
+    },
+    {
+      "nameHe": "סביון",
+      "nameEn": "Savyon",
+      "osmId": 8281800632
+    },
+    {
+      "nameHe": "שדי אברהם",
+      "nameEn": "Sdei Avraham",
+      "osmId": 340065381
+    },
+    {
+      "nameHe": "שדה בוקר",
+      "nameEn": "Sde Boker",
+      "osmId": 278469889
+    },
+    {
+      "nameHe": "שדה דוד",
+      "nameEn": "Sde David",
+      "osmId": 278472608
+    },
+    {
+      "nameHe": "שדה אליעזר",
+      "nameEn": "Sde Eliezer",
+      "osmId": 278469683
+    },
+    {
+      "nameHe": "שדה אליהו",
+      "nameEn": "Sde Eliyahu",
+      "osmId": 278472891
+    },
+    {
+      "nameHe": "שדי חמד",
+      "nameEn": "Seday Hemed",
+      "osmId": 278477546
+    },
+    {
+      "nameHe": "שדה אילן",
+      "nameEn": "Sde Ilan",
+      "osmId": 4035316294
+    },
+    {
+      "nameHe": "שדה משה",
+      "nameEn": "Sde Moshe",
+      "osmId": 278470495
+    },
+    {
+      "nameHe": "שדה נחום",
+      "nameEn": "Sde Nahum",
+      "osmId": 9764603751
+    },
+    {
+      "nameHe": "שדה נחמיה",
+      "nameEn": "Sede Nehemia",
+      "osmId": 278478005
+    },
+    {
+      "nameHe": "שדה ניצן",
+      "nameEn": "Sde Nitzan",
+      "osmId": 603910024
+    },
+    {
+      "nameHe": "שדי תרומות",
+      "nameEn": "Sdei Trumot",
+      "osmId": 278474186
+    },
+    {
+      "nameHe": "שדה עוזיהו",
+      "nameEn": "Sde Uziyahu",
+      "osmId": 278475677
+    },
+    {
+      "nameHe": "שדה ורבורג",
+      "nameEn": "Sde Warburg",
+      "osmId": 278478053
+    },
+    {
+      "nameHe": "שדה יעקב",
+      "nameEn": "Sde Yaakov",
+      "osmId": 278478667
+    },
+    {
+      "nameHe": "שדה יצחק",
+      "nameEn": "Sde Itzchak",
+      "osmId": 278372134
+    },
+    {
+      "nameHe": "שדה יואב",
+      "nameEn": "Sde Yoav",
+      "osmId": 278477323
+    },
+    {
+      "nameHe": "שדה צבי",
+      "nameEn": "Sde Zvi",
+      "osmId": 278474407
+    },
+    {
+      "nameHe": "שדרות",
+      "nameEn": "Sderot",
+      "osmId": 278474577
+    },
+    {
+      "nameHe": "שדות מיכה",
+      "nameEn": "Sdot Micha",
+      "osmId": 278471091
+    },
+    {
+      "nameHe": "שדות ים",
+      "nameEn": "S'dot Yam",
+      "osmId": 195281667
+    },
+    {
+      "nameHe": "סגולה",
+      "nameEn": "Segula",
+      "osmId": 278476387
+    },
+    {
+      "nameHe": "שניר",
+      "nameEn": "Snir",
+      "osmId": 331347646
+    },
+    {
+      "nameHe": "שעב",
+      "nameEn": "Sha'ab",
+      "osmId": 278476404
+    },
+    {
+      "nameHe": "שעל",
+      "nameEn": "Shaal",
+      "osmId": 300165737
+    },
+    {
+      "nameHe": "שעלבים",
+      "nameEn": "Sha'alvim",
+      "osmId": 278474292
+    },
+    {
+      "nameHe": "שער אפרים",
+      "nameEn": "Shaar Efraim",
+      "osmId": 278476005
+    },
+    {
+      "nameHe": "שער העמקים",
+      "nameEn": "Shaar HaAmaqim",
+      "osmId": 278469743
+    },
+    {
+      "nameHe": "שער הגולן",
+      "nameEn": "Shaar HaGolan",
+      "osmId": 278477616
+    },
+    {
+      "nameHe": "שדמות דבורה",
+      "nameEn": "Shadmot Dvora",
+      "osmId": 278477047
+    },
+    {
+      "nameHe": "שדמות מחולה",
+      "nameEn": "Shedmot Mehola",
+      "osmId": 750734693
+    },
+    {
+      "nameHe": "שפיר",
+      "nameEn": "Shafir",
+      "osmId": 1110108543
+    },
+    {
+      "nameHe": "שחר",
+      "nameEn": "Shahar",
+      "osmId": 278478434
+    },
+    {
+      "nameHe": "שחרית",
+      "nameEn": "Shaharit",
+      "osmId": 11868939946
+    },
+    {
+      "nameHe": "שחרות",
+      "nameEn": "Shaharut",
+      "osmId": 429882264
+    },
+    {
+      "nameHe": "שלווה",
+      "nameEn": "Shalva",
+      "osmId": 274596901
+    },
+    {
+      "nameHe": "שמרת",
+      "nameEn": "Shomrat",
+      "osmId": 246850504
+    },
+    {
+      "nameHe": "שמיר",
+      "nameEn": "Shamir",
+      "osmId": 278475660
+    },
+    {
+      "nameHe": "שני",
+      "nameEn": "Shani",
+      "osmId": 1080455114
+    },
+    {
+      "nameHe": "שקד",
+      "nameEn": "Shaked",
+      "osmId": 661444950
+    },
+    {
+      "nameHe": "שרונה",
+      "nameEn": "Sharona",
+      "osmId": 278473804
+    },
+    {
+      "nameHe": "שרשרת",
+      "nameEn": "Sharsheret",
+      "osmId": 408515458
+    },
+    {
+      "nameHe": "שבי דרום",
+      "nameEn": "Shavey Darom",
+      "osmId": 4996911641
+    },
+    {
+      "nameHe": "שבי שומרון",
+      "nameEn": "Shaveh Shomron",
+      "osmId": 518750406
+    },
+    {
+      "nameHe": "שבי ציון",
+      "nameEn": "Shave Ziyyon",
+      "osmId": 278478246
+    },
+    {
+      "nameHe": "שאר ישוב",
+      "nameEn": "Shaar Yashuv",
+      "osmId": 278476381
+    },
+    {
+      "nameHe": "שדמה",
+      "nameEn": "Shdema",
+      "osmId": 278477316
+    },
+    {
+      "nameHe": "שפרעם",
+      "nameEn": "Shefaram",
+      "osmId": 246849053
+    },
+    {
+      "nameHe": "שפיים",
+      "nameEn": "Shfayim",
+      "osmId": 2138826969
+    },
+    {
+      "nameHe": "שפר",
+      "nameEn": "Shefer",
+      "osmId": 278475092
+    },
+    {
+      "nameHe": "שכניה",
+      "nameEn": "Shekhanya",
+      "osmId": 278474128
+    },
+    {
+      "nameHe": "שלומי",
+      "nameEn": "Shlomi",
+      "osmId": 349922181
+    },
+    {
+      "nameHe": "שלוחות",
+      "nameEn": "Shluhot",
+      "osmId": 278474393
+    },
+    {
+      "nameHe": "שקף",
+      "nameEn": "Shekef",
+      "osmId": 388328349
+    },
+    {
+      "nameHe": "שתולה",
+      "nameEn": "Shetula",
+      "osmId": 278469639
+    },
+    {
+      "nameHe": "שתולים",
+      "nameEn": "Shetulim",
+      "osmId": 278478026
+    },
+    {
+      "nameHe": "שיזף",
+      "nameEn": "Sheizaf",
+      "osmId": 1746673099
+    },
+    {
+      "nameHe": "שזור",
+      "nameEn": "Shezor",
+      "osmId": 278474981
+    },
+    {
+      "nameHe": "שיבולים",
+      "nameEn": "Shibolim",
+      "osmId": 603936329
+    },
+    {
+      "nameHe": "שבלי - אום אל-גנם",
+      "nameEn": "Umm al-Ghanam",
+      "osmId": 278477287
+    },
+    {
+      "nameHe": "שילת",
+      "nameEn": "Shilat",
+      "osmId": 337277140
+    },
+    {
+      "nameHe": "שילה",
+      "nameEn": "Shilo",
+      "osmId": 968623087
+    },
+    {
+      "nameHe": "שמעה",
+      "nameEn": "Shima",
+      "osmId": 1268383059
+    },
+    {
+      "nameHe": "שמשית",
+      "nameEn": "Shimshit",
+      "osmId": 486305013
+    },
+    {
+      "nameHe": "נאות סמדר",
+      "nameEn": "Neot Smadar",
+      "osmId": 278476861
+    },
+    {
+      "nameHe": "שלומית",
+      "nameEn": "Shlomit",
+      "osmId": 4859975154
+    },
+    {
+      "nameHe": "שואבה",
+      "nameEn": "Shoeva",
+      "osmId": 278473037
+    },
+    {
+      "nameHe": "שוהם",
+      "nameEn": "Shoham",
+      "osmId": 333111665
+    },
+    {
+      "nameHe": "שומרה",
+      "nameEn": "Shomera",
+      "osmId": 278477459
+    },
+    {
+      "nameHe": "שומריה",
+      "nameEn": "Shomriya",
+      "osmId": 353023797
+    },
+    {
+      "nameHe": "שוקדה",
+      "nameEn": "Shokeda",
+      "osmId": 278476960
+    },
+    {
+      "nameHe": "שורשים",
+      "nameEn": "Shorashim",
+      "osmId": 278476458
+    },
+    {
+      "nameHe": "שורש",
+      "nameEn": "Shoresh",
+      "osmId": 246826338
+    },
+    {
+      "nameHe": "שושנת העמקים",
+      "nameEn": "Shoshanat HaAmakim",
+      "osmId": 278455797
+    },
+    {
+      "nameHe": "צוקי ים",
+      "nameEn": "Tzukei Yam",
+      "osmId": 278455792
+    },
+    {
+      "nameHe": "שובל",
+      "nameEn": "Shoval",
+      "osmId": 278475065
+    },
+    {
+      "nameHe": "שובה",
+      "nameEn": "Shuva",
+      "osmId": 278470137
+    },
+    {
+      "nameHe": "שבות רחל",
+      "nameEn": "Shvut Rachel",
+      "osmId": 604647186
+    },
+    {
+      "nameHe": "סתריה",
+      "nameEn": "Sitria",
+      "osmId": 275589913
+    },
+    {
+      "nameHe": "סופה",
+      "nameEn": "Sufa",
+      "osmId": 340064964
+    },
+    {
+      "nameHe": "סולם",
+      "nameEn": "Sulam",
+      "osmId": 278477861
+    },
+    {
+      "nameHe": "סוסיה",
+      "nameEn": "Susya",
+      "osmId": 1268387907
+    },
+    {
+      "nameHe": "תעוז",
+      "nameEn": "Taoz",
+      "osmId": 278478015
+    },
+    {
+      "nameHe": "טל מנשה",
+      "nameEn": "Tel Menashe",
+      "osmId": 768041710
+    },
+    {
+      "nameHe": "טל שחר",
+      "nameEn": "Tal Shahar",
+      "osmId": 278476843
+    },
+    {
+      "nameHe": "טל-אל",
+      "nameEn": "Tal El",
+      "osmId": 812224858
+    },
+    {
+      "nameHe": "תלמי אלעזר",
+      "nameEn": "Talmay Elazar",
+      "osmId": 1643343571
+    },
+    {
+      "nameHe": "תלמי אליהו",
+      "nameEn": "Talmei Eliyahu",
+      "osmId": 603909648
+    },
+    {
+      "nameHe": "תלמי יפה",
+      "nameEn": "Talmei Yafe",
+      "osmId": 278477628
+    },
+    {
+      "nameHe": "תלמי יחיאל",
+      "nameEn": "Talmei Yehiel",
+      "osmId": 278474905
+    },
+    {
+      "nameHe": "תלמי יוסף",
+      "nameEn": "Talmei Yosef",
+      "osmId": 340065187
+    },
+    {
+      "nameHe": "טלמון",
+      "nameEn": "Talmon",
+      "osmId": 432262650
+    },
+    {
+      "nameHe": "טמרה",
+      "nameEn": "Tamra",
+      "osmId": 278478660
+    },
+    {
+      "nameHe": "תרום",
+      "nameEn": "Tarum",
+      "osmId": 278469866
+    },
+    {
+      "nameHe": "טייבה",
+      "nameEn": "Taibe",
+      "osmId": 246258161
+    },
+    {
+      "nameHe": "תאשור",
+      "nameEn": "Teashur",
+      "osmId": 278478089
+    },
+    {
+      "nameHe": "טפחות",
+      "nameEn": "Tefahot",
+      "osmId": 278477435
+    },
+    {
+      "nameHe": "תל עדשים",
+      "nameEn": "Tel Adashim",
+      "osmId": 278477802
+    },
+    {
+      "nameHe": "תל מונד",
+      "nameEn": "Tel Mond",
+      "osmId": 278476871
+    },
+    {
+      "nameHe": "תל קציר",
+      "nameEn": "Tel Katzir",
+      "osmId": 331350794
+    },
+    {
+      "nameHe": "תל שבע",
+      "nameEn": "Tal as-Sabi",
+      "osmId": 599579503
+    },
+    {
+      "nameHe": "תל תאומים",
+      "nameEn": "Tel Te'omim",
+      "osmId": 1829446449
+    },
+    {
+      "nameHe": "תל ציון",
+      "nameEn": "Tel Tsiyon",
+      "osmId": 604522664
+    },
+    {
+      "nameHe": "תל יצחק",
+      "nameEn": "Tel Izhak",
+      "osmId": 246250331
+    },
+    {
+      "nameHe": "תל יוסף",
+      "nameEn": "Tel Yosseph",
+      "osmId": 278474961
+    },
+    {
+      "nameHe": "טללים",
+      "nameEn": "Tlalim",
+      "osmId": 278478399
+    },
+    {
+      "nameHe": "תלמים",
+      "nameEn": "Tlamim",
+      "osmId": 278473849
+    },
+    {
+      "nameHe": "תלם",
+      "nameEn": "Telem",
+      "osmId": 606020224
+    },
+    {
+      "nameHe": "טנא",
+      "nameEn": "Tene",
+      "osmId": 7335191935
+    },
+    {
+      "nameHe": "תנובות",
+      "nameEn": "Tnuvot",
+      "osmId": 278477672
+    },
+    {
+      "nameHe": "תקוע",
+      "nameEn": "Tkoa",
+      "osmId": 703066152
+    },
+    {
+      "nameHe": "תקומה",
+      "nameEn": "Tkuma",
+      "osmId": 278469864
+    },
+    {
+      "nameHe": "טבריה",
+      "nameEn": "Tiberias",
+      "osmId": 278473513
+    },
+    {
+      "nameHe": "תדהר",
+      "nameEn": "Tidhar",
+      "osmId": 278477652
+    },
+    {
+      "nameHe": "תפרח",
+      "nameEn": "Tifrah",
+      "osmId": 278478289
+    },
+    {
+      "nameHe": "תימורים",
+      "nameEn": "Timorim",
+      "osmId": 278477102
+    },
+    {
+      "nameHe": "תמרת",
+      "nameEn": "Timrat",
+      "osmId": 278473231
+    },
+    {
+      "nameHe": "טירת כרמל",
+      "nameEn": "Tirat Karmel",
+      "osmId": 278474505
+    },
+    {
+      "nameHe": "טירת יהודה",
+      "nameEn": "Tirat Yehuda",
+      "osmId": 278478353
+    },
+    {
+      "nameHe": "טירת צבי",
+      "nameEn": "Tirat Tsvi",
+      "osmId": 278477694
+    },
+    {
+      "nameHe": "טירה",
+      "nameEn": "Tira",
+      "osmId": 2285639757
+    },
+    {
+      "nameHe": "תירוש",
+      "nameEn": "Tirosh",
+      "osmId": 278478458
+    },
+    {
+      "nameHe": "תומר",
+      "nameEn": "Tomer",
+      "osmId": 354965350
+    },
+    {
+      "nameHe": "טורעאן",
+      "nameEn": "Tur'an",
+      "osmId": 4911527519
+    },
+    {
+      "nameHe": "תובל",
+      "nameEn": "Tuval",
+      "osmId": 278478402
+    },
+    {
+      "nameHe": "אודים",
+      "nameEn": "Udim",
+      "osmId": 278477333
+    },
+    {
+      "nameHe": "אום אל-פחם",
+      "nameEn": "Umm al-Fahm",
+      "osmId": 278477604
+    },
+    {
+      "nameHe": "אום בטין",
+      "nameEn": "Um Batin",
+      "osmId": 1075584516
+    },
+    {
+      "nameHe": "אורים",
+      "nameEn": "Urim",
+      "osmId": 275232511
+    },
+    {
+      "nameHe": "אושה",
+      "nameEn": "Usha",
+      "osmId": 275232531
+    },
+    {
+      "nameHe": "עוזה",
+      "nameEn": "Uza",
+      "osmId": 278470452
+    },
+    {
+      "nameHe": "ורדון",
+      "nameEn": "Vardon",
+      "osmId": 605952283
+    },
+    {
+      "nameHe": "ורד יריחו",
+      "nameEn": "Vered Yeriho",
+      "osmId": 473851888
+    },
+    {
+      "nameHe": "יעד",
+      "nameEn": "Ya'ad",
+      "osmId": 475499382
+    },
+    {
+      "nameHe": "יערה",
+      "nameEn": "Yaara",
+      "osmId": 278478097
+    },
+    {
+      "nameHe": "יעל",
+      "nameEn": "Yael",
+      "osmId": 278477095
+    },
+    {
+      "nameHe": "יד בנימין",
+      "nameEn": "Yad Binyamin",
+      "osmId": 278476000
+    },
+    {
+      "nameHe": "יד חנה",
+      "nameEn": "Yad Hanna",
+      "osmId": 278371781
+    },
+    {
+      "nameHe": "יד השמונה",
+      "nameEn": "Yad HaShmona",
+      "osmId": 6127950145
+    },
+    {
+      "nameHe": "יד מרדכי",
+      "nameEn": "Yad Mordechay",
+      "osmId": 278478204
+    },
+    {
+      "nameHe": "יד נתן",
+      "nameEn": "Yad Natan",
+      "osmId": 278469765
+    },
+    {
+      "nameHe": "יפית",
+      "nameEn": "Yafit",
+      "osmId": 432344462
+    },
+    {
+      "nameHe": "יגל",
+      "nameEn": "Yagel",
+      "osmId": 278473657
+    },
+    {
+      "nameHe": "יגור",
+      "nameEn": "Yagur",
+      "osmId": 278477052
+    },
+    {
+      "nameHe": "יהל",
+      "nameEn": "Yahel",
+      "osmId": 278477072
+    },
+    {
+      "nameHe": "יכיני",
+      "nameEn": "Yakhini",
+      "osmId": 278477957
+    },
+    {
+      "nameHe": "ינוב",
+      "nameEn": "Yanuv",
+      "osmId": 278371306
+    },
+    {
+      "nameHe": "יקיר",
+      "nameEn": "Yakir",
+      "osmId": 768050416
+    },
+    {
+      "nameHe": "יקום",
+      "nameEn": "Yakum",
+      "osmId": 278476975
+    },
+    {
+      "nameHe": "ירדנה",
+      "nameEn": "Yardena",
+      "osmId": 278473082
+    },
+    {
+      "nameHe": "ירחיב",
+      "nameEn": "Yarhiv",
+      "osmId": 278470623
+    },
+    {
+      "nameHe": "ירקונה",
+      "nameEn": "Yarkona",
+      "osmId": 11580612127
+    },
+    {
+      "nameHe": "יסעור",
+      "nameEn": "Yasur",
+      "osmId": 278476474
+    },
+    {
+      "nameHe": "ישרש",
+      "nameEn": "Yashresh",
+      "osmId": 278477166
+    },
+    {
+      "nameHe": "יתד",
+      "nameEn": "Yated",
+      "osmId": 340065420
+    },
+    {
+      "nameHe": "יבנה",
+      "nameEn": "Yavne",
+      "osmId": 278478617
+    },
+    {
+      "nameHe": "יבנאל",
+      "nameEn": "Yavneel",
+      "osmId": 34621632
+    },
+    {
+      "nameHe": "יציץ",
+      "nameEn": "Yaziz",
+      "osmId": 278474841
+    },
+    {
+      "nameHe": "יעף",
+      "nameEn": "Yaaf",
+      "osmId": 388389137
+    },
+    {
+      "nameHe": "כפר ידידיה",
+      "nameEn": "Kfar Yedidya",
+      "osmId": 278476384
+    },
+    {
+      "nameHe": "יחיעם",
+      "nameEn": "Yehiam",
+      "osmId": 278472470
+    },
+    {
+      "nameHe": "ירוחם",
+      "nameEn": "Yerucham",
+      "osmId": 739191371
+    },
+    {
+      "nameHe": "ישע",
+      "nameEn": "Yesha",
+      "osmId": 278477535
+    },
+    {
+      "nameHe": "יסודות",
+      "nameEn": "Yesodot",
+      "osmId": 13008830101
+    },
+    {
+      "nameHe": "יסוד המעלה",
+      "nameEn": "Yesud HaMaala",
+      "osmId": 278478059
+    },
+    {
+      "nameHe": "יבול",
+      "nameEn": "Yevul",
+      "osmId": 340065551
+    },
+    {
+      "nameHe": "יפעת",
+      "nameEn": "Yifat",
+      "osmId": 278473132
+    },
+    {
+      "nameHe": "יפתח",
+      "nameEn": "Yiftah",
+      "osmId": 278476405
+    },
+    {
+      "nameHe": "ינון",
+      "nameEn": "Yinon",
+      "osmId": 278470472
+    },
+    {
+      "nameHe": "יראון",
+      "nameEn": "Yir'on",
+      "osmId": 278477901
+    },
+    {
+      "nameHe": "ירכא",
+      "nameEn": "Yarka",
+      "osmId": 278478610
+    },
+    {
+      "nameHe": "ישעי",
+      "nameEn": "Yishi",
+      "osmId": 278475059
+    },
+    {
+      "nameHe": "יצהר",
+      "nameEn": "Yitzhar",
+      "osmId": 768041882
+    },
+    {
+      "nameHe": "יזרעאל",
+      "nameEn": "Yizra'el",
+      "osmId": 278474703
+    },
+    {
+      "nameHe": "יודפת",
+      "nameEn": "Yodfat",
+      "osmId": 278469762
+    },
+    {
+      "nameHe": "יונדב",
+      "nameEn": "Yonadav",
+      "osmId": 13720177737
+    },
+    {
+      "nameHe": "יונתן",
+      "nameEn": "Yonatan",
+      "osmId": 6767259739
+    },
+    {
+      "nameHe": "יושיביה",
+      "nameEn": "Yoshivya",
+      "osmId": 1842606229
+    },
+    {
+      "nameHe": "יטבתה",
+      "nameEn": "Yotvata",
+      "osmId": 278475585
+    },
+    {
+      "nameHe": "יובלים",
+      "nameEn": "Yuvalim",
+      "osmId": 278478680
+    },
+    {
+      "nameHe": "צפרירים",
+      "nameEn": "Tzafririm",
+      "osmId": 278476870
+    },
+    {
+      "nameHe": "צפריה",
+      "nameEn": "Tzafria",
+      "osmId": 11583591885
+    },
+    {
+      "nameHe": "זנוח",
+      "nameEn": "Zanoah",
+      "osmId": 246827006
+    },
+    {
+      "nameHe": "זרזיר",
+      "nameEn": "Zarzir",
+      "osmId": 429882206
+    },
+    {
+      "nameHe": "זבדיאל",
+      "nameEn": "Zavdiel",
+      "osmId": 278477411
+    },
+    {
+      "nameHe": "צאלים",
+      "nameEn": "Tseelim",
+      "osmId": 278473555
+    },
+    {
+      "nameHe": "צפת",
+      "nameEn": "Safed",
+      "osmId": 278478605
+    },
+    {
+      "nameHe": "זכריה",
+      "nameEn": "Zecharya",
+      "osmId": 278474077
+    },
+    {
+      "nameHe": "צלפון",
+      "nameEn": "Tslafon",
+      "osmId": 278470340
+    },
+    {
+      "nameHe": "זרחיה",
+      "nameEn": "Zerahya",
+      "osmId": 278477039
+    },
+    {
+      "nameHe": "זרועה",
+      "nameEn": "Zrua",
+      "osmId": 603945205
+    },
+    {
+      "nameHe": "צרופה",
+      "nameEn": "Tzrufa",
+      "osmId": 278470080
+    },
+    {
+      "nameHe": "זיתן",
+      "nameEn": "Zeitan",
+      "osmId": 278470149
+    },
+    {
+      "nameHe": "זכרון יעקב",
+      "nameEn": "Zikhron Yaakov",
+      "osmId": 278477631
+    },
+    {
+      "nameHe": "ציפורי",
+      "nameEn": "Zippori",
+      "osmId": 278473735
+    },
+    {
+      "nameHe": "זיקים",
+      "nameEn": "Zikim",
+      "osmId": 278477197
+    },
+    {
+      "nameHe": "צבעון",
+      "nameEn": "Tziv'on",
+      "osmId": 3396751212
+    },
+    {
+      "nameHe": "צופר",
+      "nameEn": "Zofar",
+      "osmId": 278478491
+    },
+    {
+      "nameHe": "צופית",
+      "nameEn": "Tsofit",
+      "osmId": 278469801
+    },
+    {
+      "nameHe": "צוחר",
+      "nameEn": "Tsohar",
+      "osmId": 603909036
+    },
+    {
+      "nameHe": "זוהר",
+      "nameEn": "Zohar",
+      "osmId": 278477594
+    },
+    {
+      "nameHe": "צרעה",
+      "nameEn": "Tzora",
+      "osmId": 278473734
+    },
+    {
+      "nameHe": "צובה",
+      "nameEn": "Tzuba",
+      "osmId": 278476497
+    },
+    {
+      "nameHe": "צופים",
+      "nameEn": "Tzufim",
+      "osmId": 389424665
+    },
+    {
+      "nameHe": "צור הדסה",
+      "nameEn": "Tzur Hadassa",
+      "osmId": 278473024
+    },
+    {
+      "nameHe": "צור משה",
+      "nameEn": "Zur Moshe",
+      "osmId": 278478669
+    },
+    {
+      "nameHe": "צור נתן",
+      "nameEn": "Tsur Natan",
+      "osmId": 278478407
+    },
+    {
+      "nameHe": "צור יצחק",
+      "nameEn": "Tzur Yitzhak",
+      "osmId": 387516699
+    },
+    {
+      "nameHe": "צוריאל",
+      "nameEn": "Tzuriel",
+      "osmId": 278469875
+    },
+    {
+      "nameHe": "צורית",
+      "nameEn": "Tzurit",
+      "osmId": 278477119
+    }
+  ]
+}

@@ -12,8 +12,9 @@ off our own `slug` rather than the Convex `_id`.
 
 Pipeline: fetch the full data.gov.il locality list (all 1310 rows, keyed on
 `סמל_ישוב`) → overlay OpenStreetMap `name:en` for real English display names →
-fall back to title-cased CBS transliteration, then to the Hebrew name → mint
-slugs, disambiguating collisions with the gov.il code → freeze here.
+fall back to a reviewed CBS English override or title-cased CBS transliteration
+→ preserve the existing slug by gov.il code (minting only for new rows) → freeze
+here. The build fails if a row still lacks a Latin-script display name.
 
 The gov.il `english` column is **not** a display name — it is ALL-CAPS CBS
 romanization (`PETAH TIQWA`, `BENE BERAQ`), with some names truncated at 20
@@ -27,4 +28,11 @@ overlay makes the merged seed a *derivative* database (ODbL share-alike applies
 to all of it) or a *collective* one. Tracked on the pre-launch checklist
 (spec §14).
 
-Populated by ITA-21.
+`gov-il-localities.json` and `osm-name-overlays.json` are the frozen build
+inputs. `locations.json` is import-ready for Convex; `manifest.json` records the
+row count and OSM overlay coverage. Refresh with
+`bun run --filter @electo-couch/backend seed:refresh`, then load with
+`bun run --filter @electo-couch/backend seed:load`.
+
+The flat runtime layer landed with ITA-24 after the rewritten ITA-21 was marked
+Done without its replacement implementation.

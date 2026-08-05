@@ -1,0 +1,6552 @@
+[
+  {
+    "id": 1331,
+    "hebrew": "כמאנה",
+    "english": ""
+  },
+  {
+    "id": 3400,
+    "hebrew": "חברון",
+    "english": ""
+  },
+  {
+    "id": 3777,
+    "hebrew": "סנסנה",
+    "english": ""
+  },
+  {
+    "id": 1347,
+    "hebrew": "קצר א-סר",
+    "english": ""
+  },
+  {
+    "id": 963,
+    "hebrew": "אעצם (שבט)",
+    "english": "A'SAM"
+  },
+  {
+    "id": 1220,
+    "hebrew": "אבירים",
+    "english": "ABBIRIM"
+  },
+  {
+    "id": 958,
+    "hebrew": "אבו עבדון (שבט)",
+    "english": "ABU ABDUN"
+  },
+  {
+    "id": 1042,
+    "hebrew": "אבו עמאר (שבט)",
+    "english": "ABU AMMAR"
+  },
+  {
+    "id": 932,
+    "hebrew": "אבו עמרה (שבט)",
+    "english": "ABU AMRE"
+  },
+  {
+    "id": 472,
+    "hebrew": "אבו גוש",
+    "english": "ABU GHOSH"
+  },
+  {
+    "id": 967,
+    "hebrew": "אבו ג'ווייעד (שבט)",
+    "english": "ABU JUWEI'ID"
+  },
+  {
+    "id": 1342,
+    "hebrew": "אבו קרינאת (יישוב)",
+    "english": "ABU QUREINAT"
+  },
+  {
+    "id": 968,
+    "hebrew": "אבו קורינאת (שבט)",
+    "english": "ABU QUREINAT"
+  },
+  {
+    "id": 966,
+    "hebrew": "אבו רובייעה (שבט)",
+    "english": "ABU RUBEI'A"
+  },
+  {
+    "id": 961,
+    "hebrew": "אבו רוקייק (שבט)",
+    "english": "ABU RUQAYYEQ"
+  },
+  {
+    "id": 473,
+    "hebrew": "אבו סנאן",
+    "english": "ABU SINAN"
+  },
+  {
+    "id": 935,
+    "hebrew": "אבו סריחאן (שבט)",
+    "english": "ABU SUREIHAN"
+  },
+  {
+    "id": 1375,
+    "hebrew": "אבו תלול",
+    "english": "ABU TULUL"
+  },
+  {
+    "id": 1068,
+    "hebrew": "אדמית",
+    "english": "ADAMIT"
+  },
+  {
+    "id": 2035,
+    "hebrew": "עדנים",
+    "english": "ADANIM"
+  },
+  {
+    "id": 1123,
+    "hebrew": "אדרת",
+    "english": "ADDERET"
+  },
+  {
+    "id": 113,
+    "hebrew": "אדירים",
+    "english": "ADDIRIM"
+  },
+  {
+    "id": 3874,
+    "hebrew": "עדי עד",
+    "english": "ADE AD"
+  },
+  {
+    "id": 1199,
+    "hebrew": "עדי",
+    "english": "ADI"
+  },
+  {
+    "id": 3759,
+    "hebrew": "אדורה",
+    "english": "ADORA"
+  },
+  {
+    "id": 3987,
+    "hebrew": "אדוריים",
+    "english": "ADORAYIM"
+  },
+  {
+    "id": 959,
+    "hebrew": "אפיניש (שבט)",
+    "english": "AFEINISH"
+  },
+  {
+    "id": 313,
+    "hebrew": "אפק",
+    "english": "AFEQ"
+  },
+  {
+    "id": 4301,
+    "hebrew": "אפיק",
+    "english": "AFIQ"
+  },
+  {
+    "id": 176,
+    "hebrew": "אפיקים",
+    "english": "AFIQIM"
+  },
+  {
+    "id": 7700,
+    "hebrew": "עפולה",
+    "english": "AFULA"
+  },
+  {
+    "id": 794,
+    "hebrew": "עגור",
+    "english": "AGUR"
+  },
+  {
+    "id": 1157,
+    "hebrew": "אחווה",
+    "english": "AHAWA"
+  },
+  {
+    "id": 797,
+    "hebrew": "אחיעזר",
+    "english": "AHI'EZER"
+  },
+  {
+    "id": 785,
+    "hebrew": "אחיהוד",
+    "english": "AHIHUD"
+  },
+  {
+    "id": 804,
+    "hebrew": "אחיסמך",
+    "english": "AHISAMAKH"
+  },
+  {
+    "id": 850,
+    "hebrew": "אחיטוב",
+    "english": "AHITUV"
+  },
+  {
+    "id": 3875,
+    "hebrew": "אחיה",
+    "english": "AHIYA"
+  },
+  {
+    "id": 821,
+    "hebrew": "אחוזם",
+    "english": "AHUZZAM"
+  },
+  {
+    "id": 1330,
+    "hebrew": "אחוזת ברק",
+    "english": "AHUZZAT BARAQ"
+  },
+  {
+    "id": 7600,
+    "hebrew": "עכו",
+    "english": "AKKO"
+  },
+  {
+    "id": 1359,
+    "hebrew": "אל סייד",
+    "english": "AL SAYYID"
+  },
+  {
+    "id": 1316,
+    "hebrew": "אל-עריאן",
+    "english": "AL-ARYAN"
+  },
+  {
+    "id": 1339,
+    "hebrew": "אל-עזי",
+    "english": "AL-AZY"
+  },
+  {
+    "id": 3727,
+    "hebrew": "עלי זהב",
+    "english": "ALE ZAHAV"
+  },
+  {
+    "id": 3750,
+    "hebrew": "אלפי מנשה",
+    "english": "ALFE MENASHE"
+  },
+  {
+    "id": 3898,
+    "hebrew": "אלון",
+    "english": "ALLON"
+  },
+  {
+    "id": 1182,
+    "hebrew": "אלון הגליל",
+    "english": "ALLON HAGALIL"
+  },
+  {
+    "id": 3604,
+    "hebrew": "אלון שבות",
+    "english": "ALLON SHEVUT"
+  },
+  {
+    "id": 429,
+    "hebrew": "אלוני אבא",
+    "english": "ALLONE ABBA"
+  },
+  {
+    "id": 4017,
+    "hebrew": "אלוני הבשן",
+    "english": "ALLONE HABASHAN"
+  },
+  {
+    "id": 868,
+    "hebrew": "אלוני יצחק",
+    "english": "ALLONE YIZHAQ"
+  },
+  {
+    "id": 285,
+    "hebrew": "אלונים",
+    "english": "ALLONIM"
+  },
+  {
+    "id": 688,
+    "hebrew": "עלמה",
+    "english": "ALMA"
+  },
+  {
+    "id": 1125,
+    "hebrew": "אלמגור",
+    "english": "ALMAGOR"
+  },
+  {
+    "id": 3556,
+    "hebrew": "אלמוג",
+    "english": "ALMOG"
+  },
+  {
+    "id": 3715,
+    "hebrew": "עלמון",
+    "english": "ALMON"
+  },
+  {
+    "id": 1146,
+    "hebrew": "עלומים",
+    "english": "ALUMIM"
+  },
+  {
+    "id": 1145,
+    "hebrew": "אלומה",
+    "english": "ALUMMA"
+  },
+  {
+    "id": 330,
+    "hebrew": "אלומות",
+    "english": "ALUMMOT"
+  },
+  {
+    "id": 23,
+    "hebrew": "אמציה",
+    "english": "AMAZYA"
+  },
+  {
+    "id": 319,
+    "hebrew": "עמיר",
+    "english": "AMIR"
+  },
+  {
+    "id": 1064,
+    "hebrew": "אמירים",
+    "english": "AMIRIM"
+  },
+  {
+    "id": 385,
+    "hebrew": "עמיעד",
+    "english": "AMMI'AD"
+  },
+  {
+    "id": 318,
+    "hebrew": "עמיעוז",
+    "english": "AMMI'OZ"
+  },
+  {
+    "id": 3824,
+    "hebrew": "עמיחי",
+    "english": "AMMIHAY"
+  },
+  {
+    "id": 779,
+    "hebrew": "עמינדב",
+    "english": "AMMINADAV"
+  },
+  {
+    "id": 773,
+    "hebrew": "עמיקם",
+    "english": "AMMIQAM"
+  },
+  {
+    "id": 1253,
+    "hebrew": "אמנון",
+    "english": "AMNUN"
+  },
+  {
+    "id": 708,
+    "hebrew": "עמקה",
+    "english": "AMQA"
+  },
+  {
+    "id": 1212,
+    "hebrew": "עמוקה",
+    "english": "AMUQQA"
+  },
+  {
+    "id": 4012,
+    "hebrew": "אניעם",
+    "english": "ANI'AM"
+  },
+  {
+    "id": 637,
+    "hebrew": "ערערה",
+    "english": "AR'ARA"
+  },
+  {
+    "id": 1192,
+    "hebrew": "ערערה-בנגב",
+    "english": "AR'ARA-BANEGEV"
+  },
+  {
+    "id": 2560,
+    "hebrew": "ערד",
+    "english": "ARAD"
+  },
+  {
+    "id": 1246,
+    "hebrew": "עראמשה",
+    "english": "ARAMSHA"
+  },
+  {
+    "id": 701,
+    "hebrew": "ארבל",
+    "english": "ARBEL"
+  },
+  {
+    "id": 3598,
+    "hebrew": "ארגמן",
+    "english": "ARGAMAN"
+  },
+  {
+    "id": 3570,
+    "hebrew": "אריאל",
+    "english": "ARI'EL"
+  },
+  {
+    "id": 1335,
+    "hebrew": "ערב אל נעים",
+    "english": "ARRAB AL NAIM"
+  },
+  {
+    "id": 531,
+    "hebrew": "עראבה",
+    "english": "ARRABE"
+  },
+  {
+    "id": 1324,
+    "hebrew": "ארסוף",
+    "english": "ARSUF"
+  },
+  {
+    "id": 593,
+    "hebrew": "ערוגות",
+    "english": "ARUGOT"
+  },
+  {
+    "id": 3861,
+    "hebrew": "עשהאל",
+    "english": "ASA'EL"
+  },
+  {
+    "id": 960,
+    "hebrew": "אסד (שבט)",
+    "english": "ASAD"
+  },
+  {
+    "id": 3754,
+    "hebrew": "אספר",
+    "english": "ASEFAR"
+  },
+  {
+    "id": 591,
+    "hebrew": "עשרת",
+    "english": "ASERET"
+  },
+  {
+    "id": 1152,
+    "hebrew": "אשלים",
+    "english": "ASHALIM"
+  },
+  {
+    "id": 70,
+    "hebrew": "אשדוד",
+    "english": "ASHDOD"
+  },
+  {
+    "id": 199,
+    "hebrew": "אשדות יעקב (איחוד)",
+    "english": "ASHDOT YA'AQOV(IHUD)"
+  },
+  {
+    "id": 188,
+    "hebrew": "אשדות יעקב (מאוחד)",
+    "english": "ASHDOT YA'AQOV(ME'UH"
+  },
+  {
+    "id": 1256,
+    "hebrew": "אשרת",
+    "english": "ASHERAT"
+  },
+  {
+    "id": 7100,
+    "hebrew": "אשקלון",
+    "english": "ASHQELON"
+  },
+  {
+    "id": 3906,
+    "hebrew": "אסיף",
+    "english": "ASIF"
+  },
+  {
+    "id": 969,
+    "hebrew": "עטאוונה (שבט)",
+    "english": "ATAWNE"
+  },
+  {
+    "id": 3658,
+    "hebrew": "עטרת",
+    "english": "ATERET"
+  },
+  {
+    "id": 53,
+    "hebrew": "עתלית",
+    "english": "ATLIT"
+  },
+  {
+    "id": 965,
+    "hebrew": "אטרש (שבט)",
+    "english": "ATRASH"
+  },
+  {
+    "id": 917,
+    "hebrew": "עצמון שגב",
+    "english": "ATSMON-SEGEV"
+  },
+  {
+    "id": 892,
+    "hebrew": "עבדון",
+    "english": "AVDON"
+  },
+  {
+    "id": 679,
+    "hebrew": "אביאל",
+    "english": "AVI'EL"
+  },
+  {
+    "id": 1070,
+    "hebrew": "אביעזר",
+    "english": "AVI'EZER"
+  },
+  {
+    "id": 3869,
+    "hebrew": "אביגיל",
+    "english": "AVIGAYIL"
+  },
+  {
+    "id": 819,
+    "hebrew": "אביגדור",
+    "english": "AVIGEDOR"
+  },
+  {
+    "id": 175,
+    "hebrew": "אביחיל",
+    "english": "AVIHAYIL"
+  },
+  {
+    "id": 2052,
+    "hebrew": "אביטל",
+    "english": "AVITAL"
+  },
+  {
+    "id": 1115,
+    "hebrew": "אביבים",
+    "english": "AVIVIM"
+  },
+  {
+    "id": 3905,
+    "hebrew": "אביה",
+    "english": "AVIYA"
+  },
+  {
+    "id": 4011,
+    "hebrew": "אבני איתן",
+    "english": "AVNE ETAN"
+  },
+  {
+    "id": 3793,
+    "hebrew": "אבני חפץ",
+    "english": "AVNE HEFEZ"
+  },
+  {
+    "id": 1311,
+    "hebrew": "אבשלום",
+    "english": "AVSHALOM"
+  },
+  {
+    "id": 1275,
+    "hebrew": "אבטליון",
+    "english": "AVTALYON"
+  },
+  {
+    "id": 156,
+    "hebrew": "עיינות",
+    "english": "AYANOT"
+  },
+  {
+    "id": 77,
+    "hebrew": "איילת השחר",
+    "english": "AYYELET HASHAHAR"
+  },
+  {
+    "id": 711,
+    "hebrew": "עזריה",
+    "english": "AZARYA"
+  },
+  {
+    "id": 565,
+    "hebrew": "אזור",
+    "english": "AZOR"
+  },
+  {
+    "id": 837,
+    "hebrew": "עזריאל",
+    "english": "AZRI'EL"
+  },
+  {
+    "id": 817,
+    "hebrew": "עזריקם",
+    "english": "AZRIQAM"
+  },
+  {
+    "id": 2043,
+    "hebrew": "בחן",
+    "english": "BAHAN"
+  },
+  {
+    "id": 94,
+    "hebrew": "בלפוריה",
+    "english": "BALFURIYYA"
+  },
+  {
+    "id": 6000,
+    "hebrew": "באקה אל-גרביה",
+    "english": "BAQA AL-GHARBIYYE"
+  },
+  {
+    "id": 823,
+    "hebrew": "בר גיורא",
+    "english": "BAR GIYYORA"
+  },
+  {
+    "id": 3499,
+    "hebrew": "בר כוכבא",
+    "english": "BAR KOKHVA"
+  },
+  {
+    "id": 1191,
+    "hebrew": "בר יוחאי",
+    "english": "BAR YOHAY"
+  },
+  {
+    "id": 667,
+    "hebrew": "ברעם",
+    "english": "BAR'AM"
+  },
+  {
+    "id": 141,
+    "hebrew": "ברק",
+    "english": "BARAQ"
+  },
+  {
+    "id": 2038,
+    "hebrew": "ברקת",
+    "english": "BAREQET"
+  },
+  {
+    "id": 3654,
+    "hebrew": "ברקן",
+    "english": "BARQAN"
+  },
+  {
+    "id": 617,
+    "hebrew": "ברקאי",
+    "english": "BARQAY"
+  },
+  {
+    "id": 1326,
+    "hebrew": "בסמה",
+    "english": "BASMA"
+  },
+  {
+    "id": 944,
+    "hebrew": "בסמת טבעון",
+    "english": "BASMAT TAB'UN"
+  },
+  {
+    "id": 3794,
+    "hebrew": "בת עין",
+    "english": "BAT AYIN"
+  },
+  {
+    "id": 1323,
+    "hebrew": "בת הדר",
+    "english": "BAT HADAR"
+  },
+  {
+    "id": 1319,
+    "hebrew": "בת חפר",
+    "english": "BAT HEFER"
+  },
+  {
+    "id": 1361,
+    "hebrew": "בת חן",
+    "english": "BAT HEN"
+  },
+  {
+    "id": 33,
+    "hebrew": "בת שלמה",
+    "english": "BAT SHELOMO"
+  },
+  {
+    "id": 6200,
+    "hebrew": "בת ים",
+    "english": "BAT YAM"
+  },
+  {
+    "id": 389,
+    "hebrew": "בצרה",
+    "english": "BAZRA"
+  },
+  {
+    "id": 1278,
+    "hebrew": "באר מילכה",
+    "english": "BE'ER MILKA"
+  },
+  {
+    "id": 21,
+    "hebrew": "באר אורה",
+    "english": "BE'ER ORA"
+  },
+  {
+    "id": 9000,
+    "hebrew": "באר שבע",
+    "english": "BE'ER SHEVA"
+  },
+  {
+    "id": 155,
+    "hebrew": "באר טוביה",
+    "english": "BE'ER TUVEYA"
+  },
+  {
+    "id": 2530,
+    "hebrew": "באר יעקב",
+    "english": "BE'ER YA'AQOV"
+  },
+  {
+    "id": 399,
+    "hebrew": "בארי",
+    "english": "BE'ERI"
+  },
+  {
+    "id": 450,
+    "hebrew": "בארות יצחק",
+    "english": "BE'EROT YIZHAQ"
+  },
+  {
+    "id": 697,
+    "hebrew": "בארותיים",
+    "english": "BE'EROTAYIM"
+  },
+  {
+    "id": 1376,
+    "hebrew": "באר גנים",
+    "english": "BEER GANNIM"
+  },
+  {
+    "id": 480,
+    "hebrew": "בית ג'ן",
+    "english": "BEIT JANN"
+  },
+  {
+    "id": 712,
+    "hebrew": "בן עמי",
+    "english": "BEN AMMI"
+  },
+  {
+    "id": 2013,
+    "hebrew": "בן שמן (מושב)",
+    "english": "BEN SHEMEN (MOSHAV)"
+  },
+  {
+    "id": 1084,
+    "hebrew": "בן שמן (כפר נוער)",
+    "english": "BEN SHEMEN(K.NO'AR)"
+  },
+  {
+    "id": 760,
+    "hebrew": "בן זכאי",
+    "english": "BEN ZAKKAY"
+  },
+  {
+    "id": 685,
+    "hebrew": "בניה",
+    "english": "BENAYA"
+  },
+  {
+    "id": 448,
+    "hebrew": "בני עטרות",
+    "english": "BENE ATAROT"
+  },
+  {
+    "id": 1066,
+    "hebrew": "בני עיש",
+    "english": "BENE AYISH"
+  },
+  {
+    "id": 6100,
+    "hebrew": "בני ברק",
+    "english": "BENE BERAQ"
+  },
+  {
+    "id": 592,
+    "hebrew": "בני דרום",
+    "english": "BENE DAROM"
+  },
+  {
+    "id": 386,
+    "hebrew": "בני דרור",
+    "english": "BENE DEROR"
+  },
+  {
+    "id": 1363,
+    "hebrew": "בני נצרים",
+    "english": "BENE NEZARIM"
+  },
+  {
+    "id": 588,
+    "hebrew": "בני ראם",
+    "english": "BENE RE'EM"
+  },
+  {
+    "id": 4015,
+    "hebrew": "בני יהודה",
+    "english": "BENE YEHUDA"
+  },
+  {
+    "id": 418,
+    "hebrew": "בני ציון",
+    "english": "BENE ZIYYON"
+  },
+  {
+    "id": 3612,
+    "hebrew": "בקעות",
+    "english": "BEQA'OT"
+  },
+  {
+    "id": 864,
+    "hebrew": "בקוע",
+    "english": "BEQOA"
+  },
+  {
+    "id": 3710,
+    "hebrew": "ברכה",
+    "english": "BERAKHA"
+  },
+  {
+    "id": 746,
+    "hebrew": "ברכיה",
+    "english": "BEREKHYA"
+  },
+  {
+    "id": 428,
+    "hebrew": "ברור חיל",
+    "english": "BEROR HAYIL"
+  },
+  {
+    "id": 2060,
+    "hebrew": "ברוש",
+    "english": "BEROSH"
+  },
+  {
+    "id": 95,
+    "hebrew": "בית אלפא",
+    "english": "BET ALFA"
+  },
+  {
+    "id": 604,
+    "hebrew": "בית עריף",
+    "english": "BET ARIF"
+  },
+  {
+    "id": 3652,
+    "hebrew": "בית אריה",
+    "english": "BET ARYE"
+  },
+  {
+    "id": 1076,
+    "hebrew": "בית ברל",
+    "english": "BET BERL"
+  },
+  {
+    "id": 466,
+    "hebrew": "בית דגן",
+    "english": "BET DAGAN"
+  },
+  {
+    "id": 3574,
+    "hebrew": "בית אל",
+    "english": "BET EL"
+  },
+  {
+    "id": 562,
+    "hebrew": "בית אלעזרי",
+    "english": "BET EL'AZARI"
+  },
+  {
+    "id": 756,
+    "hebrew": "בית עזרא",
+    "english": "BET EZRA"
+  },
+  {
+    "id": 571,
+    "hebrew": "בית גמליאל",
+    "english": "BET GAMLI'EL"
+  },
+  {
+    "id": 619,
+    "hebrew": "בית גוברין",
+    "english": "BET GUVRIN"
+  },
+  {
+    "id": 3645,
+    "hebrew": "בית הערבה",
+    "english": "BET HAARAVA"
+  },
+  {
+    "id": 572,
+    "hebrew": "בית העמק",
+    "english": "BET HAEMEQ"
+  },
+  {
+    "id": 723,
+    "hebrew": "בית הגדי",
+    "english": "BET HAGADDI"
+  },
+  {
+    "id": 373,
+    "hebrew": "בית הלוי",
+    "english": "BET HALEVI"
+  },
+  {
+    "id": 159,
+    "hebrew": "בית חנן",
+    "english": "BET HANAN"
+  },
+  {
+    "id": 800,
+    "hebrew": "בית חנניה",
+    "english": "BET HANANYA"
+  },
+  {
+    "id": 242,
+    "hebrew": "בית השיטה",
+    "english": "BET HASHITTA"
+  },
+  {
+    "id": 1050,
+    "hebrew": "בית חשמונאי",
+    "english": "BET HASHMONAY"
+  },
+  {
+    "id": 877,
+    "hebrew": "בית חירות",
+    "english": "BET HERUT"
+  },
+  {
+    "id": 322,
+    "hebrew": "בית הלל",
+    "english": "BET HILLEL"
+  },
+  {
+    "id": 2033,
+    "hebrew": "בית חלקיה",
+    "english": "BET HILQIYYA"
+  },
+  {
+    "id": 3864,
+    "hebrew": "בית חוגלה",
+    "english": "BET HOGLA"
+  },
+  {
+    "id": 3575,
+    "hebrew": "בית חורון",
+    "english": "BET HORON"
+  },
+  {
+    "id": 430,
+    "hebrew": "בית לחם הגלילית",
+    "english": "BET LEHEM HAGELILIT"
+  },
+  {
+    "id": 751,
+    "hebrew": "בית מאיר",
+    "english": "BET ME'IR"
+  },
+  {
+    "id": 784,
+    "hebrew": "בית נחמיה",
+    "english": "BET NEHEMYA"
+  },
+  {
+    "id": 672,
+    "hebrew": "בית נקופה",
+    "english": "BET NEQOFA"
+  },
+  {
+    "id": 16,
+    "hebrew": "בית ניר",
+    "english": "BET NIR"
+  },
+  {
+    "id": 317,
+    "hebrew": "בית אורן",
+    "english": "BET OREN"
+  },
+  {
+    "id": 202,
+    "hebrew": "בית עובד",
+    "english": "BET OVED"
+  },
+  {
+    "id": 598,
+    "hebrew": "בית קמה",
+    "english": "BET QAMA"
+  },
+  {
+    "id": 365,
+    "hebrew": "בית קשת",
+    "english": "BET QESHET"
+  },
+  {
+    "id": 848,
+    "hebrew": "בית רבן",
+    "english": "BET RABBAN"
+  },
+  {
+    "id": 1162,
+    "hebrew": "בית רימון",
+    "english": "BET RIMMON"
+  },
+  {
+    "id": 9200,
+    "hebrew": "בית שאן",
+    "english": "BET SHE'AN"
+  },
+  {
+    "id": 248,
+    "hebrew": "בית שערים",
+    "english": "BET SHE'ARIM"
+  },
+  {
+    "id": 2610,
+    "hebrew": "בית שמש",
+    "english": "BET SHEMESH"
+  },
+  {
+    "id": 747,
+    "hebrew": "בית שקמה",
+    "english": "BET SHIQMA"
+  },
+  {
+    "id": 301,
+    "hebrew": "בית עוזיאל",
+    "english": "BET UZZI'EL"
+  },
+  {
+    "id": 200,
+    "hebrew": "בית ינאי",
+    "english": "BET YANNAY"
+  },
+  {
+    "id": 3745,
+    "hebrew": "בית יתיר",
+    "english": "BET YATTIR"
+  },
+  {
+    "id": 288,
+    "hebrew": "בית יהושע",
+    "english": "BET YEHOSHUA"
+  },
+  {
+    "id": 326,
+    "hebrew": "בית יצחק-שער חפר",
+    "english": "BET YIZHAQ-SH. HEFER"
+  },
+  {
+    "id": 265,
+    "hebrew": "בית יוסף",
+    "english": "BET YOSEF"
+  },
+  {
+    "id": 710,
+    "hebrew": "בית זית",
+    "english": "BET ZAYIT"
+  },
+  {
+    "id": 353,
+    "hebrew": "בית זיד",
+    "english": "BET ZEID"
+  },
+  {
+    "id": 143,
+    "hebrew": "בית זרע",
+    "english": "BET ZERA"
+  },
+  {
+    "id": 212,
+    "hebrew": "בית צבי",
+    "english": "BET ZEVI"
+  },
+  {
+    "id": 3780,
+    "hebrew": "ביתר עילית",
+    "english": "BETAR ILLIT"
+  },
+  {
+    "id": 589,
+    "hebrew": "בצת",
+    "english": "BEZET"
+  },
+  {
+    "id": 483,
+    "hebrew": "בענה",
+    "english": "BI NE"
+  },
+  {
+    "id": 9800,
+    "hebrew": "בנימינה-גבעת עדה",
+    "english": "BINYAMINA"
+  },
+  {
+    "id": 998,
+    "hebrew": "ביר אל-מכסור",
+    "english": "BIR EL-MAKSUR"
+  },
+  {
+    "id": 1348,
+    "hebrew": "ביר הדאג'",
+    "english": "BIR HADAGE"
+  },
+  {
+    "id": 368,
+    "hebrew": "ביריה",
+    "english": "BIRIYYA"
+  },
+  {
+    "id": 252,
+    "hebrew": "ביתן אהרן",
+    "english": "BITAN AHARON"
+  },
+  {
+    "id": 762,
+    "hebrew": "בטחה",
+    "english": "BITHA"
+  },
+  {
+    "id": 3897,
+    "hebrew": "בתרון",
+    "english": "BITRON"
+  },
+  {
+    "id": 234,
+    "hebrew": "ביצרון",
+    "english": "BIZZARON"
+  },
+  {
+    "id": 1368,
+    "hebrew": "בני דקלים",
+    "english": "BNE DKALIM"
+  },
+  {
+    "id": 3757,
+    "hebrew": "ברוש הבקעה",
+    "english": "BROSH HABIK'A"
+  },
+  {
+    "id": 3744,
+    "hebrew": "ברוכין",
+    "english": "BRUKHIN"
+  },
+  {
+    "id": 482,
+    "hebrew": "בועיינה-נוג'ידאת",
+    "english": "BU'EINE-NUJEIDAT"
+  },
+  {
+    "id": 4001,
+    "hebrew": "בוקעאתא",
+    "english": "BUQ'ATA"
+  },
+  {
+    "id": 698,
+    "hebrew": "בורגתה",
+    "english": "BURGETA"
+  },
+  {
+    "id": 559,
+    "hebrew": "בוסתן הגליל",
+    "english": "BUSTAN HAGALIL"
+  },
+  {
+    "id": 489,
+    "hebrew": "דבוריה",
+    "english": "DABBURYE"
+  },
+  {
+    "id": 302,
+    "hebrew": "דפנה",
+    "english": "DAFNA"
+  },
+  {
+    "id": 475,
+    "hebrew": "דחי",
+    "english": "DAHI"
+  },
+  {
+    "id": 494,
+    "hebrew": "דאלית אל-כרמל",
+    "english": "DALIYAT AL-KARMEL"
+  },
+  {
+    "id": 300,
+    "hebrew": "דליה",
+    "english": "DALIYYA"
+  },
+  {
+    "id": 431,
+    "hebrew": "דלתון",
+    "english": "DALTON"
+  },
+  {
+    "id": 303,
+    "hebrew": "דן",
+    "english": "DAN"
+  },
+  {
+    "id": 407,
+    "hebrew": "דברת",
+    "english": "DAVERAT"
+  },
+  {
+    "id": 62,
+    "hebrew": "דגניה א'",
+    "english": "DEGANYA ALEF"
+  },
+  {
+    "id": 79,
+    "hebrew": "דגניה ב'",
+    "english": "DEGANYA BET"
+  },
+  {
+    "id": 490,
+    "hebrew": "דייר אל-אסד",
+    "english": "DEIR AL-ASAD"
+  },
+  {
+    "id": 492,
+    "hebrew": "דייר חנא",
+    "english": "DEIR HANNA"
+  },
+  {
+    "id": 493,
+    "hebrew": "דייר ראפאת",
+    "english": "DEIR RAFAT"
+  },
+  {
+    "id": 1317,
+    "hebrew": "דמיידה",
+    "english": "DEMEIDE"
+  },
+  {
+    "id": 1241,
+    "hebrew": "דקל",
+    "english": "DEQEL"
+  },
+  {
+    "id": 1349,
+    "hebrew": "דריג'את",
+    "english": "DERIG'AT"
+  },
+  {
+    "id": 146,
+    "hebrew": "דבורה",
+    "english": "DEVORA"
+  },
+  {
+    "id": 2200,
+    "hebrew": "דימונה",
+    "english": "DIMONA"
+  },
+  {
+    "id": 2063,
+    "hebrew": "דישון",
+    "english": "DISHON"
+  },
+  {
+    "id": 3747,
+    "hebrew": "דולב",
+    "english": "DOLEV"
+  },
+  {
+    "id": 738,
+    "hebrew": "דור",
+    "english": "DOR"
+  },
+  {
+    "id": 336,
+    "hebrew": "דורות",
+    "english": "DOROT"
+  },
+  {
+    "id": 1067,
+    "hebrew": "דובב",
+    "english": "DOVEV"
+  },
+  {
+    "id": 849,
+    "hebrew": "דביר",
+    "english": "DVIR"
+  },
+  {
+    "id": 3650,
+    "hebrew": "אפרת",
+    "english": "EFRAT"
+  },
+  {
+    "id": 530,
+    "hebrew": "עיילבון",
+    "english": "EILABUN"
+  },
+  {
+    "id": 546,
+    "hebrew": "עין אל-אסד",
+    "english": "EIN AL-ASAD"
+  },
+  {
+    "id": 1320,
+    "hebrew": "עין חוד",
+    "english": "EIN HOD"
+  },
+  {
+    "id": 532,
+    "hebrew": "עין מאהל",
+    "english": "EIN MAHEL"
+  },
+  {
+    "id": 521,
+    "hebrew": "עין נקובא",
+    "english": "EIN NAQQUBA"
+  },
+  {
+    "id": 4502,
+    "hebrew": "עין קנייא",
+    "english": "EIN QINIYYE"
+  },
+  {
+    "id": 514,
+    "hebrew": "עין ראפה",
+    "english": "EIN RAFA"
+  },
+  {
+    "id": 1309,
+    "hebrew": "אלעד",
+    "english": "EL'AD"
+  },
+  {
+    "id": 3618,
+    "hebrew": "אלעזר",
+    "english": "EL'AZAR"
+  },
+  {
+    "id": 4003,
+    "hebrew": "אל-רום",
+    "english": "EL-ROM"
+  },
+  {
+    "id": 2600,
+    "hebrew": "אילת",
+    "english": "ELAT"
+  },
+  {
+    "id": 3765,
+    "hebrew": "עלי",
+    "english": "ELI"
+  },
+  {
+    "id": 4002,
+    "hebrew": "אלי-עד",
+    "english": "ELI-AD"
+  },
+  {
+    "id": 1365,
+    "hebrew": "אליאב",
+    "english": "ELIAV"
+  },
+  {
+    "id": 1248,
+    "hebrew": "אליפז",
+    "english": "ELIFAZ"
+  },
+  {
+    "id": 730,
+    "hebrew": "אליפלט",
+    "english": "ELIFELET"
+  },
+  {
+    "id": 841,
+    "hebrew": "אלישמע",
+    "english": "ELISHAMA"
+  },
+  {
+    "id": 294,
+    "hebrew": "אילון",
+    "english": "ELON"
+  },
+  {
+    "id": 3579,
+    "hebrew": "אלון מורה",
+    "english": "ELON MORE"
+  },
+  {
+    "id": 1126,
+    "hebrew": "אילות",
+    "english": "ELOT"
+  },
+  {
+    "id": 3560,
+    "hebrew": "אלקנה",
+    "english": "ELQANA"
+  },
+  {
+    "id": 603,
+    "hebrew": "אלקוש",
+    "english": "ELQOSH"
+  },
+  {
+    "id": 41,
+    "hebrew": "אליכין",
+    "english": "ELYAKHIN"
+  },
+  {
+    "id": 682,
+    "hebrew": "אליקים",
+    "english": "ELYAQIM"
+  },
+  {
+    "id": 204,
+    "hebrew": "אלישיב",
+    "english": "ELYASHIV"
+  },
+  {
+    "id": 772,
+    "hebrew": "אמונים",
+    "english": "EMUNIM"
+  },
+  {
+    "id": 687,
+    "hebrew": "עין איילה",
+    "english": "EN AYYALA"
+  },
+  {
+    "id": 436,
+    "hebrew": "עין דור",
+    "english": "EN DOR"
+  },
+  {
+    "id": 2042,
+    "hebrew": "עין גדי",
+    "english": "EN GEDI"
+  },
+  {
+    "id": 273,
+    "hebrew": "עין גב",
+    "english": "EN GEV"
+  },
+  {
+    "id": 1240,
+    "hebrew": "עין הבשור",
+    "english": "EN HABESOR"
+  },
+  {
+    "id": 367,
+    "hebrew": "עין העמק",
+    "english": "EN HAEMEQ"
+  },
+  {
+    "id": 167,
+    "hebrew": "עין החורש",
+    "english": "EN HAHORESH"
+  },
+  {
+    "id": 289,
+    "hebrew": "עין המפרץ",
+    "english": "EN HAMIFRAZ"
+  },
+  {
+    "id": 383,
+    "hebrew": "עין הנציב",
+    "english": "EN HANAZIV"
+  },
+  {
+    "id": 89,
+    "hebrew": "עין חרוד (איחוד)",
+    "english": "EN HAROD (IHUD)"
+  },
+  {
+    "id": 82,
+    "hebrew": "עין חרוד (מאוחד)",
+    "english": "EN HAROD(ME'UHAD)"
+  },
+  {
+    "id": 676,
+    "hebrew": "עין השלושה",
+    "english": "EN HASHELOSHA"
+  },
+  {
+    "id": 270,
+    "hebrew": "עין השופט",
+    "english": "EN HASHOFET"
+  },
+  {
+    "id": 1053,
+    "hebrew": "עין חצבה",
+    "english": "EN HAZEVA"
+  },
+  {
+    "id": 74,
+    "hebrew": "עין הוד",
+    "english": "EN HOD"
+  },
+  {
+    "id": 223,
+    "hebrew": "עין עירון",
+    "english": "EN IRON"
+  },
+  {
+    "id": 1056,
+    "hebrew": "עין כרם-ביס חקלאי",
+    "english": "EN KAREM-B.S.HAQLA'I"
+  },
+  {
+    "id": 426,
+    "hebrew": "עין כרמל",
+    "english": "EN KARMEL"
+  },
+  {
+    "id": 880,
+    "hebrew": "עין שריד",
+    "english": "EN SARID"
+  },
+  {
+    "id": 139,
+    "hebrew": "עין שמר",
+    "english": "EN SHEMER"
+  },
+  {
+    "id": 1251,
+    "hebrew": "עין תמר",
+    "english": "EN TAMAR"
+  },
+  {
+    "id": 157,
+    "hebrew": "עין ורד",
+    "english": "EN WERED"
+  },
+  {
+    "id": 813,
+    "hebrew": "עין יעקב",
+    "english": "EN YA'AQOV"
+  },
+  {
+    "id": 806,
+    "hebrew": "עין יהב",
+    "english": "EN YAHAV"
+  },
+  {
+    "id": 3904,
+    "hebrew": "עין ייטב",
+    "english": "EN YITAV"
+  },
+  {
+    "id": 4503,
+    "hebrew": "עין זיוון",
+    "english": "EN ZIWAN"
+  },
+  {
+    "id": 622,
+    "hebrew": "עין צורים",
+    "english": "EN ZURIM"
+  },
+  {
+    "id": 871,
+    "hebrew": "עינת",
+    "english": "ENAT"
+  },
+  {
+    "id": 3712,
+    "hebrew": "ענב",
+    "english": "ENAV"
+  },
+  {
+    "id": 714,
+    "hebrew": "ארז",
+    "english": "EREZ"
+  },
+  {
+    "id": 71,
+    "hebrew": "אשבול",
+    "english": "ESHBOL"
+  },
+  {
+    "id": 2021,
+    "hebrew": "אשל הנשיא",
+    "english": "ESHEL HANASI"
+  },
+  {
+    "id": 1188,
+    "hebrew": "אשחר",
+    "english": "ESHHAR"
+  },
+  {
+    "id": 3722,
+    "hebrew": "אשכולות",
+    "english": "ESHKOLOT"
+  },
+  {
+    "id": 740,
+    "hebrew": "אשתאול",
+    "english": "ESHTA'OL"
+  },
+  {
+    "id": 37,
+    "hebrew": "איתן",
+    "english": "ETAN"
+  },
+  {
+    "id": 886,
+    "hebrew": "איתנים",
+    "english": "ETANIM"
+  },
+  {
+    "id": 1298,
+    "hebrew": "אתגר",
+    "english": "ETGAR"
+  },
+  {
+    "id": 3880,
+    "hebrew": "עיבל",
+    "english": "EVAL"
+  },
+  {
+    "id": 1081,
+    "hebrew": "אבן מנחם",
+    "english": "EVEN MENAHEM"
+  },
+  {
+    "id": 783,
+    "hebrew": "אבן ספיר",
+    "english": "EVEN SAPPIR"
+  },
+  {
+    "id": 400,
+    "hebrew": "אבן שמואל",
+    "english": "EVEN SHEMU'EL"
+  },
+  {
+    "id": 182,
+    "hebrew": "אבן יהודה",
+    "english": "EVEN YEHUDA"
+  },
+  {
+    "id": 369,
+    "hebrew": "גלעד (אבן יצחק)",
+    "english": "EVEN YIZHAQ(GAL'ED)"
+  },
+  {
+    "id": 376,
+    "hebrew": "עברון",
+    "english": "EVRON"
+  },
+  {
+    "id": 716,
+    "hebrew": "אייל",
+    "english": "EYAL"
+  },
+  {
+    "id": 1149,
+    "hebrew": "עזר",
+    "english": "EZER"
+  },
+  {
+    "id": 328,
+    "hebrew": "עזוז",
+    "english": "EZUZ"
+  },
+  {
+    "id": 535,
+    "hebrew": "פסוטה",
+    "english": "FASSUTA"
+  },
+  {
+    "id": 537,
+    "hebrew": "פוריידיס",
+    "english": "FUREIDIS"
+  },
+  {
+    "id": 842,
+    "hebrew": "געש",
+    "english": "GA'ASH"
+  },
+  {
+    "id": 463,
+    "hebrew": "געתון",
+    "english": "GA'TON"
+  },
+  {
+    "id": 145,
+    "hebrew": "גדיש",
+    "english": "GADISH"
+  },
+  {
+    "id": 35,
+    "hebrew": "גדות",
+    "english": "GADOT"
+  },
+  {
+    "id": 393,
+    "hebrew": "גלאון",
+    "english": "GAL'ON"
+  },
+  {
+    "id": 1072,
+    "hebrew": "גן הדרום",
+    "english": "GAN HADAROM"
+  },
+  {
+    "id": 225,
+    "hebrew": "גן השומרון",
+    "english": "GAN HASHOMERON"
+  },
+  {
+    "id": 239,
+    "hebrew": "גן חיים",
+    "english": "GAN HAYYIM"
+  },
+  {
+    "id": 1274,
+    "hebrew": "גן נר",
+    "english": "GAN NER"
+  },
+  {
+    "id": 144,
+    "hebrew": "גן שלמה",
+    "english": "GAN SHELOMO"
+  },
+  {
+    "id": 72,
+    "hebrew": "גן שמואל",
+    "english": "GAN SHEMU'EL"
+  },
+  {
+    "id": 311,
+    "hebrew": "גן שורק",
+    "english": "GAN SOREQ"
+  },
+  {
+    "id": 166,
+    "hebrew": "גן יבנה",
+    "english": "GAN YAVNE"
+  },
+  {
+    "id": 734,
+    "hebrew": "גן יאשיה",
+    "english": "GAN YOSHIYYA"
+  },
+  {
+    "id": 218,
+    "hebrew": "גני עם",
+    "english": "GANNE AM"
+  },
+  {
+    "id": 1103,
+    "hebrew": "גני הדר",
+    "english": "GANNE HADAR"
+  },
+  {
+    "id": 3823,
+    "hebrew": "גני מודיעין",
+    "english": "GANNE MODIIN"
+  },
+  {
+    "id": 1371,
+    "hebrew": "גני טל",
+    "english": "GANNE TAL"
+  },
+  {
+    "id": 229,
+    "hebrew": "גני תקווה",
+    "english": "GANNE TIQWA"
+  },
+  {
+    "id": 862,
+    "hebrew": "גני יוחנן",
+    "english": "GANNE YOHANAN"
+  },
+  {
+    "id": 3758,
+    "hebrew": "גנים",
+    "english": "GANNIM"
+  },
+  {
+    "id": 836,
+    "hebrew": "גנות",
+    "english": "GANNOT"
+  },
+  {
+    "id": 549,
+    "hebrew": "גנות הדר",
+    "english": "GANNOT HADAR"
+  },
+  {
+    "id": 128,
+    "hebrew": "גת רימון",
+    "english": "GAT RIMMON"
+  },
+  {
+    "id": 340,
+    "hebrew": "גת (קיבוץ)",
+    "english": "GAT(QIBBUZ)"
+  },
+  {
+    "id": 457,
+    "hebrew": "גזית",
+    "english": "GAZIT"
+  },
+  {
+    "id": 706,
+    "hebrew": "גיאה",
+    "english": "GE'A"
+  },
+  {
+    "id": 853,
+    "hebrew": "גאליה",
+    "english": "GE'ALYA"
+  },
+  {
+    "id": 872,
+    "hebrew": "גאולי תימן",
+    "english": "GE'ULE TEMAN"
+  },
+  {
+    "id": 379,
+    "hebrew": "גאולים",
+    "english": "GE'ULIM"
+  },
+  {
+    "id": 2550,
+    "hebrew": "גדרה",
+    "english": "GEDERA"
+  },
+  {
+    "id": 39,
+    "hebrew": "גפן",
+    "english": "GEFEN"
+  },
+  {
+    "id": 346,
+    "hebrew": "גליל ים",
+    "english": "GELIL YAM"
+  },
+  {
+    "id": 1129,
+    "hebrew": "גרופית",
+    "english": "GEROFIT"
+  },
+  {
+    "id": 305,
+    "hebrew": "גשר",
+    "english": "GESHER"
+  },
+  {
+    "id": 574,
+    "hebrew": "גשר הזיו",
+    "english": "GESHER HAZIW"
+  },
+  {
+    "id": 4022,
+    "hebrew": "גשור",
+    "english": "GESHUR"
+  },
+  {
+    "id": 86,
+    "hebrew": "גבע",
+    "english": "GEVA"
+  },
+  {
+    "id": 683,
+    "hebrew": "גבע כרמל",
+    "english": "GEVA KARMEL"
+  },
+  {
+    "id": 3763,
+    "hebrew": "גבע בנימין",
+    "english": "GEVA BINYAMIN"
+  },
+  {
+    "id": 1344,
+    "hebrew": "גבעות בר",
+    "english": "GEVA'OT BAR"
+  },
+  {
+    "id": 342,
+    "hebrew": "גברעם",
+    "english": "GEVAR'AM"
+  },
+  {
+    "id": 133,
+    "hebrew": "גבת",
+    "english": "GEVAT"
+  },
+  {
+    "id": 424,
+    "hebrew": "גבים",
+    "english": "GEVIM"
+  },
+  {
+    "id": 352,
+    "hebrew": "גבולות",
+    "english": "GEVULOT"
+  },
+  {
+    "id": 370,
+    "hebrew": "גזר",
+    "english": "GEZER"
+  },
+  {
+    "id": 4501,
+    "hebrew": "ע'ג'ר",
+    "english": "GHAJAR"
+  },
+  {
+    "id": 196,
+    "hebrew": "גיבתון",
+    "english": "GIBBETON"
+  },
+  {
+    "id": 442,
+    "hebrew": "גדעונה",
+    "english": "GID'ONA"
+  },
+  {
+    "id": 736,
+    "hebrew": "גילת",
+    "english": "GILAT"
+  },
+  {
+    "id": 3606,
+    "hebrew": "גלגל",
+    "english": "GILGAL"
+  },
+  {
+    "id": 1204,
+    "hebrew": "גילון",
+    "english": "GILON"
+  },
+  {
+    "id": 745,
+    "hebrew": "גמזו",
+    "english": "GIMZO"
+  },
+  {
+    "id": 863,
+    "hebrew": "גינתון",
+    "english": "GINNATON"
+  },
+  {
+    "id": 92,
+    "hebrew": "גיניגר",
+    "english": "GINNEGAR"
+  },
+  {
+    "id": 262,
+    "hebrew": "גינוסר",
+    "english": "GINNOSAR"
+  },
+  {
+    "id": 1206,
+    "hebrew": "גיתה",
+    "english": "GITTA"
+  },
+  {
+    "id": 3613,
+    "hebrew": "גיתית",
+    "english": "GITTIT"
+  },
+  {
+    "id": 1293,
+    "hebrew": "גבעת אבני",
+    "english": "GIV'AT AVNI"
+  },
+  {
+    "id": 147,
+    "hebrew": "גבעת ברנר",
+    "english": "GIV'AT BRENNER"
+  },
+  {
+    "id": 1288,
+    "hebrew": "גבעת אלה",
+    "english": "GIV'AT ELA"
+  },
+  {
+    "id": 870,
+    "hebrew": "גבעת השלושה",
+    "english": "GIV'AT HASHELOSHA"
+  },
+  {
+    "id": 2018,
+    "hebrew": "גבעת חיים (איחוד)",
+    "english": "GIV'AT HAYYIM (IHUD)"
+  },
+  {
+    "id": 173,
+    "hebrew": "גבעת חיים (מאוחד)",
+    "english": "GIV'AT HAYYIM(ME'UHA"
+  },
+  {
+    "id": 207,
+    "hebrew": "גבעת חן",
+    "english": "GIV'AT HEN"
+  },
+  {
+    "id": 802,
+    "hebrew": "גבעת כח",
+    "english": "GIV'AT KOAH"
+  },
+  {
+    "id": 360,
+    "hebrew": "גבעת נילי",
+    "english": "GIV'AT NILI"
+  },
+  {
+    "id": 703,
+    "hebrew": "גבעת עוז",
+    "english": "GIV'AT OZ"
+  },
+  {
+    "id": 1077,
+    "hebrew": "גבעת שפירא",
+    "english": "GIV'AT SHAPPIRA"
+  },
+  {
+    "id": 566,
+    "hebrew": "גבעת שמש",
+    "english": "GIV'AT SHEMESH"
+  },
+  {
+    "id": 681,
+    "hebrew": "גבעת שמואל",
+    "english": "GIV'AT SHEMU'EL"
+  },
+  {
+    "id": 787,
+    "hebrew": "גבעת יערים",
+    "english": "GIV'AT YE'ARIM"
+  },
+  {
+    "id": 919,
+    "hebrew": "גבעת ישעיהו",
+    "english": "GIV'AT YESHA'YAHU"
+  },
+  {
+    "id": 4021,
+    "hebrew": "גבעת יואב",
+    "english": "GIV'AT YO'AV"
+  },
+  {
+    "id": 3730,
+    "hebrew": "גבעת זאב",
+    "english": "GIV'AT ZE'EV"
+  },
+  {
+    "id": 6300,
+    "hebrew": "גבעתיים",
+    "english": "GIV'ATAYIM"
+  },
+  {
+    "id": 793,
+    "hebrew": "גבעתי",
+    "english": "GIV'ATI"
+  },
+  {
+    "id": 2014,
+    "hebrew": "גבעולים",
+    "english": "GIV'OLIM"
+  },
+  {
+    "id": 3644,
+    "hebrew": "גבעון החדשה",
+    "english": "GIV'ON HAHADASHA"
+  },
+  {
+    "id": 1362,
+    "hebrew": "גבעות עדן",
+    "english": "GIV'OT EDEN"
+  },
+  {
+    "id": 3862,
+    "hebrew": "גבעות הרואה",
+    "english": "GIV'OT HARO'E"
+  },
+  {
+    "id": 1043,
+    "hebrew": "גיזו",
+    "english": "GIZO"
+  },
+  {
+    "id": 3893,
+    "hebrew": "גודר",
+    "english": "GODER"
+  },
+  {
+    "id": 852,
+    "hebrew": "גונן",
+    "english": "GONEN"
+  },
+  {
+    "id": 755,
+    "hebrew": "גורן",
+    "english": "GOREN"
+  },
+  {
+    "id": 1219,
+    "hebrew": "גורנות הגליל",
+    "english": "GORNOT HAGALIL"
+  },
+  {
+    "id": 3783,
+    "hebrew": "גבעות",
+    "english": "GVA'OT"
+  },
+  {
+    "id": 675,
+    "hebrew": "הבונים",
+    "english": "HABONIM"
+  },
+  {
+    "id": 4026,
+    "hebrew": "חד-נס",
+    "english": "HAD-NES"
+  },
+  {
+    "id": 191,
+    "hebrew": "הדר עם",
+    "english": "HADAR AM"
+  },
+  {
+    "id": 6500,
+    "hebrew": "חדרה",
+    "english": "HADERA"
+  },
+  {
+    "id": 618,
+    "hebrew": "חדיד",
+    "english": "HADID"
+  },
+  {
+    "id": 363,
+    "hebrew": "חפץ חיים",
+    "english": "HAFEZ HAYYIM"
+  },
+  {
+    "id": 3764,
+    "hebrew": "חגי",
+    "english": "HAGGAI"
+  },
+  {
+    "id": 717,
+    "hebrew": "חגור",
+    "english": "HAGOR"
+  },
+  {
+    "id": 356,
+    "hebrew": "הגושרים",
+    "english": "HAGOSHERIM"
+  },
+  {
+    "id": 434,
+    "hebrew": "החותרים",
+    "english": "HAHOTERIM"
+  },
+  {
+    "id": 4000,
+    "hebrew": "חיפה",
+    "english": "HAIFA"
+  },
+  {
+    "id": 1272,
+    "hebrew": "חלוץ",
+    "english": "HALUZ"
+  },
+  {
+    "id": 377,
+    "hebrew": "המעפיל",
+    "english": "HAMA'PIL"
+  },
+  {
+    "id": 343,
+    "hebrew": "חמדיה",
+    "english": "HAMADYA"
+  },
+  {
+    "id": 993,
+    "hebrew": "חמאם",
+    "english": "HAMAM"
+  },
+  {
+    "id": 3609,
+    "hebrew": "חמרה",
+    "english": "HAMRA"
+  },
+  {
+    "id": 280,
+    "hebrew": "חניתה",
+    "english": "HANITA"
+  },
+  {
+    "id": 1257,
+    "hebrew": "חנתון",
+    "english": "HANNATON"
+  },
+  {
+    "id": 807,
+    "hebrew": "חניאל",
+    "english": "HANNI'EL"
+  },
+  {
+    "id": 423,
+    "hebrew": "העוגן",
+    "english": "HAOGEN"
+  },
+  {
+    "id": 702,
+    "hebrew": "האון",
+    "english": "HAON"
+  },
+  {
+    "id": 3769,
+    "hebrew": "הר אדר",
+    "english": "HAR ADAR"
+  },
+  {
+    "id": 1261,
+    "hebrew": "הר עמשא",
+    "english": "HAR AMASA"
+  },
+  {
+    "id": 3603,
+    "hebrew": "הר גילה",
+    "english": "HAR GILLO"
+  },
+  {
+    "id": 464,
+    "hebrew": "הראל",
+    "english": "HAR'EL"
+  },
+  {
+    "id": 1203,
+    "hebrew": "הררית",
+    "english": "HARARIT"
+  },
+  {
+    "id": 1209,
+    "hebrew": "חרשים",
+    "english": "HARASHIM"
+  },
+  {
+    "id": 1249,
+    "hebrew": "הרדוף",
+    "english": "HARDUF"
+  },
+  {
+    "id": 3870,
+    "hebrew": "חרשה",
+    "english": "HARESHA"
+  },
+  {
+    "id": 1247,
+    "hebrew": "חריש",
+    "english": "HARISH"
+  },
+  {
+    "id": 1024,
+    "hebrew": "חרוצים",
+    "english": "HARUZIM"
+  },
+  {
+    "id": 3770,
+    "hebrew": "חשמונאים",
+    "english": "HASHMONA'IM"
+  },
+  {
+    "id": 677,
+    "hebrew": "הסוללים",
+    "english": "HASOLELIM"
+  },
+  {
+    "id": 4005,
+    "hebrew": "חספין",
+    "english": "HASPIN"
+  },
+  {
+    "id": 235,
+    "hebrew": "חבצלת השרון",
+    "english": "HAVAZZELET HASHARON"
+  },
+  {
+    "id": 1169,
+    "hebrew": "הוואשלה (שבט)",
+    "english": "HAWASHLA"
+  },
+  {
+    "id": 684,
+    "hebrew": "היוגב",
+    "english": "HAYOGEV"
+  },
+  {
+    "id": 700,
+    "hebrew": "חצב",
+    "english": "HAZAV"
+  },
+  {
+    "id": 397,
+    "hebrew": "חצרים",
+    "english": "HAZERIM"
+  },
+  {
+    "id": 13,
+    "hebrew": "חצבה",
+    "english": "HAZEVA"
+  },
+  {
+    "id": 1047,
+    "hebrew": "חזון",
+    "english": "HAZON"
+  },
+  {
+    "id": 2034,
+    "hebrew": "חצור הגלילית",
+    "english": "HAZOR HAGELILIT"
+  },
+  {
+    "id": 406,
+    "hebrew": "חצור-אשדוד",
+    "english": "HAZOR-ASHDOD"
+  },
+  {
+    "id": 307,
+    "hebrew": "הזורעים",
+    "english": "HAZORE'IM"
+  },
+  {
+    "id": 250,
+    "hebrew": "הזורע",
+    "english": "HAZOREA"
+  },
+  {
+    "id": 90,
+    "hebrew": "חפצי-בה",
+    "english": "HEFZI-BAH"
+  },
+  {
+    "id": 820,
+    "hebrew": "חלץ",
+    "english": "HELEZ"
+  },
+  {
+    "id": 801,
+    "hebrew": "חמד",
+    "english": "HEMED"
+  },
+  {
+    "id": 422,
+    "hebrew": "חרב לאת",
+    "english": "HEREV LE'ET"
+  },
+  {
+    "id": 3717,
+    "hebrew": "חרמש",
+    "english": "HERMESH"
+  },
+  {
+    "id": 162,
+    "hebrew": "חירות",
+    "english": "HERUT"
+  },
+  {
+    "id": 6400,
+    "hebrew": "הרצליה",
+    "english": "HERZELIYYA"
+  },
+  {
+    "id": 1110,
+    "hebrew": "חבר",
+    "english": "HEVER"
+  },
+  {
+    "id": 219,
+    "hebrew": "חיבת ציון",
+    "english": "HIBBAT ZIYYON"
+  },
+  {
+    "id": 1208,
+    "hebrew": "הילה",
+    "english": "HILLA"
+  },
+  {
+    "id": 3643,
+    "hebrew": "חיננית",
+    "english": "HINNANIT"
+  },
+  {
+    "id": 9700,
+    "hebrew": "הוד השרון",
+    "english": "HOD HASHARON"
+  },
+  {
+    "id": 1322,
+    "hebrew": "הודיות",
+    "english": "HODAYOT"
+  },
+  {
+    "id": 726,
+    "hebrew": "הודיה",
+    "english": "HODIYYA"
+  },
+  {
+    "id": 115,
+    "hebrew": "חופית",
+    "english": "HOFIT"
+  },
+  {
+    "id": 205,
+    "hebrew": "חגלה",
+    "english": "HOGLA"
+  },
+  {
+    "id": 1239,
+    "hebrew": "חולית",
+    "english": "HOLIT"
+  },
+  {
+    "id": 6600,
+    "hebrew": "חולון",
+    "english": "HOLON"
+  },
+  {
+    "id": 3642,
+    "hebrew": "חומש",
+    "english": "HOMESH"
+  },
+  {
+    "id": 355,
+    "hebrew": "חורשים",
+    "english": "HORESHIM"
+  },
+  {
+    "id": 662,
+    "hebrew": "חוסן",
+    "english": "HOSEN"
+  },
+  {
+    "id": 1186,
+    "hebrew": "הושעיה",
+    "english": "HOSHA'AYA"
+  },
+  {
+    "id": 948,
+    "hebrew": "חוג'ייראת (ד'הרה)",
+    "english": "HUJEIRAT (DAHRA)"
+  },
+  {
+    "id": 253,
+    "hebrew": "חולתה",
+    "english": "HULATA"
+  },
+  {
+    "id": 160,
+    "hebrew": "חולדה",
+    "english": "HULDA"
+  },
+  {
+    "id": 374,
+    "hebrew": "חוקוק",
+    "english": "HUQOQ"
+  },
+  {
+    "id": 1303,
+    "hebrew": "חורה",
+    "english": "HURA"
+  },
+  {
+    "id": 496,
+    "hebrew": "חורפיש",
+    "english": "HURFEISH"
+  },
+  {
+    "id": 1332,
+    "hebrew": "חוסנייה",
+    "english": "HUSSNIYYA"
+  },
+  {
+    "id": 956,
+    "hebrew": "הוזייל (שבט)",
+    "english": "HUZAYYEL"
+  },
+  {
+    "id": 529,
+    "hebrew": "אעבלין",
+    "english": "I'BILLIN"
+  },
+  {
+    "id": 3891,
+    "hebrew": "איבי הנחל",
+    "english": "IBBE HANAHAL"
+  },
+  {
+    "id": 338,
+    "hebrew": "איבים",
+    "english": "IBBIM"
+  },
+  {
+    "id": 652,
+    "hebrew": "אבטין",
+    "english": "IBTIN"
+  },
+  {
+    "id": 1175,
+    "hebrew": "עידן",
+    "english": "IDDAN"
+  },
+  {
+    "id": 478,
+    "hebrew": "אכסאל",
+    "english": "IKSAL"
+  },
+  {
+    "id": 49,
+    "hebrew": "אילניה",
+    "english": "ILANIYYA"
+  },
+  {
+    "id": 511,
+    "hebrew": "עילוט",
+    "english": "ILUT"
+  },
+  {
+    "id": 3660,
+    "hebrew": "עמנואל",
+    "english": "IMMANU'EL"
+  },
+  {
+    "id": 1187,
+    "hebrew": "עיר אובות",
+    "english": "IR OVOT"
+  },
+  {
+    "id": 1336,
+    "hebrew": "אירוס",
+    "english": "IRUS"
+  },
+  {
+    "id": 534,
+    "hebrew": "עספיא",
+    "english": "ISIFYA"
+  },
+  {
+    "id": 3762,
+    "hebrew": "איתמר",
+    "english": "ITAMAR"
+  },
+  {
+    "id": 628,
+    "hebrew": "ג'ת",
+    "english": "JAAT"
+  },
+  {
+    "id": 627,
+    "hebrew": "ג'לג'וליה",
+    "english": "JALJULYE"
+  },
+  {
+    "id": 3000,
+    "hebrew": "ירושלים",
+    "english": "JERUSALEM"
+  },
+  {
+    "id": 487,
+    "hebrew": "ג'ש (גוש חלב)",
+    "english": "JISH(GUSH HALAV)"
+  },
+  {
+    "id": 541,
+    "hebrew": "ג'סר א-זרקא",
+    "english": "JISR AZ-ZARQA"
+  },
+  {
+    "id": 1292,
+    "hebrew": "ג'דיידה-מכר",
+    "english": "JUDEIDE-MAKER"
+  },
+  {
+    "id": 485,
+    "hebrew": "ג'ולס",
+    "english": "JULIS"
+  },
+  {
+    "id": 976,
+    "hebrew": "ג'נאביב (שבט)",
+    "english": "JUNNABIB"
+  },
+  {
+    "id": 978,
+    "hebrew": "כעביה-טבאש-חג'אג'רה",
+    "english": "KA'ABIYYE-TABBASH-HA"
+  },
+  {
+    "id": 576,
+    "hebrew": "כברי",
+    "english": "KABRI"
+  },
+  {
+    "id": 504,
+    "hebrew": "כאבול",
+    "english": "KABUL"
+  },
+  {
+    "id": 3729,
+    "hebrew": "כדים",
+    "english": "KADDIM"
+  },
+  {
+    "id": 1338,
+    "hebrew": "כדיתה",
+    "english": "KADDITA"
+  },
+  {
+    "id": 371,
+    "hebrew": "כדורי",
+    "english": "KADOORIE"
+  },
+  {
+    "id": 633,
+    "hebrew": "כפר ברא",
+    "english": "KAFAR BARA"
+  },
+  {
+    "id": 508,
+    "hebrew": "כפר כמא",
+    "english": "KAFAR KAMA"
+  },
+  {
+    "id": 509,
+    "hebrew": "כפר כנא",
+    "english": "KAFAR KANNA"
+  },
+  {
+    "id": 510,
+    "hebrew": "כפר מנדא",
+    "english": "KAFAR MANDA"
+  },
+  {
+    "id": 512,
+    "hebrew": "כפר מצר",
+    "english": "KAFAR MISR"
+  },
+  {
+    "id": 654,
+    "hebrew": "כפר קרע",
+    "english": "KAFAR QARA"
+  },
+  {
+    "id": 634,
+    "hebrew": "כפר קאסם",
+    "english": "KAFAR QASEM"
+  },
+  {
+    "id": 507,
+    "hebrew": "כפר יאסיף",
+    "english": "KAFAR YASIF"
+  },
+  {
+    "id": 1210,
+    "hebrew": "כחל",
+    "english": "KAHAL"
+  },
+  {
+    "id": 1229,
+    "hebrew": "כלנית",
+    "english": "KALLANIT"
+  },
+  {
+    "id": 1201,
+    "hebrew": "כמון",
+    "english": "KAMMON"
+  },
+  {
+    "id": 4028,
+    "hebrew": "כנף",
+    "english": "KANAF"
+  },
+  {
+    "id": 3902,
+    "hebrew": "כנפי שחר",
+    "english": "KANFE SHAHAR"
+  },
+  {
+    "id": 2006,
+    "hebrew": "כנות",
+    "english": "KANNOT"
+  },
+  {
+    "id": 505,
+    "hebrew": "כאוכב אבו אל-היג'א",
+    "english": "KAOKAB ABU AL-HIJA"
+  },
+  {
+    "id": 1285,
+    "hebrew": "כרכום",
+    "english": "KARKOM"
+  },
+  {
+    "id": 1374,
+    "hebrew": "כרמי קטיף",
+    "english": "KARME QATIF"
+  },
+  {
+    "id": 1264,
+    "hebrew": "כרמי יוסף",
+    "english": "KARME YOSEF"
+  },
+  {
+    "id": 3766,
+    "hebrew": "כרמי צור",
+    "english": "KARME ZUR"
+  },
+  {
+    "id": 3656,
+    "hebrew": "כרמל",
+    "english": "KARMEL"
+  },
+  {
+    "id": 1139,
+    "hebrew": "כרמיאל",
+    "english": "KARMI'EL"
+  },
+  {
+    "id": 768,
+    "hebrew": "כרמיה",
+    "english": "KARMIYYA"
+  },
+  {
+    "id": 3895,
+    "hebrew": "קדם ערבה",
+    "english": "KEDEM ARAVA"
+  },
+  {
+    "id": 3638,
+    "hebrew": "כפר אדומים",
+    "english": "KEFAR ADUMMIM"
+  },
+  {
+    "id": 690,
+    "hebrew": "כפר אחים",
+    "english": "KEFAR AHIM"
+  },
+  {
+    "id": 857,
+    "hebrew": "כפר אביב",
+    "english": "KEFAR AVIV"
+  },
+  {
+    "id": 875,
+    "hebrew": "כפר עבודה",
+    "english": "KEFAR AVODA"
+  },
+  {
+    "id": 845,
+    "hebrew": "כפר עזה",
+    "english": "KEFAR AZZA"
+  },
+  {
+    "id": 132,
+    "hebrew": "כפר ברוך",
+    "english": "KEFAR BARUKH"
+  },
+  {
+    "id": 220,
+    "hebrew": "כפר ביאליק",
+    "english": "KEFAR BIALIK"
+  },
+  {
+    "id": 177,
+    "hebrew": "כפר בילו",
+    "english": "KEFAR BILU"
+  },
+  {
+    "id": 2010,
+    "hebrew": "כפר בן נון",
+    "english": "KEFAR BIN NUN"
+  },
+  {
+    "id": 357,
+    "hebrew": "כפר בלום",
+    "english": "KEFAR BLUM"
+  },
+  {
+    "id": 707,
+    "hebrew": "כפר דניאל",
+    "english": "KEFAR DANIYYEL"
+  },
+  {
+    "id": 3488,
+    "hebrew": "כפר עציון",
+    "english": "KEFAR EZYON"
+  },
+  {
+    "id": 427,
+    "hebrew": "כפר גלים",
+    "english": "KEFAR GALLIM"
+  },
+  {
+    "id": 106,
+    "hebrew": "כפר גדעון",
+    "english": "KEFAR GID'ON"
+  },
+  {
+    "id": 76,
+    "hebrew": "כפר גלעדי",
+    "english": "KEFAR GIL'ADI"
+  },
+  {
+    "id": 310,
+    "hebrew": "כפר גליקסון",
+    "english": "KEFAR GLIKSON"
+  },
+  {
+    "id": 696,
+    "hebrew": "כפר חבד",
+    "english": "KEFAR HABAD"
+  },
+  {
+    "id": 192,
+    "hebrew": "כפר החורש",
+    "english": "KEFAR HAHORESH"
+  },
+  {
+    "id": 254,
+    "hebrew": "כפר המכבי",
+    "english": "KEFAR HAMAKKABI"
+  },
+  {
+    "id": 582,
+    "hebrew": "כפר הנגיד",
+    "english": "KEFAR HANAGID"
+  },
+  {
+    "id": 1297,
+    "hebrew": "כפר חנניה",
+    "english": "KEFAR HANANYA"
+  },
+  {
+    "id": 443,
+    "hebrew": "כפר הנשיא",
+    "english": "KEFAR HANASI"
+  },
+  {
+    "id": 890,
+    "hebrew": "כפר הנוער הדתי",
+    "english": "KEFAR HANO'AR HADATI"
+  },
+  {
+    "id": 3796,
+    "hebrew": "כפר האורנים",
+    "english": "KEFAR HAORANIM"
+  },
+  {
+    "id": 888,
+    "hebrew": "כפר הריף",
+    "english": "KEFAR HARIF"
+  },
+  {
+    "id": 217,
+    "hebrew": "כפר הראה",
+    "english": "KEFAR HARO'E"
+  },
+  {
+    "id": 4004,
+    "hebrew": "כפר חרוב",
+    "english": "KEFAR HARUV"
+  },
+  {
+    "id": 112,
+    "hebrew": "כפר חסידים א'",
+    "english": "KEFAR HASIDIM ALEF"
+  },
+  {
+    "id": 889,
+    "hebrew": "כפר חסידים ב'",
+    "english": "KEFAR HASIDIM BET"
+  },
+  {
+    "id": 193,
+    "hebrew": "כפר חיים",
+    "english": "KEFAR HAYYIM"
+  },
+  {
+    "id": 187,
+    "hebrew": "כפר הס",
+    "english": "KEFAR HESS"
+  },
+  {
+    "id": 255,
+    "hebrew": "כפר חיטים",
+    "english": "KEFAR HITTIM"
+  },
+  {
+    "id": 609,
+    "hebrew": "כפר חושן",
+    "english": "KEFAR HOSHEN"
+  },
+  {
+    "id": 388,
+    "hebrew": "כפר קיש",
+    "english": "KEFAR KISH"
+  },
+  {
+    "id": 98,
+    "hebrew": "כפר מלל",
+    "english": "KEFAR MALAL"
+  },
+  {
+    "id": 297,
+    "hebrew": "כפר מסריק",
+    "english": "KEFAR MASARYK"
+  },
+  {
+    "id": 1095,
+    "hebrew": "כפר מימון",
+    "english": "KEFAR MAYMON"
+  },
+  {
+    "id": 274,
+    "hebrew": "כפר מנחם",
+    "english": "KEFAR MENAHEM"
+  },
+  {
+    "id": 387,
+    "hebrew": "כפר מונש",
+    "english": "KEFAR MONASH"
+  },
+  {
+    "id": 764,
+    "hebrew": "כפר מרדכי",
+    "english": "KEFAR MORDEKHAY"
+  },
+  {
+    "id": 316,
+    "hebrew": "כפר נטר",
+    "english": "KEFAR NETTER"
+  },
+  {
+    "id": 189,
+    "hebrew": "כפר פינס",
+    "english": "KEFAR PINES"
+  },
+  {
+    "id": 579,
+    "hebrew": "כפר ראש הנקרה",
+    "english": "KEFAR ROSH HANIQRA"
+  },
+  {
+    "id": 1130,
+    "hebrew": "כפר רוזנואלד (זרעית)",
+    "english": "KEFAR ROZENWALD(ZAR."
+  },
+  {
+    "id": 295,
+    "hebrew": "כפר רופין",
+    "english": "KEFAR RUPPIN"
+  },
+  {
+    "id": 1166,
+    "hebrew": "כפר רות",
+    "english": "KEFAR RUT"
+  },
+  {
+    "id": 6900,
+    "hebrew": "כפר סבא",
+    "english": "KEFAR SAVA"
+  },
+  {
+    "id": 605,
+    "hebrew": "כפר שמאי",
+    "english": "KEFAR SHAMMAY"
+  },
+  {
+    "id": 267,
+    "hebrew": "כפר שמריהו",
+    "english": "KEFAR SHEMARYAHU"
+  },
+  {
+    "id": 743,
+    "hebrew": "כפר שמואל",
+    "english": "KEFAR SHEMU'EL"
+  },
+  {
+    "id": 107,
+    "hebrew": "כפר סילבר",
+    "english": "KEFAR SILVER"
+  },
+  {
+    "id": 249,
+    "hebrew": "כפר סירקין",
+    "english": "KEFAR SIRKIN"
+  },
+  {
+    "id": 345,
+    "hebrew": "כפר סאלד",
+    "english": "KEFAR SZOLD"
+  },
+  {
+    "id": 3572,
+    "hebrew": "כפר תפוח",
+    "english": "KEFAR TAPPUAH"
+  },
+  {
+    "id": 47,
+    "hebrew": "כפר תבור",
+    "english": "KEFAR TAVOR"
+  },
+  {
+    "id": 673,
+    "hebrew": "כפר טרומן",
+    "english": "KEFAR TRUMAN"
+  },
+  {
+    "id": 364,
+    "hebrew": "כפר אוריה",
+    "english": "KEFAR URIYYA"
+  },
+  {
+    "id": 190,
+    "hebrew": "כפר ויתקין",
+    "english": "KEFAR VITKIN"
+  },
+  {
+    "id": 320,
+    "hebrew": "כפר ורבורג",
+    "english": "KEFAR WARBURG"
+  },
+  {
+    "id": 1263,
+    "hebrew": "כפר ורדים",
+    "english": "KEFAR WERADIM"
+  },
+  {
+    "id": 170,
+    "hebrew": "כפר יעבץ",
+    "english": "KEFAR YA'BEZ"
+  },
+  {
+    "id": 85,
+    "hebrew": "כפר יחזקאל",
+    "english": "KEFAR YEHEZQEL"
+  },
+  {
+    "id": 140,
+    "hebrew": "כפר יהושע",
+    "english": "KEFAR YEHOSHUA"
+  },
+  {
+    "id": 168,
+    "hebrew": "כפר יונה",
+    "english": "KEFAR YONA"
+  },
+  {
+    "id": 786,
+    "hebrew": "כפר זיתים",
+    "english": "KEFAR ZETIM"
+  },
+  {
+    "id": 1325,
+    "hebrew": "כפר זוהרים",
+    "english": "KEFAR ZOHARIM"
+  },
+  {
+    "id": 1183,
+    "hebrew": "כליל",
+    "english": "KELIL"
+  },
+  {
+    "id": 1291,
+    "hebrew": "כמהין",
+    "english": "KEMEHIN"
+  },
+  {
+    "id": 1198,
+    "hebrew": "כרמים",
+    "english": "KERAMIM"
+  },
+  {
+    "id": 88,
+    "hebrew": "כרם בן שמן",
+    "english": "KEREM BEN SHEMEN"
+  },
+  {
+    "id": 664,
+    "hebrew": "כרם בן זמרה",
+    "english": "KEREM BEN ZIMRA"
+  },
+  {
+    "id": 1094,
+    "hebrew": "כרם ביבנה (ישיבה)",
+    "english": "KEREM BEYAVNE"
+  },
+  {
+    "id": 580,
+    "hebrew": "כרם מהרל",
+    "english": "KEREM MAHARAL"
+  },
+  {
+    "id": 3889,
+    "hebrew": "כרם רעים",
+    "english": "KEREM RE'IM"
+  },
+  {
+    "id": 1085,
+    "hebrew": "כרם שלום",
+    "english": "KEREM SHALOM"
+  },
+  {
+    "id": 859,
+    "hebrew": "כסלון",
+    "english": "KESALON"
+  },
+  {
+    "id": 986,
+    "hebrew": "ח'ואלד (שבט)",
+    "english": "KHAWALED"
+  },
+  {
+    "id": 1321,
+    "hebrew": "ח'ואלד",
+    "english": "KHAWALED"
+  },
+  {
+    "id": 63,
+    "hebrew": "כנרת (מושבה)",
+    "english": "KINNERET(MOSHAVA)"
+  },
+  {
+    "id": 57,
+    "hebrew": "כנרת (קבוצה)",
+    "english": "KINNERET(QEVUZA)"
+  },
+  {
+    "id": 1153,
+    "hebrew": "כישור",
+    "english": "KISHOR"
+  },
+  {
+    "id": 1296,
+    "hebrew": "כסרא-סמיע",
+    "english": "KISRA-SUMEI"
+  },
+  {
+    "id": 840,
+    "hebrew": "כיסופים",
+    "english": "KISSUFIM"
+  },
+  {
+    "id": 1224,
+    "hebrew": "כוכב יאיר-צור יגאל",
+    "english": "KOCHAV YAIR TSUR YI"
+  },
+  {
+    "id": 1367,
+    "hebrew": "כחלה",
+    "english": "KOCHLEA"
+  },
+  {
+    "id": 3564,
+    "hebrew": "כוכב השחר",
+    "english": "KOKHAV HASHAHAR"
+  },
+  {
+    "id": 824,
+    "hebrew": "כוכב מיכאל",
+    "english": "KOKHAV MIKHA'EL"
+  },
+  {
+    "id": 3779,
+    "hebrew": "כוכב יעקב",
+    "english": "KOKHAV YA'AQOV"
+  },
+  {
+    "id": 1252,
+    "hebrew": "כורזים",
+    "english": "KORAZIM"
+  },
+  {
+    "id": 1059,
+    "hebrew": "כסיפה",
+    "english": "KUSEIFE"
+  },
+  {
+    "id": 2023,
+    "hebrew": "להב",
+    "english": "LAHAV"
+  },
+  {
+    "id": 380,
+    "hebrew": "להבות הבשן",
+    "english": "LAHAVOT HABASHAN"
+  },
+  {
+    "id": 715,
+    "hebrew": "להבות חביבה",
+    "english": "LAHAVOT HAVIVA"
+  },
+  {
+    "id": 24,
+    "hebrew": "לכיש",
+    "english": "LAKHISH"
+  },
+  {
+    "id": 1310,
+    "hebrew": "לפיד",
+    "english": "LAPPID"
+  },
+  {
+    "id": 1173,
+    "hebrew": "לפידות",
+    "english": "LAPPIDOT"
+  },
+  {
+    "id": 1060,
+    "hebrew": "לקיה",
+    "english": "LAQYE"
+  },
+  {
+    "id": 585,
+    "hebrew": "לביא",
+    "english": "LAVI"
+  },
+  {
+    "id": 1207,
+    "hebrew": "לבון",
+    "english": "LAVON"
+  },
+  {
+    "id": 1271,
+    "hebrew": "להבים",
+    "english": "LEHAVIM"
+  },
+  {
+    "id": 3901,
+    "hebrew": "לחי",
+    "english": "LEHI"
+  },
+  {
+    "id": 3892,
+    "hebrew": "לשם",
+    "english": "LESHEM"
+  },
+  {
+    "id": 1114,
+    "hebrew": "שריגים (לי-און)",
+    "english": "LI-ON"
+  },
+  {
+    "id": 674,
+    "hebrew": "לימן",
+    "english": "LIMAN"
+  },
+  {
+    "id": 1230,
+    "hebrew": "לבנים",
+    "english": "LIVNIM"
+  },
+  {
+    "id": 7000,
+    "hebrew": "לוד",
+    "english": "LOD"
+  },
+  {
+    "id": 595,
+    "hebrew": "לוחמי הגיטאות",
+    "english": "LOHAME HAGETA'OT"
+  },
+  {
+    "id": 1255,
+    "hebrew": "לוטן",
+    "english": "LOTAN"
+  },
+  {
+    "id": 1171,
+    "hebrew": "לוטם",
+    "english": "LOTEM"
+  },
+  {
+    "id": 52,
+    "hebrew": "לוזית",
+    "english": "LUZIT"
+  },
+  {
+    "id": 678,
+    "hebrew": "מעגן",
+    "english": "MA'AGAN"
+  },
+  {
+    "id": 694,
+    "hebrew": "מעגן מיכאל",
+    "english": "MA'AGAN MIKHA'EL"
+  },
+  {
+    "id": 3616,
+    "hebrew": "מעלה אדומים",
+    "english": "MA'ALE ADUMMIM"
+  },
+  {
+    "id": 3653,
+    "hebrew": "מעלה עמוס",
+    "english": "MA'ALE AMOS"
+  },
+  {
+    "id": 3608,
+    "hebrew": "מעלה אפרים",
+    "english": "MA'ALE EFRAYIM"
+  },
+  {
+    "id": 4008,
+    "hebrew": "מעלה גמלא",
+    "english": "MA'ALE GAMLA"
+  },
+  {
+    "id": 1127,
+    "hebrew": "מעלה גלבוע",
+    "english": "MA'ALE GILBOA"
+  },
+  {
+    "id": 286,
+    "hebrew": "מעלה החמישה",
+    "english": "MA'ALE HAHAMISHA"
+  },
+  {
+    "id": 1327,
+    "hebrew": "מעלה עירון",
+    "english": "MA'ALE IRON"
+  },
+  {
+    "id": 3752,
+    "hebrew": "מעלה לבונה",
+    "english": "MA'ALE LEVONA"
+  },
+  {
+    "id": 3651,
+    "hebrew": "מעלה מכמש",
+    "english": "MA'ALE MIKHMAS"
+  },
+  {
+    "id": 1063,
+    "hebrew": "מעלות-תרשיחא",
+    "english": "MA'ALOT-TARSHIHA"
+  },
+  {
+    "id": 344,
+    "hebrew": "מענית",
+    "english": "MA'ANIT"
+  },
+  {
+    "id": 230,
+    "hebrew": "מעש",
+    "english": "MA'AS"
+  },
+  {
+    "id": 197,
+    "hebrew": "מעברות",
+    "english": "MA'BAROT"
+  },
+  {
+    "id": 1082,
+    "hebrew": "מעגלים",
+    "english": "MA'GALIM"
+  },
+  {
+    "id": 3657,
+    "hebrew": "מעון",
+    "english": "MA'ON"
+  },
+  {
+    "id": 2055,
+    "hebrew": "מאור",
+    "english": "MA'OR"
+  },
+  {
+    "id": 3879,
+    "hebrew": "מעוז",
+    "english": "MA'OZ"
+  },
+  {
+    "id": 272,
+    "hebrew": "מעוז חיים",
+    "english": "MA'OZ HAYYIM"
+  },
+  {
+    "id": 416,
+    "hebrew": "מעין ברוך",
+    "english": "MA'YAN BARUKH"
+  },
+  {
+    "id": 290,
+    "hebrew": "מעין צבי",
+    "english": "MA'YAN ZEVI"
+  },
+  {
+    "id": 1080,
+    "hebrew": "מבועים",
+    "english": "MABBU'IM"
+  },
+  {
+    "id": 695,
+    "hebrew": "מגן",
+    "english": "MAGEN"
+  },
+  {
+    "id": 1155,
+    "hebrew": "מגן שאול",
+    "english": "MAGEN SHA'UL"
+  },
+  {
+    "id": 375,
+    "hebrew": "מגל",
+    "english": "MAGGAL"
+  },
+  {
+    "id": 722,
+    "hebrew": "מגשימים",
+    "english": "MAGSHIMIM"
+  },
+  {
+    "id": 308,
+    "hebrew": "מחניים",
+    "english": "MAHANAYIM"
+  },
+  {
+    "id": 1262,
+    "hebrew": "צוקים",
+    "english": "MAHANE BILDAD"
+  },
+  {
+    "id": 1411,
+    "hebrew": "מחנה הילה",
+    "english": "MAHANE HILLA"
+  },
+  {
+    "id": 1414,
+    "hebrew": "מחנה מרים",
+    "english": "MAHANE MIRYAM"
+  },
+  {
+    "id": 1418,
+    "hebrew": "מחנה טלי",
+    "english": "MAHANE TALI"
+  },
+  {
+    "id": 1412,
+    "hebrew": "מחנה תל נוף",
+    "english": "MAHANE TEL NOF"
+  },
+  {
+    "id": 1415,
+    "hebrew": "מחנה יפה",
+    "english": "MAHANE YAFA"
+  },
+  {
+    "id": 1196,
+    "hebrew": "מחנה יתיר",
+    "english": "MAHANE YATTIR"
+  },
+  {
+    "id": 1413,
+    "hebrew": "מחנה יהודית",
+    "english": "MAHANE YEHUDIT"
+  },
+  {
+    "id": 1416,
+    "hebrew": "מחנה יוכבד",
+    "english": "MAHANE YOKHVED"
+  },
+  {
+    "id": 776,
+    "hebrew": "מחסיה",
+    "english": "MAHSEYA"
+  },
+  {
+    "id": 516,
+    "hebrew": "מג'ד אל-כרום",
+    "english": "MAJD AL-KURUM"
+  },
+  {
+    "id": 4201,
+    "hebrew": "מג'דל שמס",
+    "english": "MAJDAL SHAMS"
+  },
+  {
+    "id": 1343,
+    "hebrew": "מכחול",
+    "english": "MAKCHUL"
+  },
+  {
+    "id": 3863,
+    "hebrew": "מלאכי השלום",
+    "english": "MAL'AKHE HASHLOM"
+  },
+  {
+    "id": 596,
+    "hebrew": "מלכיה",
+    "english": "MALKIYYA"
+  },
+  {
+    "id": 1174,
+    "hebrew": "מנוף",
+    "english": "MANOF"
+  },
+  {
+    "id": 1205,
+    "hebrew": "מנות",
+    "english": "MANOT"
+  },
+  {
+    "id": 994,
+    "hebrew": "מנשית זבדה",
+    "english": "MANSHIYYET ZABDA"
+  },
+  {
+    "id": 843,
+    "hebrew": "מרגליות",
+    "english": "MARGALIYYOT"
+  },
+  {
+    "id": 4203,
+    "hebrew": "מסעדה",
+    "english": "MAS'ADE"
+  },
+  {
+    "id": 939,
+    "hebrew": "מסעודין אל-עזאזמה",
+    "english": "MAS'UDIN AL-'AZAZME"
+  },
+  {
+    "id": 421,
+    "hebrew": "משאבי שדה",
+    "english": "MASH'ABBE SADE"
+  },
+  {
+    "id": 791,
+    "hebrew": "משען",
+    "english": "MASH'EN"
+  },
+  {
+    "id": 3785,
+    "hebrew": "משכיות",
+    "english": "MASKIYYOT"
+  },
+  {
+    "id": 748,
+    "hebrew": "מסלול",
+    "english": "MASLUL"
+  },
+  {
+    "id": 1258,
+    "hebrew": "מסד",
+    "english": "MASSAD"
+  },
+  {
+    "id": 263,
+    "hebrew": "מסדה",
+    "english": "MASSADA"
+  },
+  {
+    "id": 3605,
+    "hebrew": "משואה",
+    "english": "MASSU'A"
+  },
+  {
+    "id": 620,
+    "hebrew": "משואות יצחק",
+    "english": "MASSUOT YIZHAQ"
+  },
+  {
+    "id": 822,
+    "hebrew": "מטע",
+    "english": "MATTA"
+  },
+  {
+    "id": 1315,
+    "hebrew": "מתן",
+    "english": "MATTAN"
+  },
+  {
+    "id": 1184,
+    "hebrew": "מתת",
+    "english": "MATTAT"
+  },
+  {
+    "id": 3648,
+    "hebrew": "מתתיהו",
+    "english": "MATTITYAHU"
+  },
+  {
+    "id": 573,
+    "hebrew": "מבקיעים",
+    "english": "MAVQI'IM"
+  },
+  {
+    "id": 28,
+    "hebrew": "מזכרת בתיה",
+    "english": "MAZKERET BATYA"
+  },
+  {
+    "id": 757,
+    "hebrew": "מצליח",
+    "english": "MAZLIAH"
+  },
+  {
+    "id": 606,
+    "hebrew": "מזור",
+    "english": "MAZOR"
+  },
+  {
+    "id": 517,
+    "hebrew": "מזרעה",
+    "english": "MAZRA'A"
+  },
+  {
+    "id": 325,
+    "hebrew": "מצובה",
+    "english": "MAZZUVA"
+  },
+  {
+    "id": 1128,
+    "hebrew": "מי עמי",
+    "english": "ME AMMI"
+  },
+  {
+    "id": 102,
+    "hebrew": "מאיר שפיה",
+    "english": "ME'IR SHEFEYA"
+  },
+  {
+    "id": 570,
+    "hebrew": "מעונה",
+    "english": "ME'ONA"
+  },
+  {
+    "id": 668,
+    "hebrew": "מפלסים",
+    "english": "MEFALLESIM"
+  },
+  {
+    "id": 689,
+    "hebrew": "מגדים",
+    "english": "MEGADIM"
+  },
+  {
+    "id": 586,
+    "hebrew": "מגידו",
+    "english": "MEGIDDO"
+  },
+  {
+    "id": 3599,
+    "hebrew": "מחולה",
+    "english": "MEHOLA"
+  },
+  {
+    "id": 649,
+    "hebrew": "מייסר",
+    "english": "MEISER"
+  },
+  {
+    "id": 3614,
+    "hebrew": "מכורה",
+    "english": "MEKHORA"
+  },
+  {
+    "id": 164,
+    "hebrew": "מלאה",
+    "english": "MELE'A"
+  },
+  {
+    "id": 2044,
+    "hebrew": "מלילות",
+    "english": "MELILOT"
+  },
+  {
+    "id": 48,
+    "hebrew": "מנחמיה",
+    "english": "MENAHEMYA"
+  },
+  {
+    "id": 347,
+    "hebrew": "מנרה",
+    "english": "MENNARA"
+  },
+  {
+    "id": 2030,
+    "hebrew": "מנוחה",
+    "english": "MENUHA"
+  },
+  {
+    "id": 1282,
+    "hebrew": "מירב",
+    "english": "MERAV"
+  },
+  {
+    "id": 1340,
+    "hebrew": "מרחב עם",
+    "english": "MERHAV AM"
+  },
+  {
+    "id": 97,
+    "hebrew": "מרחביה (מושב)",
+    "english": "MERHAVYA(MOSHAV)"
+  },
+  {
+    "id": 66,
+    "hebrew": "מרחביה (קיבוץ)",
+    "english": "MERHAVYA(QIBBUZ)"
+  },
+  {
+    "id": 1098,
+    "hebrew": "מרכז שפירא",
+    "english": "MERKAZ SHAPPIRA"
+  },
+  {
+    "id": 4101,
+    "hebrew": "מרום גולן",
+    "english": "MEROM GOLAN"
+  },
+  {
+    "id": 607,
+    "hebrew": "מירון",
+    "english": "MERON"
+  },
+  {
+    "id": 731,
+    "hebrew": "מישר",
+    "english": "MESHAR"
+  },
+  {
+    "id": 520,
+    "hebrew": "משהד",
+    "english": "MESHHED"
+  },
+  {
+    "id": 742,
+    "hebrew": "מסילת ציון",
+    "english": "MESILLAT ZIYYON"
+  },
+  {
+    "id": 298,
+    "hebrew": "מסילות",
+    "english": "MESILLOT"
+  },
+  {
+    "id": 1154,
+    "hebrew": "מיטל",
+    "english": "METAL"
+  },
+  {
+    "id": 1268,
+    "hebrew": "מיתר",
+    "english": "METAR"
+  },
+  {
+    "id": 2054,
+    "hebrew": "מיטב",
+    "english": "METAV"
+  },
+  {
+    "id": 3903,
+    "hebrew": "מצוקי ארץ",
+    "english": "METSUKE ERETS"
+  },
+  {
+    "id": 43,
+    "hebrew": "מטולה",
+    "english": "METULA"
+  },
+  {
+    "id": 1015,
+    "hebrew": "מבשרת ציון",
+    "english": "MEVASSERET ZIYYON"
+  },
+  {
+    "id": 771,
+    "hebrew": "מבוא ביתר",
+    "english": "MEVO BETAR"
+  },
+  {
+    "id": 3569,
+    "hebrew": "מבוא דותן",
+    "english": "MEVO DOTAN"
+  },
+  {
+    "id": 4204,
+    "hebrew": "מבוא חמה",
+    "english": "MEVO HAMMA"
+  },
+  {
+    "id": 3709,
+    "hebrew": "מבוא חורון",
+    "english": "MEVO HORON"
+  },
+  {
+    "id": 1141,
+    "hebrew": "מבוא מודיעים",
+    "english": "MEVO MODI'IM"
+  },
+  {
+    "id": 1318,
+    "hebrew": "מבואות ים",
+    "english": "MEVO'OT YAM"
+  },
+  {
+    "id": 3825,
+    "hebrew": "מבואות יריחו",
+    "english": "MEVO'OT YERIHO"
+  },
+  {
+    "id": 4019,
+    "hebrew": "מיצר",
+    "english": "MEZAR"
+  },
+  {
+    "id": 648,
+    "hebrew": "מצר",
+    "english": "MEZER"
+  },
+  {
+    "id": 518,
+    "hebrew": "מעיליא",
+    "english": "MI'ELYA"
+  },
+  {
+    "id": 2029,
+    "hebrew": "מדרך עוז",
+    "english": "MIDRAKH OZ"
+  },
+  {
+    "id": 1140,
+    "hebrew": "מדרשת בן גוריון",
+    "english": "MIDRESHET BEN GURION"
+  },
+  {
+    "id": 897,
+    "hebrew": "מדרשת רופין",
+    "english": "MIDRESHET RUPPIN"
+  },
+  {
+    "id": 65,
+    "hebrew": "מגדל",
+    "english": "MIGDAL"
+  },
+  {
+    "id": 874,
+    "hebrew": "מגדל העמק",
+    "english": "MIGDAL HAEMEQ"
+  },
+  {
+    "id": 3561,
+    "hebrew": "מגדל עוז",
+    "english": "MIGDAL OZ"
+  },
+  {
+    "id": 3751,
+    "hebrew": "מגדלים",
+    "english": "MIGDALIM"
+  },
+  {
+    "id": 3871,
+    "hebrew": "מגרון",
+    "english": "MIGRON"
+  },
+  {
+    "id": 1202,
+    "hebrew": "מכמנים",
+    "english": "MIKHMANNIM"
+  },
+  {
+    "id": 382,
+    "hebrew": "מכמורת",
+    "english": "MIKHMORET"
+  },
+  {
+    "id": 22,
+    "hebrew": "מקווה ישראל",
+    "english": "MIQWE YISRA'EL"
+  },
+  {
+    "id": 378,
+    "hebrew": "משגב עם",
+    "english": "MISGAV AM"
+  },
+  {
+    "id": 765,
+    "hebrew": "משגב דב",
+    "english": "MISGAV DOV"
+  },
+  {
+    "id": 670,
+    "hebrew": "משמר איילון",
+    "english": "MISHMAR AYYALON"
+  },
+  {
+    "id": 563,
+    "hebrew": "משמר דוד",
+    "english": "MISHMAR DAWID"
+  },
+  {
+    "id": 130,
+    "hebrew": "משמר העמק",
+    "english": "MISHMAR HAEMEQ"
+  },
+  {
+    "id": 395,
+    "hebrew": "משמר הנגב",
+    "english": "MISHMAR HANEGEV"
+  },
+  {
+    "id": 194,
+    "hebrew": "משמר השרון",
+    "english": "MISHMAR HASHARON"
+  },
+  {
+    "id": 729,
+    "hebrew": "משמר השבעה",
+    "english": "MISHMAR HASHIV'A"
+  },
+  {
+    "id": 732,
+    "hebrew": "משמר הירדן",
+    "english": "MISHMAR HAYARDEN"
+  },
+  {
+    "id": 3865,
+    "hebrew": "משמר יהודה",
+    "english": "MISHMAR YEHUDA"
+  },
+  {
+    "id": 213,
+    "hebrew": "משמרות",
+    "english": "MISHMAROT"
+  },
+  {
+    "id": 425,
+    "hebrew": "משמרת",
+    "english": "MISHMERET"
+  },
+  {
+    "id": 1370,
+    "hebrew": "מצפה אילן",
+    "english": "MITSPE ILAN"
+  },
+  {
+    "id": 3899,
+    "hebrew": "מצפה זיף",
+    "english": "MITSPE ZIF"
+  },
+  {
+    "id": 829,
+    "hebrew": "מבטחים",
+    "english": "MIVTAHIM"
+  },
+  {
+    "id": 58,
+    "hebrew": "מצפה",
+    "english": "MIZPA"
+  },
+  {
+    "id": 1222,
+    "hebrew": "מצפה אביב",
+    "english": "MIZPE AVIV"
+  },
+  {
+    "id": 1190,
+    "hebrew": "מצפה נטופה",
+    "english": "MIZPE NETOFA"
+  },
+  {
+    "id": 99,
+    "hebrew": "מצפה רמון",
+    "english": "MIZPE RAMON"
+  },
+  {
+    "id": 3610,
+    "hebrew": "מצפה שלם",
+    "english": "MIZPE SHALEM"
+  },
+  {
+    "id": 3576,
+    "hebrew": "מצפה יריחו",
+    "english": "MIZPE YERIHO"
+  },
+  {
+    "id": 104,
+    "hebrew": "מזרע",
+    "english": "MIZRA"
+  },
+  {
+    "id": 3797,
+    "hebrew": "מודיעין עילית",
+    "english": "MODI'IN ILLIT"
+  },
+  {
+    "id": 1200,
+    "hebrew": "מודיעין-מכבים-רעות",
+    "english": "MODI'IN-MAKKABBIM-RE"
+  },
+  {
+    "id": 269,
+    "hebrew": "מולדת",
+    "english": "MOLEDET"
+  },
+  {
+    "id": 1163,
+    "hebrew": "מורן",
+    "english": "MORAN"
+  },
+  {
+    "id": 1178,
+    "hebrew": "מורשת",
+    "english": "MORESHET"
+  },
+  {
+    "id": 208,
+    "hebrew": "מוצא עילית",
+    "english": "MOZA ILLIT"
+  },
+  {
+    "id": 481,
+    "hebrew": "מגאר",
+    "english": "MUGHAR"
+  },
+  {
+    "id": 635,
+    "hebrew": "מוקייבלה",
+    "english": "MUQEIBLE"
+  },
+  {
+    "id": 3787,
+    "hebrew": "נעלה",
+    "english": "NA'ALE"
+  },
+  {
+    "id": 158,
+    "hebrew": "נען",
+    "english": "NA'AN"
+  },
+  {
+    "id": 3620,
+    "hebrew": "נערן",
+    "english": "NA'ARAN"
+  },
+  {
+    "id": 524,
+    "hebrew": "נאעורה",
+    "english": "NA'URA"
+  },
+  {
+    "id": 3713,
+    "hebrew": "נעמה",
+    "english": "NAAMA"
+  },
+  {
+    "id": 1276,
+    "hebrew": "אשבל",
+    "english": "NAHAL ESHBAL"
+  },
+  {
+    "id": 3646,
+    "hebrew": "חמדת",
+    "english": "NAHAL HEMDAT"
+  },
+  {
+    "id": 844,
+    "hebrew": "נחל עוז",
+    "english": "NAHAL OZ"
+  },
+  {
+    "id": 1267,
+    "hebrew": "שיטים",
+    "english": "NAHAL SHITTIM"
+  },
+  {
+    "id": 2045,
+    "hebrew": "נחלה",
+    "english": "NAHALA"
+  },
+  {
+    "id": 80,
+    "hebrew": "נהלל",
+    "english": "NAHALAL"
+  },
+  {
+    "id": 3767,
+    "hebrew": "נחליאל",
+    "english": "NAHALI'EL"
+  },
+  {
+    "id": 809,
+    "hebrew": "נחם",
+    "english": "NAHAM"
+  },
+  {
+    "id": 9100,
+    "hebrew": "נהריה",
+    "english": "NAHARIYYA"
+  },
+  {
+    "id": 522,
+    "hebrew": "נחף",
+    "english": "NAHEF"
+  },
+  {
+    "id": 433,
+    "hebrew": "נחשולים",
+    "english": "NAHSHOLIM"
+  },
+  {
+    "id": 777,
+    "hebrew": "נחשון",
+    "english": "NAHSHON"
+  },
+  {
+    "id": 705,
+    "hebrew": "נחשונים",
+    "english": "NAHSHONIM"
+  },
+  {
+    "id": 1041,
+    "hebrew": "נצאצרה (שבט)",
+    "english": "NASASRA"
+  },
+  {
+    "id": 1254,
+    "hebrew": "נטף",
+    "english": "NATAF"
+  },
+  {
+    "id": 4014,
+    "hebrew": "נטור",
+    "english": "NATUR"
+  },
+  {
+    "id": 1366,
+    "hebrew": "נווה",
+    "english": "NAVE"
+  },
+  {
+    "id": 7300,
+    "hebrew": "נצרת",
+    "english": "NAZARETH"
+  },
+  {
+    "id": 4551,
+    "hebrew": "נאות גולן",
+    "english": "NE'OT GOLAN"
+  },
+  {
+    "id": 1124,
+    "hebrew": "נאות הכיכר",
+    "english": "NE'OT HAKIKKAR"
+  },
+  {
+    "id": 408,
+    "hebrew": "נאות מרדכי",
+    "english": "NE'OT MORDEKHAY"
+  },
+  {
+    "id": 186,
+    "hebrew": "נעורים",
+    "english": "NE'URIM"
+  },
+  {
+    "id": 315,
+    "hebrew": "נגבה",
+    "english": "NEGBA"
+  },
+  {
+    "id": 3724,
+    "hebrew": "נגוהות",
+    "english": "NEGOHOT"
+  },
+  {
+    "id": 449,
+    "hebrew": "נחלים",
+    "english": "NEHALIM"
+  },
+  {
+    "id": 309,
+    "hebrew": "נהורה",
+    "english": "NEHORA"
+  },
+  {
+    "id": 59,
+    "hebrew": "נחושה",
+    "english": "NEHUSHA"
+  },
+  {
+    "id": 523,
+    "hebrew": "ניין",
+    "english": "NEIN"
+  },
+  {
+    "id": 3890,
+    "hebrew": "נריה",
+    "english": "NERIYA"
+  },
+  {
+    "id": 1143,
+    "hebrew": "נס עמים",
+    "english": "NES AMMIM"
+  },
+  {
+    "id": 825,
+    "hebrew": "נס הרים",
+    "english": "NES HARIM"
+  },
+  {
+    "id": 7200,
+    "hebrew": "נס ציונה",
+    "english": "NES ZIYYONA"
+  },
+  {
+    "id": 2500,
+    "hebrew": "נשר",
+    "english": "NESHER"
+  },
+  {
+    "id": 1369,
+    "hebrew": "נטע",
+    "english": "NETA"
+  },
+  {
+    "id": 174,
+    "hebrew": "נטעים",
+    "english": "NETA'IM"
+  },
+  {
+    "id": 7400,
+    "hebrew": "נתניה",
+    "english": "NETANYA"
+  },
+  {
+    "id": 1242,
+    "hebrew": "נתיב העשרה",
+    "english": "NETIV HAASARA"
+  },
+  {
+    "id": 3555,
+    "hebrew": "נתיב הגדוד",
+    "english": "NETIV HAGEDUD"
+  },
+  {
+    "id": 693,
+    "hebrew": "נתיב הלה",
+    "english": "NETIV HALAMED-HE"
+  },
+  {
+    "id": 792,
+    "hebrew": "נתיב השיירה",
+    "english": "NETIV HASHAYYARA"
+  },
+  {
+    "id": 246,
+    "hebrew": "נתיבות",
+    "english": "NETIVOT"
+  },
+  {
+    "id": 1147,
+    "hebrew": "נטועה",
+    "english": "NETU'A"
+  },
+  {
+    "id": 396,
+    "hebrew": "נבטים",
+    "english": "NEVATIM"
+  },
+  {
+    "id": 3877,
+    "hebrew": "נווה גדיד",
+    "english": "NEVE GADID"
+  },
+  {
+    "id": 3573,
+    "hebrew": "נוה צוף",
+    "english": "NEVE TSUF"
+  },
+  {
+    "id": 4303,
+    "hebrew": "נווה אטיב",
+    "english": "NEWE ATIV"
+  },
+  {
+    "id": 926,
+    "hebrew": "נווה אבות",
+    "english": "NEWE AVOT"
+  },
+  {
+    "id": 3725,
+    "hebrew": "נווה דניאל",
+    "english": "NEWE DANIYYEL"
+  },
+  {
+    "id": 296,
+    "hebrew": "נווה איתן",
+    "english": "NEWE ETAN"
+  },
+  {
+    "id": 1279,
+    "hebrew": "נווה חריף",
+    "english": "NEWE HARIF"
+  },
+  {
+    "id": 405,
+    "hebrew": "נווה אילן",
+    "english": "NEWE ILAN"
+  },
+  {
+    "id": 1071,
+    "hebrew": "נווה מיכאל",
+    "english": "NEWE MIKHA'EL"
+  },
+  {
+    "id": 827,
+    "hebrew": "נווה מבטח",
+    "english": "NEWE MIVTAH"
+  },
+  {
+    "id": 1259,
+    "hebrew": "נווה שלום",
+    "english": "NEWE SHALOM"
+  },
+  {
+    "id": 590,
+    "hebrew": "נווה אור",
+    "english": "NEWE UR"
+  },
+  {
+    "id": 312,
+    "hebrew": "נווה ים",
+    "english": "NEWE YAM"
+  },
+  {
+    "id": 686,
+    "hebrew": "נווה ימין",
+    "english": "NEWE YAMIN"
+  },
+  {
+    "id": 858,
+    "hebrew": "נווה ירק",
+    "english": "NEWE YARAQ"
+  },
+  {
+    "id": 1314,
+    "hebrew": "נווה זיו",
+    "english": "NEWE ZIV"
+  },
+  {
+    "id": 1057,
+    "hebrew": "נווה זוהר",
+    "english": "NEWE ZOHAR"
+  },
+  {
+    "id": 1372,
+    "hebrew": "נצר חזני",
+    "english": "NEZER HAZZANI"
+  },
+  {
+    "id": 435,
+    "hebrew": "נצר סרני",
+    "english": "NEZER SERENI"
+  },
+  {
+    "id": 3887,
+    "hebrew": "נזר שומרון",
+    "english": "NEZER SHOMRON"
+  },
+  {
+    "id": 3655,
+    "hebrew": "נילי",
+    "english": "NILI"
+  },
+  {
+    "id": 4035,
+    "hebrew": "נמרוד",
+    "english": "NIMROD"
+  },
+  {
+    "id": 348,
+    "hebrew": "ניר עם",
+    "english": "NIR AM"
+  },
+  {
+    "id": 2048,
+    "hebrew": "ניר עקיבא",
+    "english": "NIR AQIVA"
+  },
+  {
+    "id": 553,
+    "hebrew": "ניר בנים",
+    "english": "NIR BANIM"
+  },
+  {
+    "id": 256,
+    "hebrew": "ניר דוד (תל עמל)",
+    "english": "NIR DAWID (TEL AMAL)"
+  },
+  {
+    "id": 808,
+    "hebrew": "ניר אליהו",
+    "english": "NIR ELIYYAHU"
+  },
+  {
+    "id": 769,
+    "hebrew": "ניר עציון",
+    "english": "NIR EZYON"
+  },
+  {
+    "id": 720,
+    "hebrew": "ניר גלים",
+    "english": "NIR GALLIM"
+  },
+  {
+    "id": 11,
+    "hebrew": "ניר חן",
+    "english": "NIR HEN"
+  },
+  {
+    "id": 2047,
+    "hebrew": "ניר משה",
+    "english": "NIR MOSHE"
+  },
+  {
+    "id": 69,
+    "hebrew": "ניר עוז",
+    "english": "NIR OZ"
+  },
+  {
+    "id": 165,
+    "hebrew": "ניר יפה",
+    "english": "NIR YAFE"
+  },
+  {
+    "id": 699,
+    "hebrew": "ניר ישראל",
+    "english": "NIR YISRA'EL"
+  },
+  {
+    "id": 402,
+    "hebrew": "ניר יצחק",
+    "english": "NIR YIZHAQ"
+  },
+  {
+    "id": 331,
+    "hebrew": "ניר צבי",
+    "english": "NIR ZEVI"
+  },
+  {
+    "id": 602,
+    "hebrew": "נירים",
+    "english": "NIRIM"
+  },
+  {
+    "id": 1236,
+    "hebrew": "נירית",
+    "english": "NIRIT"
+  },
+  {
+    "id": 351,
+    "hebrew": "ניצן",
+    "english": "NIZZAN"
+  },
+  {
+    "id": 1419,
+    "hebrew": "ניצן ב'",
+    "english": "NIZZAN B"
+  },
+  {
+    "id": 1195,
+    "hebrew": "ניצנה (קהילת חינוך)",
+    "english": "NIZZANA (QEHILAT HIN"
+  },
+  {
+    "id": 851,
+    "hebrew": "ניצני עוז",
+    "english": "NIZZANE OZ"
+  },
+  {
+    "id": 1280,
+    "hebrew": "ניצני סיני",
+    "english": "NIZZANE SINAY"
+  },
+  {
+    "id": 359,
+    "hebrew": "ניצנים",
+    "english": "NIZZANIM"
+  },
+  {
+    "id": 15,
+    "hebrew": "נועם",
+    "english": "NO'AM"
+  },
+  {
+    "id": 1333,
+    "hebrew": "נוף איילון",
+    "english": "NOF AYYALON"
+  },
+  {
+    "id": 1061,
+    "hebrew": "נוף הגליל",
+    "english": "NOF HAGALIL"
+  },
+  {
+    "id": 3876,
+    "hebrew": "נופי פרת",
+    "english": "NOFE PRAT"
+  },
+  {
+    "id": 257,
+    "hebrew": "נופך",
+    "english": "NOFEKH"
+  },
+  {
+    "id": 3790,
+    "hebrew": "נופים",
+    "english": "NOFIM"
+  },
+  {
+    "id": 1284,
+    "hebrew": "נופית",
+    "english": "NOFIT"
+  },
+  {
+    "id": 55,
+    "hebrew": "נוגה",
+    "english": "NOGAH"
+  },
+  {
+    "id": 3726,
+    "hebrew": "נוקדים",
+    "english": "NOQEDIM"
+  },
+  {
+    "id": 447,
+    "hebrew": "נורדיה",
+    "english": "NORDIYYA"
+  },
+  {
+    "id": 4304,
+    "hebrew": "נוב",
+    "english": "NOV"
+  },
+  {
+    "id": 833,
+    "hebrew": "נורית",
+    "english": "NURIT"
+  },
+  {
+    "id": 4010,
+    "hebrew": "אודם",
+    "english": "ODEM"
+  },
+  {
+    "id": 31,
+    "hebrew": "אופקים",
+    "english": "OFAQIM"
+  },
+  {
+    "id": 810,
+    "hebrew": "עופר",
+    "english": "OFER"
+  },
+  {
+    "id": 3617,
+    "hebrew": "עופרה",
+    "english": "OFRA"
+  },
+  {
+    "id": 1046,
+    "hebrew": "אוהד",
+    "english": "OHAD"
+  },
+  {
+    "id": 737,
+    "hebrew": "עולש",
+    "english": "OLESH"
+  },
+  {
+    "id": 1108,
+    "hebrew": "אומן",
+    "english": "OMEN"
+  },
+  {
+    "id": 666,
+    "hebrew": "עומר",
+    "english": "OMER"
+  },
+  {
+    "id": 680,
+    "hebrew": "אומץ",
+    "english": "OMEZ"
+  },
+  {
+    "id": 1020,
+    "hebrew": "אור עקיבא",
+    "english": "OR AQIVA"
+  },
+  {
+    "id": 1294,
+    "hebrew": "אור הגנוז",
+    "english": "OR HAGANUZ"
+  },
+  {
+    "id": 67,
+    "hebrew": "אור הנר",
+    "english": "OR HANER"
+  },
+  {
+    "id": 2400,
+    "hebrew": "אור יהודה",
+    "english": "OR YEHUDA"
+  },
+  {
+    "id": 780,
+    "hebrew": "אורה",
+    "english": "ORA"
+  },
+  {
+    "id": 882,
+    "hebrew": "אורנים",
+    "english": "ORANIM"
+  },
+  {
+    "id": 3760,
+    "hebrew": "אורנית",
+    "english": "ORANIT"
+  },
+  {
+    "id": 2012,
+    "hebrew": "אורות",
+    "english": "OROT"
+  },
+  {
+    "id": 4013,
+    "hebrew": "אורטל",
+    "english": "ORTAL"
+  },
+  {
+    "id": 3748,
+    "hebrew": "עתניאל",
+    "english": "OTNI'EL"
+  },
+  {
+    "id": 3786,
+    "hebrew": "אובנת",
+    "english": "OVNAT"
+  },
+  {
+    "id": 32,
+    "hebrew": "עוצם",
+    "english": "OZEM"
+  },
+  {
+    "id": 2059,
+    "hebrew": "פעמי תשז",
+    "english": "PA'AME TASHAZ"
+  },
+  {
+    "id": 597,
+    "hebrew": "פלמחים",
+    "english": "PALMAHIM"
+  },
+  {
+    "id": 1151,
+    "hebrew": "פארן",
+    "english": "PARAN"
+  },
+  {
+    "id": 3894,
+    "hebrew": "פרשים",
+    "english": "PARASHIM"
+  },
+  {
+    "id": 7800,
+    "hebrew": "פרדס חנה-כרכור",
+    "english": "PARDES HANNA-KARKUR"
+  },
+  {
+    "id": 171,
+    "hebrew": "פרדסיה",
+    "english": "PARDESIYYA"
+  },
+  {
+    "id": 599,
+    "hebrew": "פרוד",
+    "english": "PAROD"
+  },
+  {
+    "id": 749,
+    "hebrew": "פטיש",
+    "english": "PATTISH"
+  },
+  {
+    "id": 838,
+    "hebrew": "פדיה",
+    "english": "PEDAYA"
+  },
+  {
+    "id": 3768,
+    "hebrew": "פדואל",
+    "english": "PEDU'EL"
+  },
+  {
+    "id": 750,
+    "hebrew": "פדויים",
+    "english": "PEDUYIM"
+  },
+  {
+    "id": 1185,
+    "hebrew": "פלך",
+    "english": "PELEKH"
+  },
+  {
+    "id": 3723,
+    "hebrew": "פני חבר",
+    "english": "PENE HEVER"
+  },
+  {
+    "id": 536,
+    "hebrew": "פקיעין (בוקייעה)",
+    "english": "PEQI'IN (BUQEI'A)"
+  },
+  {
+    "id": 281,
+    "hebrew": "פקיעין חדשה",
+    "english": "PEQI'IN HADASHA"
+  },
+  {
+    "id": 2053,
+    "hebrew": "פרזון",
+    "english": "PERAZON"
+  },
+  {
+    "id": 1231,
+    "hebrew": "פרי גן",
+    "english": "PERI GAN"
+  },
+  {
+    "id": 3659,
+    "hebrew": "פסגות",
+    "english": "PESAGOT"
+  },
+  {
+    "id": 7900,
+    "hebrew": "פתח תקווה",
+    "english": "PETAH TIQWA"
+  },
+  {
+    "id": 839,
+    "hebrew": "פתחיה",
+    "english": "PETAHYA"
+  },
+  {
+    "id": 3615,
+    "hebrew": "פצאל",
+    "english": "PEZA'EL"
+  },
+  {
+    "id": 767,
+    "hebrew": "פורת",
+    "english": "PORAT"
+  },
+  {
+    "id": 1313,
+    "hebrew": "פוריה עילית",
+    "english": "PORIYYA ILLIT"
+  },
+  {
+    "id": 1104,
+    "hebrew": "פוריה - כפר עבודה",
+    "english": "PORIYYA-KEFAR AVODA"
+  },
+  {
+    "id": 1105,
+    "hebrew": "פוריה - נווה עובד",
+    "english": "PORIYYA-NEWE OVED"
+  },
+  {
+    "id": 4029,
+    "hebrew": "רמת הנשיא טראמפ",
+    "english": "PRESIDENT TRUMP HEI"
+  },
+  {
+    "id": 1234,
+    "hebrew": "קבועה (שבט)",
+    "english": "QABBO'A"
+  },
+  {
+    "id": 1211,
+    "hebrew": "קדרים",
+    "english": "QADDARIM"
+  },
+  {
+    "id": 195,
+    "hebrew": "קדימה-צורן",
+    "english": "QADIMA-ZORAN"
+  },
+  {
+    "id": 638,
+    "hebrew": "קלנסווה",
+    "english": "QALANSAWE"
+  },
+  {
+    "id": 3601,
+    "hebrew": "קליה",
+    "english": "QALYA"
+  },
+  {
+    "id": 3640,
+    "hebrew": "קרני שומרון",
+    "english": "QARNE SHOMERON"
+  },
+  {
+    "id": 972,
+    "hebrew": "קוואעין (שבט)",
+    "english": "QAWA'IN"
+  },
+  {
+    "id": 1243,
+    "hebrew": "קציר",
+    "english": "QAZIR"
+  },
+  {
+    "id": 4100,
+    "hebrew": "קצרין",
+    "english": "QAZRIN"
+  },
+  {
+    "id": 3781,
+    "hebrew": "קדר",
+    "english": "QEDAR"
+  },
+  {
+    "id": 392,
+    "hebrew": "קדמה",
+    "english": "QEDMA"
+  },
+  {
+    "id": 3557,
+    "hebrew": "קדומים",
+    "english": "QEDUMIM"
+  },
+  {
+    "id": 4024,
+    "hebrew": "קלע",
+    "english": "QELA"
+  },
+  {
+    "id": 414,
+    "hebrew": "קלחים",
+    "english": "QELAHIM"
+  },
+  {
+    "id": 1167,
+    "hebrew": "קיסריה",
+    "english": "QESARIYYA"
+  },
+  {
+    "id": 4006,
+    "hebrew": "קשת",
+    "english": "QESHET"
+  },
+  {
+    "id": 1052,
+    "hebrew": "קטורה",
+    "english": "QETURA"
+  },
+  {
+    "id": 334,
+    "hebrew": "קבוצת יבנה",
+    "english": "QEVUZAT YAVNE"
+  },
+  {
+    "id": 4025,
+    "hebrew": "קדמת צבי",
+    "english": "QIDMAT ZEVI"
+  },
+  {
+    "id": 615,
+    "hebrew": "קדרון",
+    "english": "QIDRON"
+  },
+  {
+    "id": 78,
+    "hebrew": "קרית ענבים",
+    "english": "QIRYAT ANAVIM"
+  },
+  {
+    "id": 3611,
+    "hebrew": "קרית ארבע",
+    "english": "QIRYAT ARBA"
+  },
+  {
+    "id": 6800,
+    "hebrew": "קרית אתא",
+    "english": "QIRYAT ATTA"
+  },
+  {
+    "id": 9500,
+    "hebrew": "קרית ביאליק",
+    "english": "QIRYAT BIALIK"
+  },
+  {
+    "id": 469,
+    "hebrew": "קרית עקרון",
+    "english": "QIRYAT EQRON"
+  },
+  {
+    "id": 2630,
+    "hebrew": "קרית גת",
+    "english": "QIRYAT GAT"
+  },
+  {
+    "id": 1034,
+    "hebrew": "קרית מלאכי",
+    "english": "QIRYAT MAL'AKHI"
+  },
+  {
+    "id": 8200,
+    "hebrew": "קרית מוצקין",
+    "english": "QIRYAT MOTZKIN"
+  },
+  {
+    "id": 3746,
+    "hebrew": "קרית נטפים",
+    "english": "QIRYAT NETAFIM"
+  },
+  {
+    "id": 2620,
+    "hebrew": "קרית אונו",
+    "english": "QIRYAT ONO"
+  },
+  {
+    "id": 412,
+    "hebrew": "קרית שלמה",
+    "english": "QIRYAT SHELOMO"
+  },
+  {
+    "id": 2800,
+    "hebrew": "קרית שמונה",
+    "english": "QIRYAT SHEMONA"
+  },
+  {
+    "id": 2300,
+    "hebrew": "קרית טבעון",
+    "english": "QIRYAT TIV'ON"
+  },
+  {
+    "id": 9600,
+    "hebrew": "קרית ים",
+    "english": "QIRYAT YAM"
+  },
+  {
+    "id": 1137,
+    "hebrew": "קרית יערים",
+    "english": "QIRYAT YE'ARIM"
+  },
+  {
+    "id": 2039,
+    "hebrew": "קרית יערים(מוסד)",
+    "english": "QIRYAT YE'ARIM(INSTI"
+  },
+  {
+    "id": 766,
+    "hebrew": "קוממיות",
+    "english": "QOMEMIYYUT"
+  },
+  {
+    "id": 1179,
+    "hebrew": "קורנית",
+    "english": "QORANIT"
+  },
+  {
+    "id": 964,
+    "hebrew": "קודייראת א-צאנע(שבט)",
+    "english": "QUDEIRAT AS-SANI"
+  },
+  {
+    "id": 8700,
+    "hebrew": "רעננה",
+    "english": "RA'ANANA"
+  },
+  {
+    "id": 1161,
+    "hebrew": "רהט",
+    "english": "RAHAT"
+  },
+  {
+    "id": 1069,
+    "hebrew": "רם-און",
+    "english": "RAM-ON"
+  },
+  {
+    "id": 135,
+    "hebrew": "רמת דוד",
+    "english": "RAMAT DAWID"
+  },
+  {
+    "id": 8600,
+    "hebrew": "רמת גן",
+    "english": "RAMAT GAN"
+  },
+  {
+    "id": 184,
+    "hebrew": "רמת הכובש",
+    "english": "RAMAT HAKOVESH"
+  },
+  {
+    "id": 2650,
+    "hebrew": "רמת השרון",
+    "english": "RAMAT HASHARON"
+  },
+  {
+    "id": 335,
+    "hebrew": "רמת השופט",
+    "english": "RAMAT HASHOFET"
+  },
+  {
+    "id": 4701,
+    "hebrew": "רמת מגשימים",
+    "english": "RAMAT MAGSHIMIM"
+  },
+  {
+    "id": 127,
+    "hebrew": "רמת רחל",
+    "english": "RAMAT RAHEL"
+  },
+  {
+    "id": 460,
+    "hebrew": "רמת רזיאל",
+    "english": "RAMAT RAZI'EL"
+  },
+  {
+    "id": 122,
+    "hebrew": "רמת ישי",
+    "english": "RAMAT YISHAY"
+  },
+  {
+    "id": 178,
+    "hebrew": "רמת יוחנן",
+    "english": "RAMAT YOHANAN"
+  },
+  {
+    "id": 339,
+    "hebrew": "רמת צבי",
+    "english": "RAMAT ZEVI"
+  },
+  {
+    "id": 543,
+    "hebrew": "ראמה",
+    "english": "RAME"
+  },
+  {
+    "id": 8500,
+    "hebrew": "רמלה",
+    "english": "RAMLA"
+  },
+  {
+    "id": 4702,
+    "hebrew": "רמות",
+    "english": "RAMOT"
+  },
+  {
+    "id": 206,
+    "hebrew": "רמות השבים",
+    "english": "RAMOT HASHAVIM"
+  },
+  {
+    "id": 735,
+    "hebrew": "רמות מאיר",
+    "english": "RAMOT ME'IR"
+  },
+  {
+    "id": 445,
+    "hebrew": "רמות מנשה",
+    "english": "RAMOT MENASHE"
+  },
+  {
+    "id": 372,
+    "hebrew": "רמות נפתלי",
+    "english": "RAMOT NAFTALI"
+  },
+  {
+    "id": 789,
+    "hebrew": "רנן",
+    "english": "RANNEN"
+  },
+  {
+    "id": 1228,
+    "hebrew": "רקפת",
+    "english": "RAQEFET"
+  },
+  {
+    "id": 1334,
+    "hebrew": "ראס אל-עין",
+    "english": "RAS AL-EIN"
+  },
+  {
+    "id": 990,
+    "hebrew": "ראס עלי",
+    "english": "RAS ALI"
+  },
+  {
+    "id": 1225,
+    "hebrew": "רביד",
+    "english": "RAVID"
+  },
+  {
+    "id": 713,
+    "hebrew": "רעים",
+    "english": "RE'IM"
+  },
+  {
+    "id": 444,
+    "hebrew": "רגבים",
+    "english": "REGAVIM"
+  },
+  {
+    "id": 390,
+    "hebrew": "רגבה",
+    "english": "REGBA"
+  },
+  {
+    "id": 3568,
+    "hebrew": "ריחן",
+    "english": "REHAN"
+  },
+  {
+    "id": 3822,
+    "hebrew": "רחלים",
+    "english": "REHELIM"
+  },
+  {
+    "id": 854,
+    "hebrew": "רחוב",
+    "english": "REHOV"
+  },
+  {
+    "id": 8400,
+    "hebrew": "רחובות",
+    "english": "REHOVOT"
+  },
+  {
+    "id": 540,
+    "hebrew": "ריחאניה",
+    "english": "REIHANIYYE"
+  },
+  {
+    "id": 542,
+    "hebrew": "ריינה",
+    "english": "REINE"
+  },
+  {
+    "id": 922,
+    "hebrew": "רכסים",
+    "english": "REKHASIM"
+  },
+  {
+    "id": 437,
+    "hebrew": "רשפים",
+    "english": "RESHAFIM"
+  },
+  {
+    "id": 1260,
+    "hebrew": "רתמים",
+    "english": "RETAMIM"
+  },
+  {
+    "id": 564,
+    "hebrew": "רבדים",
+    "english": "REVADIM"
+  },
+  {
+    "id": 3795,
+    "hebrew": "רבבה",
+    "english": "REVAVA"
+  },
+  {
+    "id": 354,
+    "hebrew": "רביבים",
+    "english": "REVIVIM"
+  },
+  {
+    "id": 2051,
+    "hebrew": "רווחה",
+    "english": "REWAHA"
+  },
+  {
+    "id": 2016,
+    "hebrew": "רוויה",
+    "english": "REWAYA"
+  },
+  {
+    "id": 3565,
+    "hebrew": "רימונים",
+    "english": "RIMMONIM"
+  },
+  {
+    "id": 616,
+    "hebrew": "רינתיה",
+    "english": "RINNATYA"
+  },
+  {
+    "id": 8300,
+    "hebrew": "ראשון לציון",
+    "english": "RISHON LEZIYYON"
+  },
+  {
+    "id": 247,
+    "hebrew": "רשפון",
+    "english": "RISHPON"
+  },
+  {
+    "id": 3619,
+    "hebrew": "רועי",
+    "english": "RO'I"
+  },
+  {
+    "id": 2640,
+    "hebrew": "ראש העין",
+    "english": "ROSH HAAYIN"
+  },
+  {
+    "id": 26,
+    "hebrew": "ראש פינה",
+    "english": "ROSH PINNA"
+  },
+  {
+    "id": 3602,
+    "hebrew": "ראש צורים",
+    "english": "ROSH ZURIM"
+  },
+  {
+    "id": 3782,
+    "hebrew": "רותם",
+    "english": "ROTEM"
+  },
+  {
+    "id": 1341,
+    "hebrew": "רוח מדבר",
+    "english": "RUAH MIDBAR"
+  },
+  {
+    "id": 362,
+    "hebrew": "רוחמה",
+    "english": "RUHAMA"
+  },
+  {
+    "id": 997,
+    "hebrew": "רומת הייב",
+    "english": "RUMAT HEIB"
+  },
+  {
+    "id": 539,
+    "hebrew": "רומאנה",
+    "english": "RUMMANE"
+  },
+  {
+    "id": 419,
+    "hebrew": "סעד",
+    "english": "SA'AD"
+  },
+  {
+    "id": 454,
+    "hebrew": "סער",
+    "english": "SA'AR"
+  },
+  {
+    "id": 1360,
+    "hebrew": "סעוה",
+    "english": "SA'WA"
+  },
+  {
+    "id": 3711,
+    "hebrew": "שא-נור",
+    "english": "SA-NUR"
+  },
+  {
+    "id": 525,
+    "hebrew": "סאג'ור",
+    "english": "SAJUR"
+  },
+  {
+    "id": 7500,
+    "hebrew": "סח'נין",
+    "english": "SAKHNIN"
+  },
+  {
+    "id": 3567,
+    "hebrew": "סלעית",
+    "english": "SAL'IT"
+  },
+  {
+    "id": 1245,
+    "hebrew": "סלמה",
+    "english": "SALLAMA"
+  },
+  {
+    "id": 1156,
+    "hebrew": "סמר",
+    "english": "SAMAR"
+  },
+  {
+    "id": 636,
+    "hebrew": "צנדלה",
+    "english": "SANDALA"
+  },
+  {
+    "id": 1176,
+    "hebrew": "ספיר",
+    "english": "SAPPIR"
+  },
+  {
+    "id": 126,
+    "hebrew": "שריד",
+    "english": "SARID"
+  },
+  {
+    "id": 578,
+    "hebrew": "סאסא",
+    "english": "SASA"
+  },
+  {
+    "id": 587,
+    "hebrew": "סביון",
+    "english": "SAVYON"
+  },
+  {
+    "id": 942,
+    "hebrew": "סואעד (חמירה)",
+    "english": "SAWA'ID (HUMAYRA)"
+  },
+  {
+    "id": 989,
+    "hebrew": "סואעד (כמאנה) (שבט)",
+    "english": "SAWA'ID (KAMANE)"
+  },
+  {
+    "id": 1170,
+    "hebrew": "סייד (שבט)",
+    "english": "SAYYID"
+  },
+  {
+    "id": 1223,
+    "hebrew": "שדי אברהם",
+    "english": "SEDE AVRAHAM"
+  },
+  {
+    "id": 885,
+    "hebrew": "שדה בוקר",
+    "english": "SEDE BOQER"
+  },
+  {
+    "id": 36,
+    "hebrew": "שדה דוד",
+    "english": "SEDE DAWID"
+  },
+  {
+    "id": 861,
+    "hebrew": "שדה אליעזר",
+    "english": "SEDE ELI'EZER"
+  },
+  {
+    "id": 304,
+    "hebrew": "שדה אליהו",
+    "english": "SEDE ELIYYAHU"
+  },
+  {
+    "id": 2015,
+    "hebrew": "שדי חמד",
+    "english": "SEDE HEMED"
+  },
+  {
+    "id": 721,
+    "hebrew": "שדה אילן",
+    "english": "SEDE ILAN"
+  },
+  {
+    "id": 18,
+    "hebrew": "שדה משה",
+    "english": "SEDE MOSHE"
+  },
+  {
+    "id": 259,
+    "hebrew": "שדה נחום",
+    "english": "SEDE NAHUM"
+  },
+  {
+    "id": 329,
+    "hebrew": "שדה נחמיה",
+    "english": "SEDE NEHEMYA"
+  },
+  {
+    "id": 1058,
+    "hebrew": "שדה ניצן",
+    "english": "SEDE NIZZAN"
+  },
+  {
+    "id": 2057,
+    "hebrew": "שדי תרומות",
+    "english": "SEDE TERUMOT"
+  },
+  {
+    "id": 739,
+    "hebrew": "שדה עוזיהו",
+    "english": "SEDE UZZIYYAHU"
+  },
+  {
+    "id": 284,
+    "hebrew": "שדה ורבורג",
+    "english": "SEDE WARBURG"
+  },
+  {
+    "id": 142,
+    "hebrew": "שדה יעקב",
+    "english": "SEDE YA'AQOV"
+  },
+  {
+    "id": 2008,
+    "hebrew": "שדה יצחק",
+    "english": "SEDE YIZHAQ"
+  },
+  {
+    "id": 293,
+    "hebrew": "שדה יואב",
+    "english": "SEDE YO'AV"
+  },
+  {
+    "id": 2049,
+    "hebrew": "שדה צבי",
+    "english": "SEDE ZEVI"
+  },
+  {
+    "id": 1031,
+    "hebrew": "שדרות",
+    "english": "SEDEROT"
+  },
+  {
+    "id": 27,
+    "hebrew": "שדות מיכה",
+    "english": "SEDOT MIKHA"
+  },
+  {
+    "id": 327,
+    "hebrew": "שדות ים",
+    "english": "SEDOT YAM"
+  },
+  {
+    "id": 1286,
+    "hebrew": "שגב-שלום",
+    "english": "SEGEV-SHALOM"
+  },
+  {
+    "id": 2046,
+    "hebrew": "סגולה",
+    "english": "SEGULA"
+  },
+  {
+    "id": 1132,
+    "hebrew": "שניר",
+    "english": "SENIR"
+  },
+  {
+    "id": 538,
+    "hebrew": "שעב",
+    "english": "SHA'AB"
+  },
+  {
+    "id": 4009,
+    "hebrew": "שעל",
+    "english": "SHA'AL"
+  },
+  {
+    "id": 856,
+    "hebrew": "שעלבים",
+    "english": "SHA'ALVIM"
+  },
+  {
+    "id": 661,
+    "hebrew": "שער אפרים",
+    "english": "SHA'AR EFRAYIM"
+  },
+  {
+    "id": 237,
+    "hebrew": "שער העמקים",
+    "english": "SHA'AR HAAMAQIM"
+  },
+  {
+    "id": 264,
+    "hebrew": "שער הגולן",
+    "english": "SHA'AR HAGOLAN"
+  },
+  {
+    "id": 921,
+    "hebrew": "שער מנשה",
+    "english": "SHA'AR MENASHE"
+  },
+  {
+    "id": 3826,
+    "hebrew": "שער שומרון",
+    "english": "SHA'AR SHOMRON"
+  },
+  {
+    "id": 306,
+    "hebrew": "שדמות דבורה",
+    "english": "SHADMOT DEVORA"
+  },
+  {
+    "id": 3578,
+    "hebrew": "שדמות מחולה",
+    "english": "SHADMOT MEHOLA"
+  },
+  {
+    "id": 692,
+    "hebrew": "שפיר",
+    "english": "SHAFIR"
+  },
+  {
+    "id": 7,
+    "hebrew": "שחר",
+    "english": "SHAHAR"
+  },
+  {
+    "id": 3868,
+    "hebrew": "שחרית",
+    "english": "SHAHARIT"
+  },
+  {
+    "id": 1266,
+    "hebrew": "שחרות",
+    "english": "SHAHARUT"
+  },
+  {
+    "id": 1373,
+    "hebrew": "שלווה במדבר",
+    "english": "SHALVA BAMIDBAR"
+  },
+  {
+    "id": 873,
+    "hebrew": "שלווה",
+    "english": "SHALWA"
+  },
+  {
+    "id": 432,
+    "hebrew": "שמרת",
+    "english": "SHAMERAT"
+  },
+  {
+    "id": 366,
+    "hebrew": "שמיר",
+    "english": "SHAMIR"
+  },
+  {
+    "id": 1287,
+    "hebrew": "שני",
+    "english": "SHANI"
+  },
+  {
+    "id": 3649,
+    "hebrew": "שקד",
+    "english": "SHAQED"
+  },
+  {
+    "id": 292,
+    "hebrew": "שרונה",
+    "english": "SHARONA"
+  },
+  {
+    "id": 398,
+    "hebrew": "שרשרת",
+    "english": "SHARSHERET"
+  },
+  {
+    "id": 1377,
+    "hebrew": "שבי דרום",
+    "english": "SHAVE DAROM"
+  },
+  {
+    "id": 3571,
+    "hebrew": "שבי שומרון",
+    "english": "SHAVE SHOMERON"
+  },
+  {
+    "id": 282,
+    "hebrew": "שבי ציון",
+    "english": "SHAVE ZIYYON"
+  },
+  {
+    "id": 324,
+    "hebrew": "שאר ישוב",
+    "english": "SHE'AR YASHUV"
+  },
+  {
+    "id": 555,
+    "hebrew": "שדמה",
+    "english": "SHEDEMA"
+  },
+  {
+    "id": 8800,
+    "hebrew": "שפרעם",
+    "english": "SHEFAR'AM"
+  },
+  {
+    "id": 232,
+    "hebrew": "שפיים",
+    "english": "SHEFAYIM"
+  },
+  {
+    "id": 846,
+    "hebrew": "שפר",
+    "english": "SHEFER"
+  },
+  {
+    "id": 658,
+    "hebrew": "שייח' דנון",
+    "english": "SHEIKH DANNUN"
+  },
+  {
+    "id": 1160,
+    "hebrew": "שכניה",
+    "english": "SHEKHANYA"
+  },
+  {
+    "id": 812,
+    "hebrew": "שלומי",
+    "english": "SHELOMI"
+  },
+  {
+    "id": 439,
+    "hebrew": "שלוחות",
+    "english": "SHELUHOT"
+  },
+  {
+    "id": 1233,
+    "hebrew": "שקף",
+    "english": "SHEQEF"
+  },
+  {
+    "id": 1045,
+    "hebrew": "שתולה",
+    "english": "SHETULA"
+  },
+  {
+    "id": 763,
+    "hebrew": "שתולים",
+    "english": "SHETULIM"
+  },
+  {
+    "id": 1378,
+    "hebrew": "שיזף",
+    "english": "SHEZAF"
+  },
+  {
+    "id": 527,
+    "hebrew": "שזור",
+    "english": "SHEZOR"
+  },
+  {
+    "id": 865,
+    "hebrew": "שיבולים",
+    "english": "SHIBBOLIM"
+  },
+  {
+    "id": 913,
+    "hebrew": "שבלי - אום אל-גנם",
+    "english": "SHIBLI"
+  },
+  {
+    "id": 1165,
+    "hebrew": "שילת",
+    "english": "SHILAT"
+  },
+  {
+    "id": 3641,
+    "hebrew": "שילה",
+    "english": "SHILO"
+  },
+  {
+    "id": 3784,
+    "hebrew": "שמעה",
+    "english": "SHIM'A"
+  },
+  {
+    "id": 1337,
+    "hebrew": "שמשית",
+    "english": "SHIMSHIT"
+  },
+  {
+    "id": 1197,
+    "hebrew": "נאות סמדר",
+    "english": "SHIZZAFON"
+  },
+  {
+    "id": 1364,
+    "hebrew": "שלומית",
+    "english": "SHLOMIT"
+  },
+  {
+    "id": 741,
+    "hebrew": "שואבה",
+    "english": "SHO'EVA"
+  },
+  {
+    "id": 1304,
+    "hebrew": "שוהם",
+    "english": "SHOHAM"
+  },
+  {
+    "id": 614,
+    "hebrew": "שומרה",
+    "english": "SHOMERA"
+  },
+  {
+    "id": 1265,
+    "hebrew": "שומריה",
+    "english": "SHOMERIYYA"
+  },
+  {
+    "id": 415,
+    "hebrew": "שוקדה",
+    "english": "SHOQEDA"
+  },
+  {
+    "id": 1235,
+    "hebrew": "שורשים",
+    "english": "SHORASHIM"
+  },
+  {
+    "id": 456,
+    "hebrew": "שורש",
+    "english": "SHORESH"
+  },
+  {
+    "id": 224,
+    "hebrew": "שושנת העמקים",
+    "english": "SHOSHANNAT HAAMAQIM"
+  },
+  {
+    "id": 1102,
+    "hebrew": "צוקי ים",
+    "english": "SHOSHANNAT HAAMAQIM("
+  },
+  {
+    "id": 394,
+    "hebrew": "שובל",
+    "english": "SHOVAL"
+  },
+  {
+    "id": 761,
+    "hebrew": "שובה",
+    "english": "SHUVA"
+  },
+  {
+    "id": 3872,
+    "hebrew": "שבות רחל",
+    "english": "SHVUT RAHEL"
+  },
+  {
+    "id": 610,
+    "hebrew": "סתריה",
+    "english": "SITRIYYA"
+  },
+  {
+    "id": 1238,
+    "hebrew": "סופה",
+    "english": "SUFA"
+  },
+  {
+    "id": 526,
+    "hebrew": "סולם",
+    "english": "SULAM"
+  },
+  {
+    "id": 3756,
+    "hebrew": "סוסיה",
+    "english": "SUSEYA"
+  },
+  {
+    "id": 752,
+    "hebrew": "תעוז",
+    "english": "TA'OZ"
+  },
+  {
+    "id": 3873,
+    "hebrew": "טל מנשה",
+    "english": "TAL MENASHE"
+  },
+  {
+    "id": 462,
+    "hebrew": "טל שחר",
+    "english": "TAL SHAHAR"
+  },
+  {
+    "id": 1181,
+    "hebrew": "טל-אל",
+    "english": "TAL-EL"
+  },
+  {
+    "id": 2050,
+    "hebrew": "תלמי בילו",
+    "english": "TALME BILU"
+  },
+  {
+    "id": 2003,
+    "hebrew": "תלמי אלעזר",
+    "english": "TALME EL'AZAR"
+  },
+  {
+    "id": 1051,
+    "hebrew": "תלמי אליהו",
+    "english": "TALME ELIYYAHU"
+  },
+  {
+    "id": 744,
+    "hebrew": "תלמי יפה",
+    "english": "TALME YAFE"
+  },
+  {
+    "id": 727,
+    "hebrew": "תלמי יחיאל",
+    "english": "TALME YEHI'EL"
+  },
+  {
+    "id": 1237,
+    "hebrew": "תלמי יוסף",
+    "english": "TALME YOSEF"
+  },
+  {
+    "id": 3788,
+    "hebrew": "טלמון",
+    "english": "TALMON"
+  },
+  {
+    "id": 8900,
+    "hebrew": "טמרה",
+    "english": "TAMRA"
+  },
+  {
+    "id": 547,
+    "hebrew": "טמרה (יזרעאל)",
+    "english": "TAMRA (YIZRE'EL)"
+  },
+  {
+    "id": 1346,
+    "hebrew": "תראבין א-צאנע(ישוב)",
+    "english": "TARABIN AS-SANI"
+  },
+  {
+    "id": 970,
+    "hebrew": "תראבין א-צאנע (שבט)",
+    "english": "TARABIN AS-SANI"
+  },
+  {
+    "id": 778,
+    "hebrew": "תרום",
+    "english": "TARUM"
+  },
+  {
+    "id": 2730,
+    "hebrew": "טייבה",
+    "english": "TAYIBE"
+  },
+  {
+    "id": 497,
+    "hebrew": "טייבה (בעמק)",
+    "english": "TAYIBE(BAEMEQ)"
+  },
+  {
+    "id": 2062,
+    "hebrew": "תאשור",
+    "english": "TE'ASHUR"
+  },
+  {
+    "id": 1214,
+    "hebrew": "טפחות",
+    "english": "TEFAHOT"
+  },
+  {
+    "id": 103,
+    "hebrew": "תל עדשים",
+    "english": "TEL ADASHIM"
+  },
+  {
+    "id": 5000,
+    "hebrew": "תל אביב - יפו",
+    "english": "TEL AVIV - YAFO"
+  },
+  {
+    "id": 154,
+    "hebrew": "תל מונד",
+    "english": "TEL MOND"
+  },
+  {
+    "id": 719,
+    "hebrew": "תל קציר",
+    "english": "TEL QAZIR"
+  },
+  {
+    "id": 1054,
+    "hebrew": "תל שבע",
+    "english": "TEL SHEVA"
+  },
+  {
+    "id": 1283,
+    "hebrew": "תל תאומים",
+    "english": "TEL TE'OMIM"
+  },
+  {
+    "id": 3815,
+    "hebrew": "תל ציון",
+    "english": "TEL TSIYON"
+  },
+  {
+    "id": 287,
+    "hebrew": "תל יצחק",
+    "english": "TEL YIZHAQ"
+  },
+  {
+    "id": 84,
+    "hebrew": "תל יוסף",
+    "english": "TEL YOSEF"
+  },
+  {
+    "id": 1177,
+    "hebrew": "טללים",
+    "english": "TELALIM"
+  },
+  {
+    "id": 814,
+    "hebrew": "תלמים",
+    "english": "TELAMIM"
+  },
+  {
+    "id": 3719,
+    "hebrew": "תלם",
+    "english": "TELEM"
+  },
+  {
+    "id": 3743,
+    "hebrew": "טנא",
+    "english": "TENE"
+  },
+  {
+    "id": 2002,
+    "hebrew": "תנובות",
+    "english": "TENUVOT"
+  },
+  {
+    "id": 3563,
+    "hebrew": "תקוע",
+    "english": "TEQOA"
+  },
+  {
+    "id": 665,
+    "hebrew": "תקומה",
+    "english": "TEQUMA"
+  },
+  {
+    "id": 6700,
+    "hebrew": "טבריה",
+    "english": "TIBERIAS"
+  },
+  {
+    "id": 2061,
+    "hebrew": "תדהר",
+    "english": "TIDHAR"
+  },
+  {
+    "id": 709,
+    "hebrew": "תפרח",
+    "english": "TIFRAH"
+  },
+  {
+    "id": 163,
+    "hebrew": "תימורים",
+    "english": "TIMMORIM"
+  },
+  {
+    "id": 1244,
+    "hebrew": "תמרת",
+    "english": "TIMRAT"
+  },
+  {
+    "id": 2100,
+    "hebrew": "טירת כרמל",
+    "english": "TIRAT KARMEL"
+  },
+  {
+    "id": 663,
+    "hebrew": "טירת יהודה",
+    "english": "TIRAT YEHUDA"
+  },
+  {
+    "id": 268,
+    "hebrew": "טירת צבי",
+    "english": "TIRAT ZEVI"
+  },
+  {
+    "id": 2720,
+    "hebrew": "טירה",
+    "english": "TIRE"
+  },
+  {
+    "id": 10,
+    "hebrew": "תירוש",
+    "english": "TIROSH"
+  },
+  {
+    "id": 3878,
+    "hebrew": "תמרה",
+    "english": "TMARA"
+  },
+  {
+    "id": 3558,
+    "hebrew": "תומר",
+    "english": "TOMER"
+  },
+  {
+    "id": 962,
+    "hebrew": "טובא-זנגריה",
+    "english": "TUBA-ZANGARIYYE"
+  },
+  {
+    "id": 498,
+    "hebrew": "טורעאן",
+    "english": "TUR'AN"
+  },
+  {
+    "id": 1083,
+    "hebrew": "תושיה",
+    "english": "TUSHIYYA"
+  },
+  {
+    "id": 1172,
+    "hebrew": "תובל",
+    "english": "TUVAL"
+  },
+  {
+    "id": 446,
+    "hebrew": "אודים",
+    "english": "UDIM"
+  },
+  {
+    "id": 2710,
+    "hebrew": "אום אל-פחם",
+    "english": "UMM AL-FAHM"
+  },
+  {
+    "id": 2024,
+    "hebrew": "אום אל-קוטוף",
+    "english": "UMM AL-QUTUF"
+  },
+  {
+    "id": 1358,
+    "hebrew": "אום בטין",
+    "english": "UMM BATIN"
+  },
+  {
+    "id": 957,
+    "hebrew": "עוקבי (בנו עוקבה)",
+    "english": "UQBI (BANU UQBA)"
+  },
+  {
+    "id": 403,
+    "hebrew": "אורים",
+    "english": "URIM"
+  },
+  {
+    "id": 278,
+    "hebrew": "אושה",
+    "english": "USHA"
+  },
+  {
+    "id": 826,
+    "hebrew": "עוזה",
+    "english": "UZA"
+  },
+  {
+    "id": 528,
+    "hebrew": "עוזייר",
+    "english": "UZEIR"
+  },
+  {
+    "id": 1133,
+    "hebrew": "ורדון",
+    "english": "WARDON"
+  },
+  {
+    "id": 3639,
+    "hebrew": "ורד יריחו",
+    "english": "WERED YERIHO"
+  },
+  {
+    "id": 1138,
+    "hebrew": "יעד",
+    "english": "YA'AD"
+  },
+  {
+    "id": 795,
+    "hebrew": "יערה",
+    "english": "YA'ARA"
+  },
+  {
+    "id": 1117,
+    "hebrew": "יעל",
+    "english": "YA'EL"
+  },
+  {
+    "id": 577,
+    "hebrew": "יד בנימין",
+    "english": "YAD BINYAMIN"
+  },
+  {
+    "id": 758,
+    "hebrew": "יד חנה",
+    "english": "YAD HANNA"
+  },
+  {
+    "id": 1134,
+    "hebrew": "יד השמונה",
+    "english": "YAD HASHEMONA"
+  },
+  {
+    "id": 358,
+    "hebrew": "יד מרדכי",
+    "english": "YAD MORDEKHAY"
+  },
+  {
+    "id": 775,
+    "hebrew": "יד נתן",
+    "english": "YAD NATAN"
+  },
+  {
+    "id": 64,
+    "hebrew": "יד רמבם",
+    "english": "YAD RAMBAM"
+  },
+  {
+    "id": 499,
+    "hebrew": "יפיע",
+    "english": "YAFI"
+  },
+  {
+    "id": 3566,
+    "hebrew": "יפית",
+    "english": "YAFIT"
+  },
+  {
+    "id": 798,
+    "hebrew": "יגל",
+    "english": "YAGEL"
+  },
+  {
+    "id": 96,
+    "hebrew": "יגור",
+    "english": "YAGUR"
+  },
+  {
+    "id": 1158,
+    "hebrew": "יהל",
+    "english": "YAHEL"
+  },
+  {
+    "id": 811,
+    "hebrew": "יכיני",
+    "english": "YAKHINI"
+  },
+  {
+    "id": 1295,
+    "hebrew": "יאנוח-ג'ת",
+    "english": "YANUH-JAT"
+  },
+  {
+    "id": 753,
+    "hebrew": "ינוב",
+    "english": "YANUV"
+  },
+  {
+    "id": 3647,
+    "hebrew": "יקיר",
+    "english": "YAQIR"
+  },
+  {
+    "id": 417,
+    "hebrew": "יקום",
+    "english": "YAQUM"
+  },
+  {
+    "id": 2026,
+    "hebrew": "ירדנה",
+    "english": "YARDENA"
+  },
+  {
+    "id": 718,
+    "hebrew": "ירחיב",
+    "english": "YARHIV"
+  },
+  {
+    "id": 183,
+    "hebrew": "ירקונה",
+    "english": "YARQONA"
+  },
+  {
+    "id": 575,
+    "hebrew": "יסעור",
+    "english": "YAS'UR"
+  },
+  {
+    "id": 828,
+    "hebrew": "ישרש",
+    "english": "YASHRESH"
+  },
+  {
+    "id": 1227,
+    "hebrew": "יתד",
+    "english": "YATED"
+  },
+  {
+    "id": 2660,
+    "hebrew": "יבנה",
+    "english": "YAVNE"
+  },
+  {
+    "id": 46,
+    "hebrew": "יבנאל",
+    "english": "YAVNE'EL"
+  },
+  {
+    "id": 759,
+    "hebrew": "יציץ",
+    "english": "YAZIZ"
+  },
+  {
+    "id": 1044,
+    "hebrew": "יעף",
+    "english": "YE'AF"
+  },
+  {
+    "id": 1144,
+    "hebrew": "ידידה",
+    "english": "YEDIDA"
+  },
+  {
+    "id": 233,
+    "hebrew": "כפר ידידיה",
+    "english": "YEDIDYA"
+  },
+  {
+    "id": 409,
+    "hebrew": "יחיעם",
+    "english": "YEHI'AM"
+  },
+  {
+    "id": 9400,
+    "hebrew": "יהוד-מונוסון",
+    "english": "YEHUD-MONOSON"
+  },
+  {
+    "id": 831,
+    "hebrew": "ירוחם",
+    "english": "YEROHAM"
+  },
+  {
+    "id": 916,
+    "hebrew": "ישע",
+    "english": "YESHA"
+  },
+  {
+    "id": 440,
+    "hebrew": "יסודות",
+    "english": "YESODOT"
+  },
+  {
+    "id": 29,
+    "hebrew": "יסוד המעלה",
+    "english": "YESUD HAMA'ALA"
+  },
+  {
+    "id": 1232,
+    "hebrew": "יבול",
+    "english": "YEVUL"
+  },
+  {
+    "id": 134,
+    "hebrew": "יפעת",
+    "english": "YIF'AT"
+  },
+  {
+    "id": 453,
+    "hebrew": "יפתח",
+    "english": "YIFTAH"
+  },
+  {
+    "id": 2011,
+    "hebrew": "ינון",
+    "english": "YINNON"
+  },
+  {
+    "id": 623,
+    "hebrew": "יראון",
+    "english": "YIR'ON"
+  },
+  {
+    "id": 502,
+    "hebrew": "ירכא",
+    "english": "YIRKA"
+  },
+  {
+    "id": 805,
+    "hebrew": "ישעי",
+    "english": "YISH'I"
+  },
+  {
+    "id": 3607,
+    "hebrew": "ייטב",
+    "english": "YITAV"
+  },
+  {
+    "id": 3749,
+    "hebrew": "יצהר",
+    "english": "YIZHAR"
+  },
+  {
+    "id": 452,
+    "hebrew": "יזרעאל",
+    "english": "YIZRE'EL"
+  },
+  {
+    "id": 1112,
+    "hebrew": "יודפת",
+    "english": "YODEFAT"
+  },
+  {
+    "id": 3896,
+    "hebrew": "יונדב",
+    "english": "YONADAV"
+  },
+  {
+    "id": 4007,
+    "hebrew": "יונתן",
+    "english": "YONATAN"
+  },
+  {
+    "id": 240,
+    "hebrew": "יקנעם עילית",
+    "english": "YOQNE'AM ILLIT"
+  },
+  {
+    "id": 241,
+    "hebrew": "יקנעם (מושבה)",
+    "english": "YOQNE'AM(MOSHAVA)"
+  },
+  {
+    "id": 803,
+    "hebrew": "יושיביה",
+    "english": "YOSHIVYA"
+  },
+  {
+    "id": 866,
+    "hebrew": "יטבתה",
+    "english": "YOTVATA"
+  },
+  {
+    "id": 2009,
+    "hebrew": "יובל",
+    "english": "YUVAL"
+  },
+  {
+    "id": 1226,
+    "hebrew": "יובלים",
+    "english": "YUVALIM"
+  },
+  {
+    "id": 2742,
+    "hebrew": "זבארגה (שבט)",
+    "english": "ZABARGA"
+  },
+  {
+    "id": 1079,
+    "hebrew": "צפרירים",
+    "english": "ZAFRIRIM"
+  },
+  {
+    "id": 594,
+    "hebrew": "צפריה",
+    "english": "ZAFRIYYA"
+  },
+  {
+    "id": 816,
+    "hebrew": "זנוח",
+    "english": "ZANOAH"
+  },
+  {
+    "id": 975,
+    "hebrew": "זרזיר",
+    "english": "ZARZIR"
+  },
+  {
+    "id": 815,
+    "hebrew": "זבדיאל",
+    "english": "ZAVDI'EL"
+  },
+  {
+    "id": 413,
+    "hebrew": "צאלים",
+    "english": "ZE'ELIM"
+  },
+  {
+    "id": 8000,
+    "hebrew": "צפת",
+    "english": "ZEFAT"
+  },
+  {
+    "id": 799,
+    "hebrew": "זכריה",
+    "english": "ZEKHARYA"
+  },
+  {
+    "id": 796,
+    "hebrew": "צלפון",
+    "english": "ZELAFON"
+  },
+  {
+    "id": 1290,
+    "hebrew": "זמר",
+    "english": "ZEMER"
+  },
+  {
+    "id": 818,
+    "hebrew": "זרחיה",
+    "english": "ZERAHYA"
+  },
+  {
+    "id": 2064,
+    "hebrew": "זרועה",
+    "english": "ZERU'A"
+  },
+  {
+    "id": 612,
+    "hebrew": "צרופה",
+    "english": "ZERUFA"
+  },
+  {
+    "id": 788,
+    "hebrew": "זיתן",
+    "english": "ZETAN"
+  },
+  {
+    "id": 9300,
+    "hebrew": "זכרון יעקב",
+    "english": "ZIKHRON YA'AQOV"
+  },
+  {
+    "id": 1065,
+    "hebrew": "זמרת",
+    "english": "ZIMRAT"
+  },
+  {
+    "id": 613,
+    "hebrew": "ציפורי",
+    "english": "ZIPPORI"
+  },
+  {
+    "id": 584,
+    "hebrew": "זיקים",
+    "english": "ZIQIM"
+  },
+  {
+    "id": 1213,
+    "hebrew": "צבעון",
+    "english": "ZIV'ON"
+  },
+  {
+    "id": 1150,
+    "hebrew": "צופר",
+    "english": "ZOFAR"
+  },
+  {
+    "id": 198,
+    "hebrew": "צופית",
+    "english": "ZOFIT"
+  },
+  {
+    "id": 1111,
+    "hebrew": "צופיה",
+    "english": "ZOFIYYA"
+  },
+  {
+    "id": 1136,
+    "hebrew": "צוחר",
+    "english": "ZOHAR"
+  },
+  {
+    "id": 44,
+    "hebrew": "זוהר",
+    "english": "ZOHAR"
+  },
+  {
+    "id": 567,
+    "hebrew": "צרעה",
+    "english": "ZOR'A"
+  },
+  {
+    "id": 465,
+    "hebrew": "צובה",
+    "english": "ZOVA"
+  },
+  {
+    "id": 3791,
+    "hebrew": "צופים",
+    "english": "ZUFIN"
+  },
+  {
+    "id": 1113,
+    "hebrew": "צור הדסה",
+    "english": "ZUR HADASSA"
+  },
+  {
+    "id": 276,
+    "hebrew": "צור משה",
+    "english": "ZUR MOSHE"
+  },
+  {
+    "id": 1148,
+    "hebrew": "צור נתן",
+    "english": "ZUR NATAN"
+  },
+  {
+    "id": 1345,
+    "hebrew": "צור יצחק",
+    "english": "ZUR YIZHAQ"
+  },
+  {
+    "id": 774,
+    "hebrew": "צוריאל",
+    "english": "ZURI'EL"
+  },
+  {
+    "id": 1221,
+    "hebrew": "צורית",
+    "english": "ZURIT"
+  },
+  {
+    "id": 1180,
+    "hebrew": "צביה",
+    "english": "ZVIYYA"
+  }
+]
