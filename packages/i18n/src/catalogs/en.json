@@ -81,6 +81,45 @@
     },
     "post": "Post an offer or a request"
   },
+  "post": {
+    "title": "New Posting",
+    "description": "Publish an offer or a request directly to the Directory.",
+    "kind": {
+      "label": "What are you posting?",
+      "offer": "I have a couch",
+      "request": "I need a couch"
+    },
+    "location": {
+      "label": "City or town",
+      "placeholder": "Search locations",
+      "empty": "No matching Location",
+      "loading": "Loading Locations…"
+    },
+    "when": {
+      "label": "When?",
+      "hint": "Write the timing in your own words. There is no booking calendar.",
+      "placeholder": "For example: Oct 26–29, flexible"
+    },
+    "offer": {
+      "details": "Offer details",
+      "sleeps": "Sleeps",
+      "petsAllowed": "Pets are welcome",
+      "smokingAllowed": "Smoking is allowed",
+      "accessible": "Accessible",
+      "hostingPreference": {
+        "label": "Hosting preference",
+        "anyone": "Anyone",
+        "women-only": "Women only",
+        "men-only": "Men only"
+      }
+    },
+    "request": {
+      "partySize": "People coming"
+    },
+    "publish": "Publish",
+    "published": "Published — your Posting is live in the Directory.",
+    "failed": "We couldn't publish that. Please check the form and try again."
+  },
   "verifyPhone": {
     "title": "Confirm your phone number",
     "lede": "A one-time code by SMS, and you can post and send messages. Your number is kept to us — it never appears on your profile and nobody you talk to can see it.",

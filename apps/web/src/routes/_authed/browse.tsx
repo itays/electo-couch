@@ -1,9 +1,11 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@electo-couch/ui'
 
+import { PostingSheet } from '#/postings/posting-sheet'
+import { usePostingFlow } from '#/postings/use-posting-flow'
 import { PhoneVerification } from '#/verification/phone-verification'
-import { useVerifiedAction } from '#/verification/use-verified-action'
 
 /**
  * Browse — where onboarding lands (spec §6), and empty until the directory
@@ -24,21 +26,27 @@ function Browse() {
   // `_authed` has already turned an anonymous visitor away, so the only
   // question left is Authenticated vs Verified.
   const { viewer } = Route.useRouteContext()
-  const post = useVerifiedAction(viewer.tier === 'verified')
+  const post = usePostingFlow(viewer.tier === 'verified')
+  const [published, setPublished] = useState(false)
 
   return (
     <>
       <BrowseView
         canPost={viewer.tier === 'verified'}
+        published={published}
         onPost={() => {
-          post.attempt(() => {
-            // The Post form is ITA-24. Everything that gets a visitor to the
-            // point of opening it — the tier, the sheet, the held press — is
-            // here and working; there is simply nothing yet to open.
-          })
+          setPublished(false)
+          post.attempt()
         }}
       />
-      <PhoneVerification action={post} />
+      <PhoneVerification action={post.verification} />
+      <PostingSheet
+        open={post.open}
+        onOpenChange={(open) => {
+          if (!open) post.close()
+        }}
+        onPublished={() => setPublished(true)}
+      />
     </>
   )
 }
@@ -56,9 +64,11 @@ function Browse() {
 export function BrowseView({
   canPost,
   onPost,
+  published = false,
 }: {
   canPost: boolean
   onPost: () => void
+  published?: boolean
 }) {
   const { t } = useTranslation()
 
@@ -77,6 +87,12 @@ export function BrowseView({
           {t('browse.empty.body')}
         </p>
       </section>
+
+      {published ? (
+        <p role="status" className="rounded-lg border p-4 text-center">
+          {t('post.published')}
+        </p>
+      ) : null}
 
       {canPost ? null : (
         <section className="flex flex-col gap-1 rounded-lg border p-6">

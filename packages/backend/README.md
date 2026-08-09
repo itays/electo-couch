@@ -30,11 +30,16 @@ bun run --filter @electo-couch/backend codegen
 ## Reference data
 
 The Location vocabulary (spec §8) is seeded at build time, not authored in the
-app. The pipeline, its scripts and the `Location` table are being rebuilt against
-the flat gov.il locality list — see
+app. Refresh and build the frozen flat vocabulary, then load it into Convex:
+
+```bash
+bun run seed:refresh
+bun run seed:load
+```
+
+The app never calls gov.il or OpenStreetMap at runtime. See
 [ADR-0005](../../docs/adr/0005-single-tier-location-vocabulary.md) and
-[`data/localities/`](../../data/localities/). Nothing here reads or writes the
-vocabulary until ITA-21 lands.
+[`data/localities/`](../../data/localities/).
 
 ## Auth
 
